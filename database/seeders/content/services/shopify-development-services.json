@@ -38,25 +38,25 @@
             "enabled": true,
             "data": {
                 "heading": "Shopify Web Development Services — Conversion-Driven Ecommerce Stores",
-                "description": "Drive eCommerce success with Shopify web development services. Our Shopify development agency builds fast, scalable, and conversion-driven online stores.",
+                "description": "Revolutionize your business with expert Shopify web development services. Turn your ideas into revenue-driven ecommerce stores—boost performance and growth today.",
                 "btn": {
                     "text": "Get Your Free Quote"
                 },
                 "services": [
                     {
-                        "value": "3.1x",
-                        "label": "Increase in Global Search Visibility",
+                        "value": "2.2x",
+                        "label": "Efficiency Improvement",
+                        "average": "1.8x"
+                    },
+                    {
+                        "value": "3-5x",
+                        "label": "Increase in User Engagement",
+                        "average": "1.6x"
+                    },
+                    {
+                        "value": "3.0x",
+                        "label": "Enhancement in Conversions",
                         "average": "1.9x"
-                    },
-                    {
-                        "value": "2.6x",
-                        "label": "Growth in International Traffic",
-                        "average": "1.5x"
-                    },
-                    {
-                        "value": "4.3x",
-                        "label": "Improvement in Global Engagement",
-                        "average": "2.1x"
                     }
                 ],
                 "form": {
@@ -94,7 +94,7 @@
                             "label": "Rated 4.9/5 stars on Clutch"
                         }
                     ],
-                    "averageLabel": "Industry average"
+                    "averageLabel": "Industry Average"
                 }
             }
         },
@@ -107,28 +107,28 @@
                 "highlight": "500",
                 "logos": [
                     {
-                        "ImgSrc": "/images/service/ser-logo-1.svg",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/havas-logo-for-digital-marketing-services.webp",
+                        "alt": "Havas logo for digital marketing services"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-2.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/decathlon-logo-for-sports-and-retail-brand.webp",
+                        "alt": "Decathlon logo for sports and retail brand"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-3.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/ogilvy-logo-for-marketing-and-advertising.webp",
+                        "alt": "Ogilvy logo for marketing and advertising"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-4.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/mccann-logo-for-advertising-solutions.webp",
+                        "alt": "McCann logo for advertising solutions"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-5.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/citadines-logo-for-hospitality-industry.webp",
+                        "alt": "Citadines logo for hospitality industry"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-6.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/isobar-logo-for-digital-transformation.webp",
+                        "alt": "Isobar logo for digital transformation"
                     }
                 ]
             }
@@ -140,39 +140,39 @@
             "data": {
                 "MainTitle": "Empower Your Business with Shopify Website Development Services",
                 "desc": "Our team uses the latest tools and proven strategies to build Shopify websites that captivate audiences and drive sales. We focus on seamless functionality and design, ensuring your store outperforms competitors and delivers an exceptional shopping experience.",
-                "btnText": "SEND ME A PROPOSAL ➜",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/new_assets/images/enterprise-keywords-for-business-optimization-and-seo.webp",
+                        "title": "Custom Themes",
+                        "desc": "Create a unique online store that captures your brand’s essence with our Custom Shopify Theme Design. We deliver visually striking, responsive themes that enhance user experience through intuitive navigation and optimized layouts, boosting engagement and driving sales."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/new_assets/images/large-scale-operation-illustration-for-business-growth.webp",
+                        "title": "Store Setup",
+                        "desc": "Get your Shopify store running smoothly with our Setup and Configuration services. We manage everything, from creating a professional storefront to configuring essential settings, ensuring your store is optimized for performance, security, and usability as your business grows."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/new_assets/images/strategic-planning-for-website-optimization.webp",
+                        "title": "App Integration",
+                        "desc": "Enhance your Shopify store’s capabilities with expert App Integration services. We integrate essential apps, supporting your business needs from inventory management to marketing automation. Our service streamlines operations, improves functionality, and enhances the customer experience, increasing satisfaction and sales."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/new_assets/images/multi-location-strategy-illustration-for-global-expansion.webp",
+                        "title": "Product Listing",
+                        "desc": "Maintain a well-organized store with our Shopify Product Listing and Management services. We ensure accurate listings, detailed descriptions, and optimized images. Our service includes updates, inventory management, and SEO optimization, improving customer experience, reducing errors, and driving conversions."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/new_assets/images/seo-training-illustration-for-digital-marketing.webp",
+                        "title": "Conversion Optimization",
+                        "desc": "Maximize your store’s sales potential with Shopify Conversion Rate Optimization. We analyze performance, identify improvement areas, and implement strategies to increase conversion rates. Our approach enhances product pages, refines the checkout process, and reduces friction, improving the overall user experience."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/new_assets/images/schema-image-for-website-data-structure.webp",
+                        "title": "Store Migration",
+                        "desc": "Seamlessly transition to Shopify with our expert Migration Services. We handle everything from data transfer to design adaptation, ensuring your new store retains essential features and functionality, minimizing downtime and data loss, providing a smooth, hassle-free migration experience."
                     }
                 ],
+                "btnText": "SEND ME A PROPOSAL ➜",
                 "btnHref": "/get-a-free-quote"
             }
         },
@@ -276,10 +276,10 @@
                     },
                     "startingAt": "Starting at",
                     "priceSuffix": "/ project",
-                    "includedTitle": "What’s Included:",
+                    "includedTitle": "How we determine pricing",
                     "button": {
                         "href": "/get-a-free-quote",
-                        "text": "GET MY CUSTOM QUOTE ➜"
+                        "text": "Get My Custom Quote ➜"
                     },
                     "background": {
                         "src": "/images/service/SerPrice-bg.webp",
@@ -308,64 +308,44 @@
                 },
                 "sliderData": [
                     {
-                        "title": "Educational Client",
+                        "title": "Fashion Client",
                         "organization": "",
-                        "challenge": "Increase student interaction on an online learning platform.",
-                        "initiativeTextOne": "Development of interactive Angular JS quizzes and modules.",
-                        "initiativeTextTwo": "Enhancement of real-time chat and discussion features.",
-                        "initiativeTextThree": "Streamlining course navigation with Angular JS routing.",
-                        "percentage": "65%",
-                        "increase": "INCREASE IN STUDENT PARTICIPATION"
+                        "challenge": "Enhance user experience to drive online sales and increase customer loyalty.",
+                        "initiativeTextOne": "Designed a custom Shopify theme optimized for mobile users.",
+                        "initiativeTextTwo": "Integrated secure, multi-currency payment gateways for global transactions.",
+                        "initiativeTextThree": "Improved product categorization and navigation for easy shopping.",
+                        "percentage": "40%",
+                        "increase": "INCREASE IN CUSTOMER RETENTION"
                     },
                     {
-                        "title": "SEO",
-                        "organization": "Greenleaf Landscaping",
-                        "challenge": "Increase organic search visibility and drive more qualified leads to the website.",
-                        "initiativeTextOne": "Conducted an in-depth SEO audit and implemented on-page and off-page optimization strategies.",
-                        "initiativeTextTwo": "Enhanced keyword targeting and content quality to improve search engine rankings.",
-                        "initiativeTextThree": "Developed a comprehensive backlink strategy to build domain authority.",
-                        "percentage": "90%",
-                        "increase": "Increase in organic traffic"
+                        "title": "Beauty & Skincare Client",
+                        "organization": "",
+                        "challenge": "Streamline the checkout process to reduce cart abandonment rates.",
+                        "initiativeTextOne": "Simplified checkout flow with Shopify's one-page checkout.",
+                        "initiativeTextTwo": "Integrated Shopify apps for abandoned cart recovery and automated email reminders.",
+                        "initiativeTextThree": "Optimized product pages with faster load times and enhanced visuals.",
+                        "percentage": "35%",
+                        "increase": "INCREASE IN CHECKOUT COMPLETION"
                     },
                     {
-                        "title": "Digital Marketing",
-                        "organization": "UrbanTrend Clothing",
-                        "challenge": "Boost brand awareness and drive online sales through targeted digital marketing campaigns.",
-                        "initiativeTextOne": "Created and executed multi-channel marketing campaigns across social media, email, and PPC platforms.",
-                        "initiativeTextTwo": "Developed engaging content and eye-catching ad creatives to capture audience attention.",
-                        "initiativeTextThree": "Utilized data analytics to fine-tune campaigns and maximize ROI.",
-                        "percentage": "60%",
-                        "increase": "Increase in brand engagement"
-                    },
-                    {
-                        "title": "Video Animation",
-                        "organization": "BrightMinds Learning",
-                        "challenge": "Create engaging educational content to enhance student learning and retention.",
-                        "initiativeTextOne": "Produced a series of animated educational videos with high-quality visuals and clear explanations.",
-                        "initiativeTextTwo": "Incorporated interactive elements to make learning more engaging.",
-                        "initiativeTextThree": "Ensured all videos were optimized for various devices and platforms.",
-                        "percentage": "70%",
-                        "increase": "Improved engagement"
-                    },
-                    {
-                        "title": "Amazon Marketing",
-                        "organization": "TechGiant Electronics",
-                        "challenge": "Increase product visibility and sales on the Amazon marketplace.",
-                        "initiativeTextOne": "Optimized product listings with targeted keywords and high-quality images.",
-                        "initiativeTextTwo": "Implemented advanced PPC strategies to boost product ranking and visibility.",
-                        "initiativeTextThree": "Monitored and adjusted campaigns based on performance data to maximize results.",
-                        "percentage": "45%",
-                        "increase": "Increase in sales"
-                    },
-                    {
-                        "title": "Performance Marketing",
-                        "organization": "FitPro Supplements",
-                        "challenge": "Enhance the effectiveness of marketing campaigns to achieve higher conversion rates.",
-                        "initiativeTextOne": "Developed and executed performance-driven marketing strategies with a focus on conversion optimization.",
-                        "initiativeTextTwo": "Utilized A/B testing and data analysis to refine ad creatives and targeting.",
-                        "initiativeTextThree": "Implemented advanced tracking and reporting tools to measure campaign success.",
+                        "title": "Home Goods Client",
+                        "organization": "",
+                        "challenge": "Scale the eCommerce store to handle growing product inventory and traffic.",
+                        "initiativeTextOne": "Implemented a scalable Shopify store architecture for seamless expansion.",
+                        "initiativeTextTwo": "Integrated an advanced inventory management system for real-time stock updates.",
+                        "initiativeTextThree": "Enhanced site speed and navigation to improve customer experience.",
                         "percentage": "50%",
-                        "increase": "Increase in conversions"
+                        "increase": "INCREASE IN ONLINE SALES"
+                    },
+                    {
+                        "title": "Electronics Client",
+                        "organization": "",
+                        "challenge": "Improve the online store’s performance to handle high traffic and boost sales.",
+                        "initiativeTextOne": "Optimized Shopify store for faster load times and responsive design.",
+                        "initiativeTextTwo": "Integrated dynamic product filtering for better user experience.",
+                        "initiativeTextThree": "Implemented secure payment gateways to ensure seamless and safe transactions.",
+                        "percentage": "45%",
+                        "increase": "INCREASE IN SALES CONVERSIONS"
                     }
                 ]
             }
@@ -375,7 +355,7 @@
             "type": "featureComparison",
             "enabled": true,
             "data": {
-                "heading": "Expert Technical SEO Services for Solid Digital Growth",
+                "heading": "Best in Class Shopify Website Development Company",
                 "comparisonTableData": {
                     "headings": {
                         "left": "WITH BRIDGEWAY DIGITAL",
@@ -383,44 +363,44 @@
                     },
                     "rows": [
                         {
-                            "left": "Hreflang implementation to target multiple languages and regions",
-                            "right": "Incorrect hreflang tags leading to content mismatch in different regions"
+                            "left": "Custom Shopify themes tailored to your brand’s identity",
+                            "right": "Standard themes that fail to capture your brand’s uniqueness"
                         },
                         {
-                            "left": "International link building for authoritative global backlinks",
-                            "right": "Lack of quality backlinks impacting global search engine rankings"
+                            "left": "Seamless third-party app integration to enhance functionality",
+                            "right": "Limited integrations causing restricted features and functionality"
                         },
                         {
-                            "left": "Geo-targeting strategies to optimize content for specific countries",
-                            "right": "Poor geo-targeting resulting in irrelevant content for users"
+                            "left": "High-speed performance ensuring quick page load times",
+                            "right": "Slow page loads causing customer dissatisfaction and lower sales"
                         },
                         {
-                            "left": "Optimized global website structure for seamless user experience",
-                            "right": "Disorganized site structure confusing users across different regions"
+                            "left": "SEO-focused development to boost search engine rankings",
+                            "right": "Poorly optimized site leading to low visibility on search engines"
                         },
                         {
-                            "left": "Regular updates to adapt to changing international SEO trends",
-                            "right": "Falling behind competitors due to outdated international SEO strategies"
+                            "left": "Continuous support and maintenance for peak performance",
+                            "right": "Lack of support leading to frequent issues and downtime"
                         }
                     ]
                 },
                 "rightData": {
-                    "comment": "Our website was struggling with slow load times and poor search rankings until BridgeWay Digital stepped in. They optimized our site's technical structure, implemented HTTPS, and improved our mobile responsiveness. The results were immediate and impressive.",
-                    "customerName": "Alex P, Sr Executive",
+                    "comment": "\"BridgeWay Digital transformed our Shopify store into a high-performing sales machine. The custom design and optimized checkout have significantly increased our sales and customer satisfaction.\"",
+                    "customerName": "Success Metrics:",
                     "achivements": [
                         {
-                            "value": "80%",
-                            "detail": "of clients saw increased international traffic with our SEO, outpacing competitors' 25% growth."
+                            "value": "70%",
+                            "detail": "of clients see a 35% sales boost within 6 months of launching with us."
                         },
                         {
                             "value": "85%",
-                            "detail": "Clients reported better global engagement from localized content and geo-targeted strategies."
+                            "detail": "of clients experience improved retention and repeat purchases after using our Shopify services."
                         }
                     ]
                 },
                 "icon": {
-                    "src": "/images/service/Sub_Service-1.svg",
-                    "alt": "Code"
+                    "src": "/new_assets/images/open-close-body-image-for-flexible-business-solutions.webp",
+                    "alt": ""
                 }
             }
         },
@@ -433,49 +413,49 @@
                 "desc": "Find out why companies select our Shopify web development services as their reliable, long-term partner.",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/new_assets/images/client-satisfaction-badge-for-positive-client-feedback.webp",
+                        "title": "Client Success",
+                        "desc": "Our Shopify Website Development boasts a 95% client success rate. With a client retention rate 520% above average, we integrate seamlessly with your business, fostering growth and strengthening your online presence, ensuring long-term success and lasting partnerships."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/new_assets/images/proven-expertise-illustration-for-business-credibility.webp",
+                        "title": "Shopify Expertise",
+                        "desc": "BridgeWay Digital is a trusted leader in Shopify Website Development. With over a decade of experience, we ensure your website not only meets but exceeds industry standards, giving your business a competitive advantage in the digital marketplace."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/new_assets/images/measurable-results-illustration-for-business-strategies.webp",
+                        "title": "Tangible Results",
+                        "desc": "Our Shopify development strategies deliver measurable results. Clients experience enhanced website performance, user engagement, and sales. Over the past five years, our tailored solutions have helped generate over $4 billion in revenue for businesses across various industries."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/new_assets/images/brand-awareness-strategies-for-digital-success.webp",
+                        "title": "Scalable Solutions",
+                        "desc": "Our Shopify development services are designed to scale with your business. As your company grows, our strategies adapt to maintain top-notch performance, driving more traffic, boosting conversion rates, and ensuring your website continues to thrive."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/new_assets/images/tailored-strategies-image-for-business-solutions.webp",
+                        "title": "Security Measures",
+                        "desc": "Security is a priority in our Shopify development process. We implement regular audits and strict security protocols to protect your website from online threats, ensuring a secure shopping environment for your customers and safeguarding your brand’s reputation."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/new_assets/images/continue-to-optimize-button-for-improved-user-experience.webp",
+                        "title": "Custom Solutions",
+                        "desc": "Every business is unique, and so are our Shopify strategies. We create customized solutions that help your website stand out in search results, attract your target audience, and drive sales, ensuring your online presence is optimized for growth."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/new_assets/images/comprehensive-services-offered-for-client-business-solutions.webp",
+                        "title": "Innovative Strategies",
+                        "desc": "At BridgeWay Digital, we stay ahead of trends with innovative tools and techniques. Our cutting-edge Shopify development strategies keep your website competitive, ensuring that you stay at the forefront of the digital marketplace and drive long-term success."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/new_assets/images/dedicated-support-icon-for-client-assistance-services.webp",
+                        "title": "Ongoing Support",
+                        "desc": "Our commitment doesn’t end at launch. We provide ongoing support and optimization for your Shopify website, offering updates, performance improvements, and monitoring to ensure your strategy remains effective and your website continues to perform at its best."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/new_assets/images/long-term-commitment-illustration-for-business-relationships.webp",
+                        "title": "Shopify Mastery",
+                        "desc": "With over ten years of expertise, BridgeWay Digital is a master of Shopify Website Development. Our seasoned professionals build robust, scalable websites tailored to your business needs, delivering superior quality that sets your brand apart in the marketplace."
                     }
                 ]
             }
@@ -487,49 +467,46 @@
             "data": {
                 "tabs": [
                     {
-                        "id": "TechWave",
-                        "label": "TechWave Solutions"
+                        "id": "client-1",
+                        "label": "StyleCraft Fashion"
                     },
                     {
-                        "id": "GreenLine",
-                        "label": "GreenLine Innovations"
+                        "id": "client-2",
+                        "label": "EcoEssentials"
                     },
                     {
-                        "id": "Pioneer",
-                        "label": "Pioneer Tech Labs"
+                        "id": "client-3",
+                        "label": "TechMart"
                     },
                     {
-                        "id": "Quantum",
-                        "label": "Quantum IT Solutions"
+                        "id": "client-4",
+                        "label": "NatureBlend Skincare"
                     }
                 ],
                 "tabContent": {
-                    "TechWave": {
-                        "title": "When TechWave Solutions needed to enhance their platform, they turned to BridgeWay Digital. Discover how our collaboration doubled their user engagement.",
-                        "para": "Our Angular JS implementation with BridgeWay Digital significantly enhanced our platform's performance. The user engagement has doubled within six months, thanks to their expertise.",
+                    "client-1": {
+                        "title": "StyleCraft Fashion needed to improve their Shopify store’s design and user experience.",
+                        "para": "BridgeWay Digital revamped our Shopify store, enhancing both its design and functionality. Our customers love the new look, and it’s helped boost satisfaction.",
+                        "asideValue": "3X",
+                        "asideText": "Increase in Customer Satisfaction"
+                    },
+                    "client-2": {
+                        "title": "EcoEssentials sought a seamless shopping experience with improved mobile optimization for their Shopify store.",
+                        "para": "BridgeWay Digital optimized our Shopify site for mobile, and we’ve seen a significant rise in customer interactions and sales.",
                         "asideValue": "2X",
-                        "asideText": "Increase in User Engagement"
+                        "asideText": "Growth in Mobile Sales"
                     },
-                    "GreenLine": {
-                        "bg": "/images/home/success-graph-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 30% within 6 months.",
-                        "asideValue": "+30%",
-                        "asideText": "Revenue Growth"
+                    "client-3": {
+                        "title": "TechMart required a custom Shopify solution to manage a large inventory and improve checkout flow.",
+                        "para": "BridgeWay Digital’s custom Shopify solution streamlined our inventory management and checkout process, resulting in faster transactions and more satisfied customers.",
+                        "asideValue": "3X",
+                        "asideText": "Improvement in Checkout Efficiency"
                     },
-                    "Pioneer": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
-                    },
-                    "Quantum": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                    "client-4": {
+                        "title": "NatureBlend Skincare needed faster load times and smoother functionality to enhance their Shopify store’s performance.",
+                        "para": "BridgeWay Digital improved our Shopify site’s speed and functionality. We’ve already seen an increase in user engagement and are excited for the future.",
+                        "asideValue": "2X",
+                        "asideText": "Growth in User Engagement"
                     }
                 },
                 "heading": {
@@ -555,90 +532,26 @@
             "type": "goals",
             "enabled": true,
             "data": {
-                "MainTitle": "Yes. We cover your Angular JS development needs.",
-                "desc": "Our expert team of Angular JS developers have every possible contingency covered for you!",
+                "MainTitle": "Yes, We Cover Every Shopify Development Aspect.",
+                "desc": "Our expert Shopify web developers have every tool under the shed to cater your Shopify needs.",
                 "cards": [
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization",
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization"
+                    "Theme Selection",
+                    "Customization Options",
+                    "Responsive Design",
+                    "Speed Optimization",
+                    "SEO Integration",
+                    "Product Management",
+                    "Payment Gateways"
                 ],
                 "bottomCards": [
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization",
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization"
-                ],
-                "heading": "Yes, We Cover Every Shopify Development Aspect.",
-                "description": "Our expert Shopify web developers have every tool under the shed to cater your Shopify needs.",
-                "goalsList": [
-                    {
-                        "text": "Theme Selection"
-                    },
-                    {
-                        "text": "Customization Options"
-                    },
-                    {
-                        "text": "Responsive Design"
-                    },
-                    {
-                        "text": "Speed Optimization"
-                    },
-                    {
-                        "text": "SEO Integration"
-                    },
-                    {
-                        "text": "Product Management"
-                    },
-                    {
-                        "text": "Payment Gateways"
-                    },
-                    {
-                        "text": "User Experience"
-                    },
-                    {
-                        "text": "Mobile Compatibility"
-                    },
-                    {
-                        "text": "App Integration"
-                    },
-                    {
-                        "text": "Security Features"
-                    },
-                    {
-                        "text": "Checkout Process"
-                    },
-                    {
-                        "text": "Analytics Setup"
-                    },
-                    {
-                        "text": "Inventory Control"
-                    },
-                    {
-                        "text": "Support Services"
-                    }
+                    "User Experience",
+                    "Mobile Compatibility",
+                    "App Integration",
+                    "Security Features",
+                    "Checkout Process",
+                    "Analytics Setup",
+                    "Inventory Control",
+                    "Support Services"
                 ]
             }
         },
@@ -647,71 +560,39 @@
             "type": "whyTrust",
             "enabled": true,
             "data": {
-                "tag": "Why Companies Trust",
-                "heading": "Why Companies Trust BridgeWay Digital for Shopify Web Development Services",
+                "tag": "Why Companies",
+                "heading": "Trust BridgeWay Digital for Shopify Web Development Services",
                 "description": "We’re dedicated to building high-performance online stores that boost sales and enhance user experience. We focus on creating custom Shopify solutions that align with your business objectives, ensuring a seamless and engaging shopping experience for your customers.",
                 "cardContent": [
                     {
-                        "imgSrc": "/images/service/WhyTrust-icon.svg",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-2.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-3.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-4.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-5.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-6.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    }
-                ],
-                "cards": [
-                    {
-                        "icon": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
+                        "imgSrc": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
                         "title": "Customized Shopify Solutions",
-                        "description": "At BridgeWay Digital, we recognize that every business is unique. Our team designs custom Shopify solutions to meet your specific requirements, ensuring your online store is optimized to attract, engage, and convert visitors into loyal customers."
+                        "desc": "At BridgeWay Digital, we recognize that every business is unique. Our team designs custom Shopify solutions to meet your specific requirements, ensuring your online store is optimized to attract, engage, and convert visitors into loyal customers."
                     },
                     {
-                        "icon": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
+                        "imgSrc": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
                         "title": "Scalable Shopify Platforms",
-                        "description": "Our Shopify website development services are designed to grow with your business. We create scalable platforms that can adapt to your expanding needs, ensuring your online store remains efficient, user-friendly, and capable of handling increased traffic and transactions as your business grows."
+                        "desc": "Our Shopify website development services are designed to grow with your business. We create scalable platforms that can adapt to your expanding needs, ensuring your online store remains efficient, user-friendly, and capable of handling increased traffic and transactions as your business grows."
                     },
                     {
-                        "icon": "/new_assets/images/vector-data-illustration-for-analytics.webp",
+                        "imgSrc": "/new_assets/images/vector-data-illustration-for-analytics.webp",
                         "title": "User-Focused Design",
-                        "description": "We prioritize user experience in all our Shopify projects. Our designs are not only visually appealing but also intuitive and easy to navigate, providing your customers with a smooth and enjoyable shopping experience that encourages repeat purchases."
+                        "desc": "We prioritize user experience in all our Shopify projects. Our designs are not only visually appealing but also intuitive and easy to navigate, providing your customers with a smooth and enjoyable shopping experience that encourages repeat purchases."
                     },
                     {
-                        "icon": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
+                        "imgSrc": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
                         "title": "Powerful Security Features",
-                        "description": "Security is a key consideration in our Shopify website development process. We implement strong security measures to protect your online store from potential threats, safeguarding your customers' data and building trust in your brand."
+                        "desc": "Security is a key consideration in our Shopify website development process. We implement strong security measures to protect your online store from potential threats, safeguarding your customers' data and building trust in your brand."
                     },
                     {
-                        "icon": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
+                        "imgSrc": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
                         "title": "Data-Driven Development",
-                        "description": "Our development process is guided by data and analytics. We use in-depth insights to inform our design and functionality decisions, ensuring your Shopify site performs at its best, driving higher conversions and maximizing sales."
+                        "desc": "Our development process is guided by data and analytics. We use in-depth insights to inform our design and functionality decisions, ensuring your Shopify site performs at its best, driving higher conversions and maximizing sales."
                     },
                     {
-                        "icon": "/new_assets/images/vector-shield-illustration-for-security.webp",
+                        "imgSrc": "/new_assets/images/vector-shield-illustration-for-security.webp",
                         "title": "Continuous Support and Optimization",
-                        "description": "At BridgeWay Digital, our commitment goes beyond the launch of your Shopify site. We provide ongoing support and continuous optimization to ensure your online store stays updated, secure, and competitive, delivering long-term success for your business."
+                        "desc": "At BridgeWay Digital, our commitment goes beyond the launch of your Shopify site. We provide ongoing support and continuous optimization to ensure your online store stays updated, secure, and competitive, delivering long-term success for your business."
                     }
                 ]
             }
@@ -721,38 +602,20 @@
             "type": "realWorldTicker",
             "enabled": true,
             "data": {
-                "title": "Real World Success With Angular JS Development",
+                "title": "Award-Winning Shopify Web Development Company",
                 "items": [
                     {
                         "count": "500+",
-                        "title": "Websites Developed",
-                        "description": "Enhancing businesses with Angular JS expertise."
-                    },
-                    {
-                        "count": "98%",
-                        "title": "Client Satisfaction",
-                        "description": "Delivering reliable and scalable Angular solutions."
-                    },
-                    {
-                        "count": "15+",
-                        "title": "Years Experience",
-                        "description": "Building enterprise-grade web applications."
-                    }
-                ],
-                "heading": "Award-Winning Shopify Web Development Company",
-                "tickerData": [
-                    {
-                        "value": "500+",
                         "title": "Shopify websites",
                         "description": "With custom backend solutions."
                     },
                     {
-                        "value": "80%",
+                        "count": "80%",
                         "title": "Conversion rates",
                         "description": "Improved with successful Shopify deployment"
                     },
                     {
-                        "value": "60%",
+                        "count": "60%",
                         "title": "Performance",
                         "description": "Boost post-deployment."
                     }
@@ -764,9 +627,10 @@
             "type": "serTable",
             "enabled": true,
             "data": {
-                "heading": "Website Development Services Deliverables",
-                "description": "An in-depth overview of the deliverables for each web development service offered by BridgeWay Digital.",
+                "heading": "Shopify Website Development Packages & Deliverables",
+                "description": "A detailed breakdown of what our standard, business, and enterprise Shopify website development packages include.",
                 "tableData": {
+                    "title": "Deliverables",
                     "columns": [
                         "Basic Package",
                         "Advanced Package",
@@ -774,15 +638,7 @@
                     ],
                     "features": [
                         {
-                            "title": "Products",
-                            "values": [
-                                "text:Up to 5",
-                                "text:Up to 10",
-                                "text:Up to 15"
-                            ]
-                        },
-                        {
-                            "title": "Keyword Research",
+                            "title": "Custom Shopify Theme Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -790,7 +646,7 @@
                             ]
                         },
                         {
-                            "title": "Campaign Setup",
+                            "title": "Mobile-Responsive Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -798,7 +654,7 @@
                             ]
                         },
                         {
-                            "title": "Ad Copywriting",
+                            "title": "Secure Payment Gateway Integration",
                             "values": [
                                 "tick",
                                 "tick",
@@ -806,7 +662,7 @@
                             ]
                         },
                         {
-                            "title": "Bid Management",
+                            "title": "Product Management System",
                             "values": [
                                 "tick",
                                 "tick",
@@ -814,7 +670,7 @@
                             ]
                         },
                         {
-                            "title": "Negative Keyword Optimization",
+                            "title": "SEO-Friendly Architecture",
                             "values": [
                                 "tick",
                                 "tick",
@@ -822,116 +678,94 @@
                             ]
                         },
                         {
-                            "title": "Ad Extensions",
+                            "title": "Advanced Search Functionality",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "A/B Testing",
+                            "title": "Multi-Currency Support",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Campaign Monitoring",
+                            "title": "Multi-Language Support",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Budget Management",
+                            "title": "Custom Checkout Process",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Search Term Analysis",
+                            "title": "Third-Party App Integration",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Competitor Analysis",
+                            "title": "Analytics and Reporting",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Conversion Tracking",
+                            "title": "Custom Feature Development",
                             "values": [
-                                "tick",
+                                "dash",
+                                "dash",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Shopify Strategy Consulting",
+                            "values": [
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Geotargeting",
+                            "title": "Post-Launch Support & Maintenance",
                             "values": [
-                                "tick",
-                                "tick",
-                                "tick"
+                                "text:3 Months",
+                                "text:6 Months",
+                                "text:12 Months"
                             ]
                         },
                         {
-                            "title": "Performance Reporting",
+                            "title": "Enterprise-Level Scalability",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
-                        },
-                        {
-                            "title": "Continuous Optimization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Progressive Monthly Management Fee",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        }
-                    ],
-                    "title": "Features"
-                },
-                "staticRowData": {
-                    "title": "Connect With An Website Development Expert",
-                    "phone": {
-                        "text": "{{contact.phone.display}}",
-                        "link": "{{contact.phone.href}}"
-                    },
-                    "values": [
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
                         }
                     ]
+                },
+                "staticRowData": {
+                    "title": "",
+                    "phone": {
+                        "text": "",
+                        "link": ""
+                    },
+                    "values": []
                 },
                 "scrollHint": "👉 Swipe to view more"
             }
@@ -941,10 +775,10 @@
             "type": "serCta",
             "enabled": true,
             "data": {
-                "title": "Bridgeway Digital has earned hundreds of reviews praising our efficiency, expertise, and client-focused approach.",
+                "title": "BridgeWay Digital has a proven track record with hundreds of testimonials highlighting our expertise, innovation, and results.",
                 "button": {
-                    "href": "#",
-                    "text": "Client Testimonials ➜"
+                    "href": "#why-business",
+                    "text": "CLIENT TESTIMONIALS ➜"
                 },
                 "image": {
                     "src": "/images/service/ser-cta-img.webp",
@@ -961,7 +795,7 @@
                         "alt": "star"
                     },
                     "value": "4.9/5",
-                    "detail": "BASED ON OVER 500 THIRD-PARTY REVIEWS"
+                    "detail": "Based on over 600 third-party reviews."
                 }
             }
         },
@@ -1009,7 +843,11 @@
                         "answer": "Our services cater to businesses of all sizes, from startups to established enterprises, looking to build or enhance their online presence on the Shopify platform."
                     },
                     {
-                        "question": "How does BridgeWay Digital ensure the security of my Shopify store? We follow industry-standard security practices, including SSL encryption, secure payment processing, and regular updates, to safeguard your Shopify store and customer data. Does BridgeWay Digital offer training on how to manage my Shopify store?",
+                        "question": "How does BridgeWay Digital ensure the security of my Shopify store?",
+                        "answer": "We follow industry-standard security practices, including SSL encryption, secure payment processing, and regular updates, to safeguard your Shopify store and customer data."
+                    },
+                    {
+                        "question": "Does BridgeWay Digital offer training on how to manage my Shopify store?",
                         "answer": "Yes, we provide comprehensive training sessions to help you efficiently manage your Shopify store, covering tasks like product updates, order processing, and sales analysis."
                     },
                     {
@@ -1059,13 +897,13 @@
                 "title": "Boost Your Sales with BridgeWay Digital’s Shopify Website Development Services!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/contact-us"
+                    "href": "/get-a-free-quote"
                 },
-                "description": "BridgeWay Digital offers tailored Angular JS web development services that deliver high performance and superior user experiences.",
-                "highlightText": "Start your project with us today!",
+                "description": "Launch a custom Shopify website effortlessly with BridgeWay Digital. Why wait? Start today!",
+                "highlightText": "",
                 "image": {
                     "src": "/images/service/SerCtaTwo-img.webp",
-                    "alt": "Angular JS Development",
+                    "alt": "",
                     "width": 600,
                     "height": 280
                 }
@@ -1076,81 +914,64 @@
             "type": "developmentCost",
             "enabled": true,
             "data": {
-                "MainTitle": "How Much Does Angular JS Website Development Cost?",
-                "desc": "The cost of Angular JS website development can vary significantly depending on the scope and complexity of the project. Prices typically start at around $3,500 for basic applications and can go up to $60,000 for more advanced, feature-rich solutions. Each project is tailored to meet specific needs and budget requirements.",
+                "MainTitle": "How Much Do Shopify Website Development Services Cost?",
+                "desc": "The cost of Shopify website development services can vary significantly based on the specific requirements and complexity of your project. Typically, prices start around $3,000 for basic development and can increase for more customized and feature-rich solutions. Each project is tailored to meet the unique needs of your business, ensuring the best possible return on investment.",
                 "tabs": [
                     {
-                        "label": "01   Project Complexity"
+                        "label": "01 Basic Shopify Store Development"
                     },
                     {
-                        "label": "02   Custom Features"
+                        "label": "02 Advanced Shopify Customization and Features"
                     },
                     {
-                        "label": "03   Third-Party Integrations"
+                        "label": "03 Shopify App and Third-Party Integrations"
                     },
                     {
-                        "label": "04   Design Requirements"
+                        "label": "04 Cross-Platform Optimization for Shopify Stores"
                     },
                     {
-                        "label": "05   Cross-Platform Support"
+                        "label": "05 SEO and Digital Marketing Integration for Shopify"
                     },
                     {
-                        "label": "06   Team Expertise"
+                        "label": "06 Shopify Maintenance and Support"
                     }
                 ],
                 "tabContent": [
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Project Complexity",
-                        "para": "The overall complexity of your Angular JS project..."
+                        "ImgSrc": "/website/images/optimized-listing-content-for-better-product-visibility-online.webp",
+                        "title": "Basic Shopify Store Development",
+                        "para": "Basic Shopify store development focuses on creating a functional online store with essential features. This includes template selection, basic theme customization, product uploads, and setting up payment gateways. The cost for this type of development generally ranges from $2,000 to $5,000, depending on the specific needs and customization required."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
-                        "title": "Custom Features",
-                        "para": "Features like user login, admin panel, etc., increase cost..."
+                        "ImgSrc": "/website/images/cost-effective-ppc-campaign-strategy-visual.webp",
+                        "title": "Advanced Shopify Customization and Features",
+                        "para": "Advanced Shopify customization involves enhancing your online store with unique features and functionalities tailored to your business. This may include custom theme development, personalized user experiences, or specialized e-commerce functionalities. The cost for these advanced services can range from $5,000 to $10,000 or more, depending on the complexity and specific requirements."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
-                        "title": "Third-Party Integrations",
-                        "para": "APIs, payment gateways, and CRMs add to the budget..."
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
+                        "title": "Shopify App and Third-Party Integrations",
+                        "para": "Integrating apps and third-party services can significantly expand the capabilities of your Shopify store. Basic integrations with pre-built solutions generally cost between $500 and $1,500. For more complex integrations, such as custom app development or extensive synchronization with external systems, costs can increase to $5,000 or more. These integrations enhance functionality and improve overall store performance."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Design Requirements",
-                        "para": "Unique UI/UX needs impact both cost and timeline..."
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
+                        "title": "Cross-Platform Optimization for Shopify Stores",
+                        "para": "Ensuring your Shopify store performs well across multiple platforms and devices is essential for providing a seamless customer experience. Basic optimization for a single platform might cost between $1,000 and $2,500. However, optimizing your store for compatibility across various devices and browsers requires additional testing and adjustments, which can increase the total project cost."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Cross-Platform Support",
-                        "para": "Supporting mobile, tablet, and desktop adds effort..."
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
+                        "title": "SEO and Digital Marketing Integration for Shopify",
+                        "para": "Incorporating SEO and digital marketing strategies into your Shopify store is essential for driving traffic and increasing sales. Basic SEO services, including keyword optimization and meta tag creation, may add $1,000 to $2,500 to your project cost. More comprehensive digital marketing strategies, such as content marketing, PPC campaigns, and social media integration, can raise costs to $3,000 to $5,000, depending on the depth and breadth of services required."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Team Expertise",
-                        "para": "Experienced teams may cost more but deliver better quality..."
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
+                        "title": "Shopify Maintenance and Support",
+                        "para": "Your Shopify store is going to run effectively if it has ongoing maintenance and support services. Basic maintenance services, including regular updates and minor bug fixes, typically cost between $500 and $1,500 annually. For more comprehensive support packages that include 24/7 assistance, continuous monitoring, and proactive optimization, costs can range from $2,000 to $4,000 per year."
                     }
                 ],
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET YOUR FREE AUDIT →"
-                },
-                "points": [
-                    {
-                        "number": "01",
-                        "title": "Basic Shopify Store Development",
-                        "description": "Basic Shopify store development focuses on creating a functional online store with essential features. This includes template selection, basic theme customization, product uploads, and setting up payment gateways. The cost for this type of development generally ranges from $2,000 to $5,000, depending on the specific needs and customization required."
-                    },
-                    {
-                        "number": "02",
-                        "title": "Advanced Shopify Customization and Features",
-                        "description": "Advanced Shopify customization involves enhancing your online store with unique features and functionalities tailored to your business. This may include custom theme development, personalized user experiences, or specialized e-commerce functionalities. The cost for these advanced services can range from $5,000 to $10,000 or more, depending on the complexity and specific requirements."
-                    },
-                    {
-                        "number": "03",
-                        "title": "Shopify App and Third-Party Integrations",
-                        "description": "Integrating apps and third-party services can significantly expand the capabilities of your Shopify store. Basic integrations with pre-built solutions generally cost between $500 and $1,500. For more complex integrations, such as custom app development or extensive synchronization with external systems, costs can increase to $5,000 or more. These integrations enhance functionality and improve overall store performance."
-                    }
-                ]
+                    "text": "GET YOUR FREE AUDIT ➜"
+                }
             }
         },
         {
@@ -1183,7 +1004,7 @@
                         "betweenText": " or email us at ",
                         "email": "{{contact.email}}",
                         "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWayDigital advantage today!"
+                        "afterText": " to unlock the BridgeWay Digital advantage in Shopify Development today!"
                     }
                 ],
                 "toc": {
@@ -1191,38 +1012,38 @@
                     "arrowIcon": "/images/service/black-arrow.svg",
                     "links": [
                         {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
+                            "text": "Types of Shopify Website Development Services",
+                            "href": "#sub-service"
                         },
                         {
-                            "text": "Types of Amazon Marketing Services",
-                            "href": "#ppc-accordion"
+                            "text": "Shopify Website Development Services Pricing",
+                            "href": "#pricing"
                         },
                         {
-                            "text": "Amazon Marketing Challenges Abridged!",
-                            "href": "#sert-card"
+                            "text": "Best In Class Shopify Website Development Services",
+                            "href": "#feature-comparison"
                         },
                         {
-                            "text": "Can Your Amazon Store Perform Better?",
-                            "href": "#perform-card"
+                            "text": "Shopify Website Development Features",
+                            "href": "#goals"
                         },
                         {
-                            "text": "Amazon Marketing Pricing",
-                            "href": "#packages"
+                            "text": "Shopify Website Development Testimonials",
+                            "href": "#why-business"
                         },
                         {
-                            "text": "Amazon Marketing Services Comparison",
-                            "href": "#benifits"
-                        },
-                        {
-                            "text": "Amazon Marketing Services Packages & Deliverables",
+                            "text": "Shopify Website Development Deliverables",
                             "href": "#ser-table"
                         },
                         {
-                            "text": "Amazon Marketing FAQs",
-                            "href": "#faq"
+                            "text": "Shopify Website Development FAQs",
+                            "href": "#ser-faq"
                         }
-                    ]
+                    ],
+                    "button": {
+                        "text": "LEARN MORE",
+                        "href": "/get-a-free-quote"
+                    }
                 }
             }
         },
@@ -1234,7 +1055,7 @@
                 "title": "Shopify Website Development with BridgeWay Digital!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/get-a-free-quote-now"
+                    "href": "/get-a-free-quote"
                 },
                 "image": {
                     "src": "/images/service/cta-three-img.webp",
@@ -1243,7 +1064,7 @@
                     "alt": "Dynamic Web"
                 },
                 "stats": {
-                    "value": "105%",
+                    "value": "+110%",
                     "label": "LEAD INCREASE"
                 }
             }
@@ -1255,7 +1076,7 @@
             "data": {
                 "uploadLabel": "Upload Reference/Sample (can send later as well)",
                 "uploadAccessibleLabel": "Upload reference or sample file",
-                "heading": "Get Shopify Web Solutions in the shortest possible time across the globe!",
+                "heading": "Get Shopify Website Development Services in the fastest turnaround time worldwide!",
                 "eyebrow": "Engage with us on your terms.",
                 "steps": [
                     "Fill in our quick form",
@@ -1264,7 +1085,7 @@
                 ],
                 "formTitle": "Book a Consultation",
                 "formNotice": "No Payment or Credit Card Required. Initially",
-                "formDescription": "Complete the form below and we'll contact you with further instructions and details about your project.",
+                "formDescription": "Complete the form below and we’ll contact you with further instructions and details about your project.",
                 "fields": {
                     "name": {
                         "label": "Name",

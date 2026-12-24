@@ -4,6 +4,7 @@ namespace Tests\Unit;
 
 use App\Support\FrontendCache;
 use Illuminate\Http\Client\Request;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Str;
 use Tests\TestCase;
@@ -93,6 +94,21 @@ class FrontendCacheTest extends TestCase
         config(['frontend.cache.ttls.blogs' => 42]);
         foreach (['blog_page:example', 'website_blog_index:1', 'recent_blog_cards:3:'] as $key) {
             $this->assertSame(42, FrontendCache::ttlForKey($key));
+        }
+    }
+
+    public function test_a_busy_cache_fill_falls_back_without_blocking_the_page(): void
+    {
+        $this->configureCache();
+        $key = config('frontend.cache.prefix').':'.FrontendCache::version().':busy:fill';
+        $lock = Cache::store('array')->lock($key, 30);
+        $this->assertTrue($lock->get());
+
+        try {
+            $this->assertSame('available', FrontendCache::remember('busy', fn () => 'available'));
+            $this->assertSame('available', FrontendCache::remember('busy', fn () => 'wrong'));
+        } finally {
+            $lock->release();
         }
     }
 }

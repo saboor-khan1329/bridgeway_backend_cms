@@ -1,0 +1,422 @@
+{
+  "aboutCta": {
+    "url": "/about-us",
+    "sectionId": "about-cta",
+    "source": "static"
+  },
+  "aboutHero": {
+    "url": "/about-us",
+    "sectionId": "about-hero",
+    "source": "static"
+  },
+  "aboutLogosSlider": {
+    "url": "/about-us",
+    "sectionId": "about-logos-slider",
+    "source": "static"
+  },
+  "aboutOurValue": {
+    "url": "/about-us",
+    "sectionId": "about-our-value",
+    "source": "static"
+  },
+  "aboutSolution": {
+    "url": "/about-us",
+    "sectionId": "about-solution",
+    "source": "static"
+  },
+  "aboutWhyChoose": {
+    "url": "/about-us",
+    "sectionId": "about-why-choose",
+    "source": "static"
+  },
+  "amzAudience": {
+    "url": "/amazon-seo-services",
+    "sectionId": "audience",
+    "source": "pages"
+  },
+  "amzAudit": {
+    "url": "/amazon-seo-services",
+    "sectionId": "audit",
+    "source": "pages"
+  },
+  "amzBenefits": {
+    "url": "/amazon-seo-services",
+    "sectionId": "benefits",
+    "source": "pages"
+  },
+  "amzBrands": {
+    "url": "/amazon-seo-services",
+    "sectionId": "brands",
+    "source": "pages"
+  },
+  "amzCompare": {
+    "url": "/amazon-seo-services",
+    "sectionId": "compare",
+    "source": "pages"
+  },
+  "amzContact": {
+    "url": "/amazon-seo-services",
+    "sectionId": "contact",
+    "source": "pages"
+  },
+  "amzFaq": {
+    "url": "/amazon-seo-services",
+    "sectionId": "faq",
+    "source": "pages"
+  },
+  "amzGaps": {
+    "url": "/amazon-seo-services",
+    "sectionId": "gaps",
+    "source": "pages"
+  },
+  "amzHero": {
+    "url": "/amazon-seo-services",
+    "sectionId": "hero",
+    "source": "pages"
+  },
+  "amzPricing": {
+    "url": "/amazon-seo-services",
+    "sectionId": "pricing",
+    "source": "pages"
+  },
+  "amzProof": {
+    "url": "/amazon-seo-services",
+    "sectionId": "proof",
+    "source": "pages"
+  },
+  "amzResults": {
+    "url": "/amazon-seo-services",
+    "sectionId": "results",
+    "source": "pages"
+  },
+  "amzServices": {
+    "url": "/amazon-seo-services",
+    "sectionId": "services",
+    "source": "pages"
+  },
+  "amzStats": {
+    "url": "/amazon-seo-services",
+    "sectionId": "stats",
+    "source": "pages"
+  },
+  "amzSteps": {
+    "url": "/amazon-seo-services",
+    "sectionId": "process",
+    "source": "pages"
+  },
+  "amzTeam": {
+    "url": "/amazon-seo-services",
+    "sectionId": "team",
+    "source": "pages"
+  },
+  "award": {
+    "url": "/",
+    "sectionId": "award",
+    "source": "static"
+  },
+  "benefits": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "benifits",
+    "source": "pages"
+  },
+  "blogsHero": {
+    "url": "/blogs",
+    "sectionId": "blogs-hero",
+    "source": "pages"
+  },
+  "businessGrowth": {
+    "url": "/",
+    "sectionId": "business-growth",
+    "source": "static"
+  },
+  "contactHero": {
+    "url": "/get-a-free-quote",
+    "sectionId": "contact-hero",
+    "source": "pages"
+  },
+  "cta": {
+    "url": "/",
+    "sectionId": "cta",
+    "source": "static"
+  },
+  "ctaOne": {
+    "url": "/angular-development-company",
+    "sectionId": "cta-one",
+    "source": "pages"
+  },
+  "developmentCost": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "development-cost",
+    "source": "pages"
+  },
+  "experience": {
+    "url": "/",
+    "sectionId": "experience",
+    "source": "static"
+  },
+  "expertTeam": {
+    "url": "/angular-development-company",
+    "sectionId": "expert-team",
+    "source": "pages"
+  },
+  "featureComparison": {
+    "url": "/angular-development-company",
+    "sectionId": "benefits",
+    "source": "pages"
+  },
+  "floatingCtas": {
+    "url": "/",
+    "sectionId": "floating-ctas",
+    "source": "site"
+  },
+  "goals": {
+    "url": "/angular-development-company",
+    "sectionId": "goals",
+    "source": "pages"
+  },
+  "heroSection": {
+    "url": "/",
+    "sectionId": "hero",
+    "source": "static"
+  },
+  "homeBlog": {
+    "url": "/",
+    "sectionId": "home-blog",
+    "source": "static"
+  },
+  "madeTheChoice": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "made-the-choice",
+    "source": "pages"
+  },
+  "marketing": {
+    "url": "/",
+    "sectionId": "marketing",
+    "source": "static"
+  },
+  "ourHistory": {
+    "url": "/about-us",
+    "sectionId": "our-history",
+    "source": "static"
+  },
+  "partnerLogo": {
+    "url": "/about-us",
+    "sectionId": "partner-logo",
+    "source": "static"
+  },
+  "performCard": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "perform-card",
+    "source": "pages"
+  },
+  "policyContent": {
+    "url": "/privacy-policy",
+    "sectionId": "policy-content",
+    "source": "static"
+  },
+  "portHero": {
+    "url": "/portfolio",
+    "sectionId": "port-hero",
+    "source": "static"
+  },
+  "portTabs": {
+    "url": "/amazon-photography-service",
+    "sectionId": "port-tabs",
+    "source": "pages"
+  },
+  "realWorldTicker": {
+    "url": "/angular-development-company",
+    "sectionId": "real-world-ticker",
+    "source": "pages"
+  },
+  "revenueCalculate": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "revenue-calculate",
+    "source": "pages"
+  },
+  "serCall": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "ser-call",
+    "source": "pages"
+  },
+  "serContactForm": {
+    "url": "/angular-development-company",
+    "sectionId": "ser-contact-form",
+    "source": "pages"
+  },
+  "serCta": {
+    "url": "/angular-development-company",
+    "sectionId": "ser-cta",
+    "source": "pages"
+  },
+  "serCtaThree": {
+    "url": "/angular-development-company",
+    "sectionId": "ser-cta-three",
+    "source": "pages"
+  },
+  "serCtaTwo": {
+    "url": "/angular-development-company",
+    "sectionId": "ser-cta-two",
+    "source": "pages"
+  },
+  "serFaq": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "faq",
+    "source": "pages"
+  },
+  "serLogo": {
+    "url": "/angular-development-company",
+    "sectionId": "ser-logo",
+    "source": "pages"
+  },
+  "serPrice": {
+    "url": "/angular-development-company",
+    "sectionId": "ser-price",
+    "source": "pages"
+  },
+  "serTable": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "ser-table",
+    "source": "pages"
+  },
+  "serWhyBusiness": {
+    "url": "/angular-development-company",
+    "sectionId": "ser-why-business",
+    "source": "pages"
+  },
+  "sertCard": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "sert-card",
+    "source": "pages"
+  },
+  "sertContent": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "sert-content",
+    "source": "pages"
+  },
+  "sertCta": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "sert-cta",
+    "source": "pages"
+  },
+  "sertCtaThree": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "sert-cta-three",
+    "source": "pages"
+  },
+  "sertCtaTwo": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "sert-cta-two",
+    "source": "pages"
+  },
+  "sertHero": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "hero",
+    "source": "pages"
+  },
+  "sertPackages": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "packages",
+    "source": "pages"
+  },
+  "sertPpcAccordion": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "ppc-accordion",
+    "source": "pages"
+  },
+  "sertSlider": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "sert-slider",
+    "source": "pages"
+  },
+  "sertSolutions": {
+    "url": "/web-development-company",
+    "sectionId": "sert-solutions",
+    "source": "pages"
+  },
+  "sertTicker": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "sert-ticker",
+    "source": "pages"
+  },
+  "sertTwoColumn": {
+    "url": "/amazon-photography-service",
+    "sectionId": "two-col",
+    "source": "pages"
+  },
+  "serviceHero": {
+    "url": "/angular-development-company",
+    "sectionId": "hero",
+    "source": "pages"
+  },
+  "subService": {
+    "url": "/angular-development-company",
+    "sectionId": "angular-development-services",
+    "source": "pages"
+  },
+  "successGraph": {
+    "url": "/",
+    "sectionId": "success-graph",
+    "source": "static"
+  },
+  "tableOfContent": {
+    "url": "/amazon-marketing-services",
+    "sectionId": "table-of-content",
+    "source": "pages"
+  },
+  "technologies": {
+    "url": "/web-development-company",
+    "sectionId": "technologies",
+    "source": "pages"
+  },
+  "termsContent": {
+    "url": "/terms-and-conditions",
+    "sectionId": "terms-content",
+    "source": "static"
+  },
+  "vaCard": {
+    "url": "/video-animation-services",
+    "sectionId": "va-card",
+    "source": "static"
+  },
+  "vaHero": {
+    "url": "/video-animation-services",
+    "sectionId": "va-hero",
+    "source": "static"
+  },
+  "vaMedia": {
+    "url": "/video-animation-services",
+    "sectionId": "va-media",
+    "source": "static"
+  },
+  "vaProcess": {
+    "url": "/video-animation-services",
+    "sectionId": "va-process",
+    "source": "static"
+  },
+  "vaWork": {
+    "url": "/video-animation-services",
+    "sectionId": "va-work",
+    "source": "static"
+  },
+  "weBelieve": {
+    "url": "/about-us",
+    "sectionId": "we-believe",
+    "source": "static"
+  },
+  "whyBusinesses": {
+    "url": "/",
+    "sectionId": "testimonials",
+    "source": "static"
+  },
+  "whyTrust": {
+    "url": "/angular-development-company",
+    "sectionId": "why-us",
+    "source": "pages"
+  },
+  "yourTeam": {
+    "url": "/",
+    "sectionId": "your-team",
+    "source": "static"
+  }
+}

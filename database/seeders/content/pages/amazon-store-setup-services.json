@@ -1,0 +1,797 @@
+{
+    "attributes": {
+        "slug": "amazon-store-setup-services",
+        "title": "Amazon Store Setup Services | Bridgeway Digital",
+        "template": "amazon-service",
+        "is_cms_managed": true,
+        "status": true,
+        "sort_order": 0
+    },
+    "seo": {
+        "meta_title": "Amazon Store Setup Services | Bridgeway Digital",
+        "meta_description": "Amazon store setup services: Seller Central account setup, product catalog preparation and custom Brand Store design. Get a free setup quote.",
+        "seo_content": null,
+        "schema": null,
+        "microdata": null,
+        "enable_schema": true,
+        "enable_microdata": false,
+        "robots_index": "index",
+        "robots_follow": "follow",
+        "og_tags": null,
+        "canonical_url": "/amazon-store-setup-services",
+        "keywords": "Amazon Store Setup Services",
+        "og_title": "Amazon Store Setup Services | Bridgeway Digital",
+        "og_description": "Amazon store setup services: Seller Central account setup, product catalog preparation and custom Brand Store design. Get a free setup quote.",
+        "og_type": "website",
+        "og_url": "https://bridgewaydigital.com/amazon-store-setup-services",
+        "og_image": "/images/og/bridgeway-digital.png",
+        "twitter_card": "summary_large_image",
+        "twitter_title": "Amazon Store Setup Services | Bridgeway Digital",
+        "twitter_description": "Amazon store setup services: Seller Central account setup, product catalog preparation and custom Brand Store design. Get a free setup quote.",
+        "twitter_image": "/images/og/bridgeway-digital.png"
+    },
+    "images": [],
+    "sections": [
+        {
+            "id": "hero",
+            "type": "amzHero",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Store Setup Services",
+                "description": "Bridgeway Digital’s Amazon store setup services help businesses configure seller accounts, prepare product listings, and create professional branded storefronts. We combine marketplace expertise and creative design to simplify your Amazon launch and establish a strong foundation for growth.",
+                "highlight": "Build a branded shopping experience with our Amazon storefront design services.",
+                "points": [
+                    "Free Amazon store audit",
+                    "Dedicated setup specialists",
+                    "Custom storefront design"
+                ],
+                "primaryButton": {
+                    "text": "Get My Free Quote",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "See Pricing",
+                    "href": "#pricing"
+                },
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon store results shown as sales and growth charts"
+                }
+            }
+        },
+        {
+            "id": "stats",
+            "type": "amzStats",
+            "enabled": true,
+            "data": {
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
+                "logos": [
+                    {
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
+                    }
+                ]
+            }
+        },
+        {
+            "id": "gaps",
+            "type": "amzGaps",
+            "enabled": true,
+            "data": {
+                "title": "What's Holding Back Your Amazon Store Launch?",
+                "description": "Our Amazon store setup addresses the gaps in account configuration, product catalog preparation, and storefront design that can delay your launch or affect the customer shopping experience.",
+                "columns": [
+                    "What You See",
+                    "Why It Happens",
+                    "How We Fix It"
+                ],
+                "rows": [
+                    {
+                        "cells": [
+                            "Your seller account setup is delayed",
+                            "Incomplete documentation or account configuration",
+                            "Guide registration, verification, and account setup"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your products are not ready for launch",
+                            "Missing product information and incomplete listings",
+                            "Organize product data and prepare your catalog"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Shoppers struggle to explore your products",
+                            "Poor storefront structure and unclear navigation",
+                            "Design organized storefront pages with relevant product collections"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "services",
+            "type": "amzServices",
+            "enabled": true,
+            "data": {
+                "title": "What Our Amazon Store Setup Services Include",
+                "description": "Our Amazon storefront design services complement account and catalog setup, helping you establish a professional selling presence with a cohesive, brand-focused shopping experience.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
+                },
+                "cards": [
+                    {
+                        "title": "Seller Central Account Setup",
+                        "description": "We guide registration and account configuration while you complete Amazon’s required business and identity verification.",
+                        "linkText": "Set Up My Seller Account",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Brand Registry Guidance",
+                        "description": "We review brand eligibility and documentation requirements to help you prepare for enrollment and access branded selling features.",
+                        "linkText": "Check My Brand Eligibility",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Product Listing and Catalog Setup",
+                        "description": "We organize product information, create listings, and configure relevant categories and attributes to prepare your catalog for launch.",
+                        "linkText": "Prepare My Product Catalog",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "FBA and FBM Setup Guidance",
+                        "description": "We help you evaluate fulfillment options and prepare relevant inventory and shipping settings for your chosen selling model.",
+                        "linkText": "Explore My Fulfillment Options",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Storefront Architecture and Navigation",
+                        "description": "We structure homepage layouts, category pages, and product collections to help shoppers navigate your storefront and discover relevant products.",
+                        "linkText": "Plan My Storefront",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Custom Storefront Graphics and Copy",
+                        "description": "We create branded banners, product visuals, and persuasive copy that communicate your brand identity and highlight your product range.",
+                        "linkText": "Design My Storefront Graphics",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Brand Store Development",
+                        "description": "For eligible brands, we build Amazon Brand Store pages using supported modules, shoppable content, and organized product grids.",
+                        "linkText": "Build My Brand Store",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Store Submission and Launch Support",
+                        "description": "We review completed storefronts and support submission for Amazon’s approval, addressing moderation feedback within the agreed project scope.",
+                        "linkText": "Prepare My Store for Launch",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "benefits",
+            "type": "amzBenefits",
+            "enabled": true,
+            "data": {
+                "title": "What Makes an Effective Amazon Store Design?",
+                "description": "Our Amazon brand store design focuses on how shoppers explore your products, understand your brand, and move from initial interest to purchasing decisions.",
+                "cards": [
+                    {
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Clear Brand Positioning",
+                        "description": "Communicate your brand identity through consistent imagery, messaging, and visual elements that distinguish your products from competitors."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Intuitive Category Navigation",
+                        "description": "Organize storefront pages around shopping needs, helping customers find relevant products without confusing menus or unnecessary browsing."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "Organized Product Collections",
+                        "description": "Group related products, bestsellers, and complementary items to encourage product discovery and relevant cross-selling opportunities."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Shoppable Images and Product Tiles",
+                        "description": "Connect visual content with relevant product listings, allowing shoppers to explore product features and purchase options."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Mobile-Friendly Store Layouts",
+                        "description": "Build layouts that maintain clear navigation, readable content, and engaging product presentation across mobile and desktop devices."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Campaign-Specific Landing Pages",
+                        "description": "Create dedicated pages aligned with Sponsored Brands campaigns, seasonal promotions, product launches, and featured collections."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
+                    }
+                ],
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
+                }
+            }
+        },
+        {
+            "id": "proof",
+            "type": "amzProof",
+            "enabled": true,
+            "data": {
+                "title": "We don’t promise performance — we prove it.",
+                "slides": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
+                    }
+                ],
+                "button": {
+                    "text": "Let's Set Up Your Amazon Store",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "type": "amzSteps",
+            "enabled": true,
+            "data": {
+                "title": "What You Need to Set Up Your Amazon Store",
+                "paragraphs": [
+                    "A successful Amazon store setup starts with accurate business information, complete product data, and the appropriate account permissions.",
+                    "We help you identify missing requirements before implementation, reducing avoidable delays during account preparation and storefront development."
+                ],
+                "steps": [
+                    {
+                        "title": "Business and Account Information",
+                        "description": "Prepare business, banking, and verification details, submitting sensitive information directly through Amazon."
+                    },
+                    {
+                        "title": "Brand Registry Eligibility",
+                        "description": "Confirm Brand Registry enrollment and applicable trademark requirements before creating a branded storefront."
+                    },
+                    {
+                        "title": "Product Catalog Details",
+                        "description": "Provide SKUs, specifications, pricing, product images, and existing ASINs for accurate catalog preparation."
+                    },
+                    {
+                        "title": "Fulfillment and Inventory Preparation",
+                        "description": "Choose FBA or FBM and prepare inventory, shipping arrangements, and fulfillment requirements."
+                    },
+                    {
+                        "title": "Brand Assets and Creative Direction",
+                        "description": "Provide your logo, brand guidelines, imagery, and messaging for consistent storefront design."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pricing",
+            "type": "amzPricing",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Store Setup Services Pricing",
+                "pointsTitle": "Find Your Setup Plan",
+                "points": [
+                    "Seller account configuration",
+                    "Product listings and catalog",
+                    "Storefront pages and navigation",
+                    "Branded creative assets",
+                    "Launch support"
+                ],
+                "plans": [
+                    {
+                        "title": "Seller Launch",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "New sellers preparing their accounts and initial product catalog.",
+                        "features": [
+                            "Seller account configuration",
+                            "Initial listing setup",
+                            "Storefront pages and navigation: not included",
+                            "Listing content",
+                            "Account readiness"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Brand Store",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Brands requiring Amazon store design services for existing accounts.",
+                        "features": [
+                            "Existing account required",
+                            "Existing catalog review",
+                            "Custom storefront",
+                            "Storefront graphics",
+                            "Store submission support"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Complete Store Setup",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Businesses requiring complete account setup, catalog preparation, and storefront design.",
+                        "features": [
+                            "Seller account configuration",
+                            "Comprehensive catalog setup",
+                            "Custom storefront",
+                            "Listing and storefront content",
+                            "Account and storefront launch"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Choose Bridgeway as Your Amazon Storefront Design Agency?",
+                "highlight": "Bridgeway",
+                "labelHeading": "What You Get",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Team",
+                    "Freelancer or VA"
+                ],
+                "rows": [
+                    {
+                        "label": "Amazon setup expertise",
+                        "ours": "Amazon-focused specialists",
+                        "others": [
+                            "Depends on internal experience",
+                            "Varies by specialization"
+                        ]
+                    },
+                    {
+                        "label": "Storefront design",
+                        "ours": "Custom branded storefronts",
+                        "others": [
+                            "Requires dedicated design expertise",
+                            "Individual creative capabilities"
+                        ]
+                    },
+                    {
+                        "label": "Catalog and creative coordination",
+                        "ours": "Integrated listing and design support",
+                        "others": [
+                            "Coordination across internal teams",
+                            "Depends on project scope"
+                        ]
+                    },
+                    {
+                        "label": "Project costs",
+                        "ours": "Customized setup packages",
+                        "others": [
+                            "Staffing and software expenses",
+                            "Hourly or project-based fees"
+                        ]
+                    },
+                    {
+                        "label": "Launch support",
+                        "ours": "Account and storefront preparation",
+                        "others": [
+                            "Internally managed",
+                            "Depends on agreed deliverables"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "team",
+            "type": "amzTeam",
+            "enabled": true,
+            "data": {
+                "title": "How We Prepare Your Store for Launch",
+                "description": "Our specialists review account settings, catalog information, and Amazon storefront design to identify issues affecting launch readiness, shopping experience, and compliance with Amazon's requirements.",
+                "points": [
+                    "Amazon marketplace specialists",
+                    "Dedicated creative support",
+                    "Pre-launch quality checks"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
+                },
+                "cards": [
+                    {
+                        "title": "Account Configuration Review",
+                        "description": "We review relevant selling settings and identify missing information that could delay account setup or launch preparation."
+                    },
+                    {
+                        "title": "Product Catalog Accuracy",
+                        "description": "We verify product information, ASINs, attributes, and catalog organization to maintain accurate and consistent product presentation."
+                    },
+                    {
+                        "title": "Store Navigation Testing",
+                        "description": "We check storefront menus, page structure, and browsing paths to ensure shoppers can easily discover relevant products."
+                    },
+                    {
+                        "title": "Brand Identity Consistency",
+                        "description": "We review imagery, colors, messaging, and graphic elements to maintain consistent branding throughout your storefront pages."
+                    },
+                    {
+                        "title": "Mobile and Desktop Preview",
+                        "description": "We preview storefront layouts across devices to assess image presentation, content readability, and ease of navigation."
+                    },
+                    {
+                        "title": "Product Tile and Link Verification",
+                        "description": "We check product tiles and linked listings to ensure shoppers are directed to the appropriate products."
+                    },
+                    {
+                        "title": "Amazon Content Policy Review",
+                        "description": "We review storefront copy, images, and promotional content against applicable Amazon policies to reduce moderation rejection risks."
+                    },
+                    {
+                        "title": "Final Submission Readiness",
+                        "description": "We review completed deliverables and outstanding requirements before submitting eligible storefronts for Amazon's moderation and approval."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audience",
+            "type": "amzAudience",
+            "enabled": true,
+            "data": {
+                "title": "Who We Work With",
+                "description": "Our Amazon store setup services support businesses entering Amazon for the first time and established sellers looking to improve their branded shopping experience.",
+                "cards": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
+                        },
+                        "title": "First-Time Amazon Sellers",
+                        "description": "Establish your selling presence with account setup guidance, product catalog preparation, and the essential requirements for launching on Amazon.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "Established Brands Entering Amazon",
+                        "description": "Bring your existing brand to Amazon with consistent product presentation, organized listings, and a marketplace-ready selling presence.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "Sellers Creating Their First Brand Store",
+                        "description": "Build your first Amazon Brand Store with organized product collections, consistent brand imagery, and intuitive navigation.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "Brands Redesigning Existing Storefronts",
+                        "description": "Our Amazon storefront design service refreshes outdated layouts and reorganizes product collections around evolving customer needs.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audit",
+            "type": "amzAudit",
+            "enabled": true,
+            "data": {
+                "title": "Plan Your Amazon Store Setup With Our Experts",
+                "description": "Whether you're starting from scratch or redesigning your storefront, we assess your current requirements before recommending a setup plan aligned with your goals.",
+                "groups": [
+                    {
+                        "title": "Assess Your Current Amazon Readiness",
+                        "description": "We start by reviewing your business, account status, and existing resources.",
+                        "redCrosses": false,
+                        "items": [
+                            "Seller account and registration status",
+                            "Brand Registry eligibility",
+                            "Product catalog readiness",
+                            "Fulfillment and inventory requirements",
+                            "Available brand and creative assets"
+                        ]
+                    },
+                    {
+                        "title": "Define Your Store Setup Plan",
+                        "description": "Based on our findings, we scope account setup and Amazon storefront design services.",
+                        "redCrosses": false,
+                        "items": [
+                            "Required account configuration",
+                            "Product listing and catalog requirements",
+                            "Storefront structure and navigation",
+                            "Custom graphics and content needs",
+                            "Project costs and launch timeline"
+                        ]
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
+                "button": {
+                    "text": "Get My Free Store Setup Quote",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "faq",
+            "type": "amzFaq",
+            "enabled": true,
+            "data": {
+                "title": "Frequently Asked Questions",
+                "description": "Find answers to common questions about Amazon seller registration, storefront design, pricing, account ownership, and launch requirements before starting your project.",
+                "items": [
+                    {
+                        "question": "How Much Do Amazon Store Setup Services Cost?",
+                        "answer": "Our pricing depends on catalog size, account requirements, and storefront complexity. Amazon charges no separate fee to create an eligible Brand Store, although its Professional selling plan costs $39.99 per month plus applicable selling fees."
+                    },
+                    {
+                        "question": "What Is the Difference Between an Amazon Seller Account and an Amazon Brand Store?",
+                        "answer": "A seller account allows you to manage product listings, inventory, orders, and payments. A Brand Store is a customized shopping destination where eligible brands showcase products, collections, and branded content on Amazon."
+                    },
+                    {
+                        "question": "Do I Need Brand Registry to Create an Amazon Storefront?",
+                        "answer": "Yes. Sellers generally need a Professional selling account, Amazon Brand Registry enrollment, and access to Amazon Ads to create a branded storefront. Eligible vendors can create Brand Stores without seller Brand Registry enrollment."
+                    },
+                    {
+                        "question": "How Long Does Amazon Store Setup Take?",
+                        "answer": "Setup timelines depend on account readiness, catalog size, and storefront complexity. Amazon typically reviews submitted Brand Stores within 24 hours, although moderation can take up to three business days, with revisions potentially extending the timeline."
+                    },
+                    {
+                        "question": "Can You Set Up My Store if I Don't Have a Seller Account?",
+                        "answer": "Yes. We guide you through registration and assist with account configuration. You will need to provide your business and billing information and complete Amazon's required identity verification directly."
+                    },
+                    {
+                        "question": "Can I Use Your Amazon Storefront Design Service Without Account Setup?",
+                        "answer": "Yes. If you already have an eligible seller account, we can focus exclusively on storefront layout, category navigation, product collections, and branded creative assets without repeating your existing account setup."
+                    },
+                    {
+                        "question": "Can You Design Amazon Storefront Pages for Multiple Product Categories?",
+                        "answer": "Yes. We organize storefronts around relevant product categories, with customized page layouts, product collections, and intuitive navigation that help shoppers discover products and explore complementary items across your catalog."
+                    },
+                    {
+                        "question": "Will I Retain Ownership and Control of My Amazon Seller Account?",
+                        "answer": "Yes. Your business retains ownership and control of its seller account. Our team should receive only the necessary access through Amazon's authorized partner permissions, without requiring your primary login credentials."
+                    },
+                    {
+                        "question": "Should I Choose FBA or FBM When Setting Up My Amazon Store?",
+                        "answer": "FBA allows Amazon to handle storage, packing, shipping, and applicable customer service. FBM gives you control over fulfillment directly or through a logistics partner. Choose based on inventory, costs, and operational capacity."
+                    },
+                    {
+                        "question": "How Can Customers Find My Amazon Brand Store?",
+                        "answer": "Shoppers can discover your Brand Store through product detail page brand links, eligible Amazon search results, and Sponsored Brands ads. You can also drive traffic through your website, email campaigns, and social media."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "contact",
+            "type": "amzContact",
+            "enabled": true,
+            "data": {
+                "title": "Contact Us",
+                "description": "Tell us about your brand, product catalog, and store setup requirements. Our experts will recommend a tailored solution for your Amazon launch.",
+                "service": "Amazon Store Setup Services",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
+                    },
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
+                    },
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
+                    },
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
+                    },
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
+                    },
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
+                    }
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
+                }
+            }
+        }
+    ]
+}

@@ -19,9 +19,9 @@ class WebsiteContentSeederTest extends TestCase
     public function test_fresh_database_has_authored_content_and_reruns_preserve_editor_changes(): void
     {
         $this->seed([WebsiteContentSeeder::class, SiteSettingSeeder::class, NavigationSeeder::class]);
-        $this->assertSame(12, ContentPage::where('is_cms_managed', true)->where('template', '!=', 'global')->count());
-        $this->assertSame(9, Service::count());
-        $this->assertSame(16, Blog::count());
+        $this->assertSame(17, ContentPage::where('is_cms_managed', true)->where('template', '!=', 'global')->count());
+        $this->assertSame(8, Service::count());
+        $this->assertSame(3, Blog::count());
         $this->assertGreaterThan(1000, ContentBlockField::count());
         foreach (ContentPage::where('template', '!=', 'global')->get() as $page) {
             $this->getJson('/api/frontend/pages/'.$page->slug)->assertOk()
@@ -49,9 +49,9 @@ class WebsiteContentSeederTest extends TestCase
         $home->contentBlocks()->first()->delete();
         $blocks = $home->contentBlocks()->count();
         $this->seed(WebsiteContentSeeder::class);
-        $this->assertSame(18, ContentPage::count());
-        $this->assertSame(16, Blog::count());
-        $this->assertSame(9, Service::count());
+        $this->assertSame(23, ContentPage::count());
+        $this->assertSame(3, Blog::count());
+        $this->assertSame(8, Service::count());
         $this->assertSame('Editor title', $home->fresh()->title);
         $this->assertFalse($home->fresh()->status);
         $this->assertSame('Editor SEO', $home->fresh()->seo->meta_title);

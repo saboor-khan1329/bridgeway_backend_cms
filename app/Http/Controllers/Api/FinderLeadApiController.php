@@ -92,7 +92,7 @@ class FinderLeadApiController extends Controller
             'spam_reasons' => $assessment['reasons'],
             'captcha_passed' => $assessment['captcha_passed'],
             'meta' => [
-                'ip' => $request->header('CF-Connecting-IP') ?: $request->ip(),
+                'ip' => $request->ip(),
                 'user_agent' => mb_substr((string) $request->userAgent(), 0, 500),
                 'source_url' => $validated['source_url'] ?? null,
                 'area_name' => $area?->name,

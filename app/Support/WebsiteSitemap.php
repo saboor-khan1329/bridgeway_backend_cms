@@ -14,7 +14,6 @@ class WebsiteSitemap
     {
         $groups = [
             'pages' => $this->contentPages()
-                ->merge($this->rootServiceAliases())
                 ->merge($this->staticPages())
                 ->unique('path')
                 ->sortBy(fn (array $entry) => $entry['path'] === '/' ? '' : $entry['path'])
@@ -66,6 +65,12 @@ class WebsiteSitemap
     /** @return Collection<int, array<string, mixed>> */
     private function servicePages(): Collection
     {
+        // A CMS page (even a draft) or static page with the same slug owns the root URL.
+        $ownedSlugs = array_merge(
+            ContentPage::query()->where('is_cms_managed', true)->pluck('slug')->all(),
+            StaticPageOwnership::SLUGS
+        );
+
         return Service::query()
             ->where('status', true)
             ->whereHas('slug')
@@ -75,34 +80,16 @@ class WebsiteSitemap
             ->with(['slug', 'seo'])
             ->orderBy('title')
             ->get()
-            ->filter(fn (Service $service) => $service->slug?->slug && $this->isIndexable($service))
+            ->filter(fn (Service $service) => $service->slug?->slug
+                && ! in_array($service->slug->slug, $ownedSlugs, true)
+                && $this->isIndexable($service))
             ->map(fn (Service $service) => $this->entry(
-                '/service/'.$service->slug->slug,
+                '/'.$service->slug->slug,
                 $service->updated_at,
                 '0.8',
                 'weekly',
                 ['slug' => $service->slug->slug, 'type' => 'service_page']
             ));
-    }
-
-    /** @return Collection<int, array<string, mixed>> */
-    private function rootServiceAliases(): Collection
-    {
-        $contentPageSlugs = ContentPage::query()
-            ->where('is_cms_managed', true)
-            ->pluck('slug')
-            ->all();
-
-        return $this->servicePages()
-            ->reject(fn (array $entry) => in_array($entry['slug'] ?? null, array_merge($contentPageSlugs, StaticPageOwnership::SLUGS), true))
-            ->map(function (array $entry): array {
-                $slug = (string) $entry['slug'];
-                $entry['path'] = '/'.$slug;
-                $entry['type'] = 'root_service_alias';
-                $entry['priority'] = '0.7';
-
-                return $entry;
-            });
     }
 
     /** @return Collection<int, array<string, mixed>> */

@@ -1,5 +1,7 @@
 # Content ownership
 
+For the current cross-application guide, start with [the project documentation](../docs/README.md). The detailed backend notes remain in `docs/PROJECT_ARCHITECTURE.md`, `docs/SECTION_EDITOR.md`, and `docs/INTEGRATION_MAP.md`.
+
 This checkout uses the existing Laravel 10 CMS/PostgreSQL backend and Next.js App Router.
 There is no Payload installation or second backend.
 
@@ -65,10 +67,11 @@ outside APIs/admin editing, and copies only their forms/feeds into global docume
 copy and SEO were exported before changing ownership. Static URLs are reserved in CMS validation,
 APIs and the sitemap. Historical records are retained for recovery, not used as runtime content.
 
-WebsiteContentSeeder initializes 12 routable CMS pages, six global documents, nine Development
-services and 16 blogs. Backend fixtures are only for initialization: APIs never read them.
+WebsiteContentSeeder initializes 10 routable CMS pages, six global documents, eight Development
+services and three blogs. Backend fixtures are only for initialization: APIs never read them.
 Reruns preserve editor changes, drafts and removed sections. Frontend static pages are not seeded.
-Transfer later editorial changes using database/media backups.
+To bring an existing database in line with updated fixtures, run php artisan content:apply-live
+(preview), take a backup, then repeat with --force. Transfer later editorial changes using database/media backups.
 
 Verify with backend php artisan test, frontend npm test and npm run build with the API available.
 Generate sitemaps with php artisan sitemap:generate --force.

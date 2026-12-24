@@ -1,0 +1,798 @@
+{
+    "attributes": {
+        "slug": "amazon-account-management-services",
+        "title": "Amazon Account Management Services | Bridgeway Digital",
+        "template": "amazon-service",
+        "is_cms_managed": true,
+        "status": true,
+        "sort_order": 0
+    },
+    "seo": {
+        "meta_title": "Amazon Account Management Services | Bridgeway Digital",
+        "meta_description": "Amazon account management services covering listings, PPC, account health and seller support, led by a dedicated manager. Get a free account audit.",
+        "seo_content": null,
+        "schema": null,
+        "microdata": null,
+        "enable_schema": true,
+        "enable_microdata": false,
+        "robots_index": "index",
+        "robots_follow": "follow",
+        "og_tags": null,
+        "canonical_url": "/amazon-account-management-services",
+        "keywords": "Amazon Account Management Services",
+        "og_title": "Amazon Account Management Services | Bridgeway Digital",
+        "og_description": "Amazon account management services covering listings, PPC, account health and seller support, led by a dedicated manager. Get a free account audit.",
+        "og_type": "website",
+        "og_url": "https://bridgewaydigital.com/amazon-account-management-services",
+        "og_image": "/images/og/bridgeway-digital.png",
+        "twitter_card": "summary_large_image",
+        "twitter_title": "Amazon Account Management Services | Bridgeway Digital",
+        "twitter_description": "Amazon account management services covering listings, PPC, account health and seller support, led by a dedicated manager. Get a free account audit.",
+        "twitter_image": "/images/og/bridgeway-digital.png"
+    },
+    "images": [],
+    "sections": [
+        {
+            "id": "hero",
+            "type": "amzHero",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Account Management Services",
+                "description": "Bridgeway Digital’s Amazon account management services handle your day-to-day Seller Central operations, including listing management, advertising, account monitoring, and seller support. We coordinate ongoing optimization and performance reporting so you can focus on growing your business.",
+                "highlight": "Partner with an Amazon account management agency that manages your operations while you retain control.",
+                "points": [
+                    "Free Amazon store audit",
+                    "Dedicated Amazon account manager",
+                    "Integrated SEO and PPC management"
+                ],
+                "primaryButton": {
+                    "text": "Get My Free Account Audit",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "View Pricing",
+                    "href": "#pricing"
+                },
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon store results shown as sales and growth charts"
+                }
+            }
+        },
+        {
+            "id": "stats",
+            "type": "amzStats",
+            "enabled": true,
+            "data": {
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
+                "logos": [
+                    {
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
+                    }
+                ]
+            }
+        },
+        {
+            "id": "gaps",
+            "type": "amzGaps",
+            "enabled": true,
+            "data": {
+                "title": "What's Preventing Your Amazon Account From Operating Efficiently?",
+                "description": "Recurring listing issues, disconnected campaigns, and growing workloads make Amazon accounts difficult to manage. Our Amazon marketplace management brings these responsibilities together under one dedicated team.",
+                "columns": [
+                    "What You See",
+                    "Why It Happens",
+                    "How We Fix It"
+                ],
+                "rows": [
+                    {
+                        "cells": [
+                            "Recurring listing errors and account health concerns.",
+                            "Account monitoring and issue resolution are inconsistent.",
+                            "We monitor account health, identify listing issues, and coordinate corrective actions."
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Advertising generates traffic, but sales remain below expectations.",
+                            "PPC campaigns and listing optimization operate independently.",
+                            "We align advertising, keywords, and listing improvements to support conversions."
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Daily account responsibilities leave little time for business growth.",
+                            "Increasing operational demands exceed your team's capacity.",
+                            "Our Amazon seller management services handle operational tasks and keep you informed."
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "services",
+            "type": "amzServices",
+            "enabled": true,
+            "data": {
+                "title": "What Our Amazon Seller Account Management Services Include",
+                "description": "Our Amazon seller account management coordinates account operations, listing maintenance, advertising, and performance monitoring to keep your marketplace activities aligned with your business objectives.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
+                },
+                "cards": [
+                    {
+                        "title": "Amazon Seller Central Management Services",
+                        "description": "We manage account settings, product information, and ongoing Seller Central tasks to maintain an organized and operationally efficient selling account.",
+                        "linkText": "Manage My Seller Account",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Listing and Catalog Management",
+                        "description": "We maintain catalog accuracy, update product listings, and optimize titles, bullet points, and backend search terms to support organic visibility.",
+                        "linkText": "Optimize My Catalog",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon PPC Management",
+                        "description": "We manage Sponsored Products, Sponsored Brands, and display campaigns, adjusting bids, targeting, and budgets based on advertising performance.",
+                        "linkText": "Improve My Ad Performance",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Account Health Monitoring",
+                        "description": "We monitor performance notifications, identify policy and listing concerns, and coordinate corrective actions to reduce potential operational disruptions.",
+                        "linkText": "Protect My Account Health",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Seller Support and Issue Resolution",
+                        "description": "We handle Seller Support inquiries, troubleshoot catalog and technical issues, and follow up on cases requiring Amazon's intervention.",
+                        "linkText": "Resolve My Account Issues",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon Brand Management Services",
+                        "description": "We maintain consistent brand messaging across product listings, A+ Content, and storefronts to strengthen brand presence and improve the shopping experience.",
+                        "linkText": "Strengthen My Brand",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Product Launch Coordination",
+                        "description": "We coordinate listing readiness, keyword research, and advertising setup to prepare new products for launch and monitor initial performance.",
+                        "linkText": "Manage My Product Launch",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Performance Reporting and Analytics",
+                        "description": "We track sales, sessions, conversion rates, and advertising metrics to guide optimization decisions and keep you informed of account performance.",
+                        "linkText": "Review My Account Performance",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "benefits",
+            "type": "amzBenefits",
+            "enabled": true,
+            "data": {
+                "title": "Run a More Efficient Business With Full Amazon Account Management",
+                "description": "Our Amazon store management services streamline daily operations, coordinate specialist activities, and improve performance visibility without requiring you to manage every marketplace task yourself.",
+                "cards": [
+                    {
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Reduce Operational Bottlenecks",
+                        "description": "Spend less time following up on support cases, correcting catalog errors, and coordinating multiple service providers."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Maintain Listing Accuracy",
+                        "description": "Keep product information consistent and current so shoppers can make informed purchasing decisions."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "Coordinate Organic and Paid Growth",
+                        "description": "Align search optimization with advertising strategies to ensure both channels support the same business objectives."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Detect Account Issues Earlier",
+                        "description": "Monitor account notifications and address emerging concerns before they develop into more significant operational problems."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Gain Greater Performance Visibility",
+                        "description": "Understand changes in sales, traffic, conversion rates, and advertising efficiency through ongoing performance reporting."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Focus on Growing Your Business",
+                        "description": "Delegate recurring marketplace responsibilities while retaining account ownership, decision-making authority, and time for strategic growth."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
+                    }
+                ],
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
+                }
+            }
+        },
+        {
+            "id": "proof",
+            "type": "amzProof",
+            "enabled": true,
+            "data": {
+                "title": "We don’t promise performance — we prove it.",
+                "slides": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
+                    }
+                ],
+                "button": {
+                    "text": "Let Us Manage Your Account",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "type": "amzSteps",
+            "enabled": true,
+            "data": {
+                "title": "How We Manage Your Amazon Account From Day One",
+                "paragraphs": [
+                    "**A Structured Transition With Clear Responsibilities**",
+                    "Our Amazon seller account management begins with an assessment of your existing operations, performance, and internal responsibilities.",
+                    "We establish a clear management scope, align priorities with your business objectives, and coordinate execution while you retain account ownership and control."
+                ],
+                "steps": [
+                    {
+                        "title": "Assess Your Existing Account",
+                        "description": "We review account health, listing performance, advertising efficiency, and existing operational challenges."
+                    },
+                    {
+                        "title": "Establish Scope and Account Access",
+                        "description": "We agree on management responsibilities and establish authorized account access without sharing your login credentials."
+                    },
+                    {
+                        "title": "Set Operational Priorities",
+                        "description": "We prioritize existing account issues, performance gaps, and growth opportunities based on your business objectives."
+                    },
+                    {
+                        "title": "Coordinate Management and Execution",
+                        "description": "Your dedicated account manager coordinates specialist activities across listings, advertising, account monitoring, and seller support."
+                    },
+                    {
+                        "title": "Monitor Performance and Refine Strategies",
+                        "description": "We review performance data and refine your Amazon marketplace management strategy as business priorities evolve."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pricing",
+            "type": "amzPricing",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Account Management Services Pricing",
+                "pointsTitle": "Find Your Management Plan",
+                "points": [
+                    "Products managed",
+                    "Account monitoring",
+                    "Listing management",
+                    "PPC management",
+                    "Seller and technical support"
+                ],
+                "plans": [
+                    {
+                        "title": "Standard",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Ideal for sellers needing ongoing management of a smaller catalog.",
+                        "features": [
+                            "1–5 products",
+                            "Account monitoring",
+                            "Listing management",
+                            "PPC management",
+                            "Seller and technical support"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Business",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Amazon seller account management services for growing brands expanding their catalogs.",
+                        "features": [
+                            "6–10 products",
+                            "Account monitoring",
+                            "Listing management",
+                            "PPC management",
+                            "Seller and technical support"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Enterprise",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Designed for established brands requiring management across larger product catalogs.",
+                        "features": [
+                            "11–15 products",
+                            "Account monitoring",
+                            "Listing management",
+                            "PPC management",
+                            "Seller and technical support"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Choose Bridgeway as Your Amazon Account Management Agency?",
+                "highlight": "Bridgeway",
+                "labelHeading": "What You Get",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Hire",
+                    "Freelancer or VA"
+                ],
+                "rows": [
+                    {
+                        "label": "Account responsibility",
+                        "ours": "Dedicated account manager and specialist team",
+                        "others": [
+                            "Individual employee or internal team",
+                            "Individual contractor"
+                        ]
+                    },
+                    {
+                        "label": "Specialist expertise",
+                        "ours": "SEO, PPC, listing management, and seller support",
+                        "others": [
+                            "Depends on employee expertise",
+                            "Specific skill set"
+                        ]
+                    },
+                    {
+                        "label": "Operational coverage",
+                        "ours": "Coordinated Amazon store management",
+                        "others": [
+                            "Depends on team capacity",
+                            "Defined task scope"
+                        ]
+                    },
+                    {
+                        "label": "Reporting and accountability",
+                        "ours": "Performance reporting and dedicated point of contact",
+                        "others": [
+                            "Internally managed reporting",
+                            "Varies by engagement"
+                        ]
+                    },
+                    {
+                        "label": "Management costs",
+                        "ours": "Defined management package",
+                        "others": [
+                            "Salary, benefits, and tools",
+                            "Hourly or project-based fees"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "team",
+            "type": "amzTeam",
+            "enabled": true,
+            "data": {
+                "title": "How Our Dedicated Team Measures Amazon Account Performance",
+                "description": "Our Amazon marketplace management services combine specialist expertise with ongoing performance analysis, giving you visibility into account health, product performance, and the impact of optimization.",
+                "points": [
+                    "Dedicated Amazon account manager",
+                    "SEO and PPC specialist support",
+                    "Data-driven performance reporting"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
+                },
+                "cards": [
+                    {
+                        "title": "Account Health Monitoring",
+                        "description": "Through Amazon Seller Central management, we review account health indicators and performance notifications to identify issues requiring attention."
+                    },
+                    {
+                        "title": "Listing Status and Availability",
+                        "description": "We monitor listing status, suppressed ASINs, and catalog errors that could prevent shoppers from finding or purchasing your products."
+                    },
+                    {
+                        "title": "Organic Keyword Visibility",
+                        "description": "We track relevant keyword rankings and search visibility to evaluate listing optimization performance and identify opportunities for organic growth."
+                    },
+                    {
+                        "title": "Product Traffic and Clicks",
+                        "description": "We analyze sessions, available impression data, and click-through rates to understand how effectively your products attract potential customers."
+                    },
+                    {
+                        "title": "Conversion Rate Performance",
+                        "description": "We evaluate product-level conversion rates to identify listings that attract traffic but require further improvements to generate purchases."
+                    },
+                    {
+                        "title": "Product-Level Sales Analysis",
+                        "description": "We assess units sold and sales revenue by product to identify high-performing ASINs and products requiring additional strategic attention."
+                    },
+                    {
+                        "title": "Advertising Efficiency",
+                        "description": "We track ACoS, ROAS, and TACoS to evaluate advertising efficiency and its contribution to overall marketplace sales."
+                    },
+                    {
+                        "title": "Overall Revenue and Growth Trends",
+                        "description": "We compare account performance over time to identify revenue trends and prioritize management decisions based on measurable business outcomes."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audience",
+            "type": "amzAudience",
+            "enabled": true,
+            "data": {
+                "title": "Who Our Amazon Seller Management Services Support",
+                "description": "Our Amazon store management services adapt to your catalog size, marketplace experience, and internal resources, providing operational support at different stages of business growth.",
+                "cards": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
+                        },
+                        "title": "New Amazon Sellers",
+                        "description": "We handle account setup, product listings, and advertising preparation to establish a strong foundation for your Amazon business.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "Private Label Brands",
+                        "description": "We manage listings, brand content, and advertising to maintain consistent brand positioning and strengthen product visibility on Amazon.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "Established Brands and Manufacturers",
+                        "description": "Our Amazon seller account management coordinates catalog maintenance, advertising, and performance reporting across multiple product lines to support sustained growth.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "Businesses Outsourcing Amazon Operations",
+                        "description": "Delegate recurring account responsibilities to our specialist team while maintaining oversight of budgets, performance, and strategic business decisions.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audit",
+            "type": "amzAudit",
+            "enabled": true,
+            "data": {
+                "title": "Get a Free Amazon Account Audit From Our Team",
+                "description": "Our free account audit identifies potential gaps across your Amazon operations and helps determine which management responsibilities require dedicated support.",
+                "groups": [
+                    {
+                        "title": "Identify Your Account's Operational Gaps",
+                        "description": "We assess your existing account practices to identify opportunities for improving operational efficiency and marketplace performance.",
+                        "redCrosses": false,
+                        "items": [
+                            "Review listing quality and catalog issues",
+                            "Identify gaps in account health monitoring",
+                            "Assess advertising and optimization opportunities",
+                            "Evaluate unresolved operational challenges",
+                            "Identify opportunities to reduce management workload"
+                        ]
+                    },
+                    {
+                        "title": "Find the Right Management Solution for Your Business",
+                        "description": "Our Amazon marketplace management services are tailored to your account requirements, operational priorities, and business objectives.",
+                        "redCrosses": false,
+                        "items": [
+                            "Establish your Amazon account management priorities",
+                            "Define responsibilities and specialist support",
+                            "Agree on account access and reporting requirements",
+                            "Clarify package inclusions and applicable fees",
+                            "Outline onboarding requirements and next steps"
+                        ]
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
+                "button": {
+                    "text": "",
+                    "href": ""
+                }
+            }
+        },
+        {
+            "id": "faq",
+            "type": "amzFaq",
+            "enabled": true,
+            "data": {
+                "title": "Frequently Asked Questions About Amazon Account Management Services",
+                "description": "Find clear answers about our management responsibilities, pricing, account access, and performance reporting to make an informed decision about outsourcing your Amazon operations.",
+                "items": [
+                    {
+                        "question": "What Does an Amazon Account Manager Do?",
+                        "answer": "An Amazon account manager coordinates day-to-day marketplace responsibilities, including account monitoring, catalog maintenance, seller support, and performance reviews. Your dedicated manager oversees agreed priorities and coordinates specialist activities across your Amazon business."
+                    },
+                    {
+                        "question": "How Much Do Amazon Account Management Services Cost?",
+                        "answer": "Management fees depend on catalog size, operational complexity, and service requirements. We review your account and recommend a suitable management package, clarifying its scope, deliverables, and applicable costs before you commit."
+                    },
+                    {
+                        "question": "What Is Included in Amazon Seller Account Management?",
+                        "answer": "Our Amazon seller account management services cover account monitoring, listing management, advertising optimization, seller support, and performance reporting. Specific responsibilities and deliverables are confirmed according to your selected management package and business requirements."
+                    },
+                    {
+                        "question": "Are PPC and Listing Optimization Included in Your Amazon Store Management Services?",
+                        "answer": "PPC and listing optimization are part of our broader Amazon management offering. We confirm their inclusion, service limits, and any separate advertising or creative costs when establishing your management scope."
+                    },
+                    {
+                        "question": "What Do Your Amazon Brand Management Services Cover?",
+                        "answer": "Our Amazon brand management focuses on maintaining consistent brand presentation across product listings, eligible A+ Content, and storefronts. Specialized creative projects and brand protection requirements are scoped according to your business needs."
+                    },
+                    {
+                        "question": "How Do You Access My Amazon Seller Central Account?",
+                        "answer": "We use Amazon's authorized third-party access rather than requesting your login credentials. We agree on the permissions required for our Amazon Seller Central management services and request only the access necessary for our responsibilities."
+                    },
+                    {
+                        "question": "Will I Retain Ownership and Control of My Amazon Account?",
+                        "answer": "Yes. You retain ownership of your Amazon account and control over business decisions. Our team performs agreed management responsibilities through authorized account permissions, which you can review, modify, or revoke."
+                    },
+                    {
+                        "question": "Can You Take Over From My Existing Amazon Store Management Agency?",
+                        "answer": "Yes. We begin by reviewing your account, listings, advertising campaigns, and outstanding operational issues. Once access and responsibilities are agreed, we coordinate the transition to help minimize disruption to your marketplace operations."
+                    },
+                    {
+                        "question": "How Do You Monitor Account Health and Report Performance?",
+                        "answer": "We review account health indicators, policy notifications, listing status, and sales and advertising metrics. Your dedicated account manager communicates findings, management activities, and optimization priorities through reporting arrangements agreed during onboarding."
+                    },
+                    {
+                        "question": "What Is the Difference Between Amazon Account Management and Consulting?",
+                        "answer": "Amazon account management involves ongoing execution, monitoring, and optimization of marketplace operations. Amazon consulting focuses on strategic assessments and expert recommendations, allowing your internal team to retain responsibility for implementing the agreed strategies."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "contact",
+            "type": "amzContact",
+            "enabled": true,
+            "data": {
+                "title": "Let Our Team Manage Your Amazon Account",
+                "description": "Discuss your account challenges with our Amazon account management agency. We'll recommend a management solution aligned with your business goals.",
+                "service": "Amazon Account Management Services",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
+                    },
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
+                    },
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
+                    },
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
+                    },
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
+                    },
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
+                    }
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
+                }
+            }
+        }
+    ]
+}

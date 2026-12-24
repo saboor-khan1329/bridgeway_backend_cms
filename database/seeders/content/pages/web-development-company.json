@@ -24,11 +24,11 @@
         "og_description": "Power your online presence with top web development service. Our web dev company builds responsive, secure, and high-performance websites that convert.",
         "og_type": "website",
         "og_url": "https://bridgewaydigital.com/web-development-company",
-        "og_image": "/images/og/web-development-company.jpg",
+        "og_image": "/images/og/bridgeway-digital.png",
         "twitter_card": "summary_large_image",
         "twitter_title": "Web Development Service | Web Dev Company | BridgeWayDigital",
         "twitter_description": "Power your online presence with top web development service. Our web dev company builds responsive, secure, and high-performance websites that convert.",
-        "twitter_image": "/images/og/web-development-company.jpg"
+        "twitter_image": "/images/og/bridgeway-digital.png"
     },
     "images": [],
     "sections": [
@@ -62,7 +62,7 @@
                     }
                 ],
                 "formContent": {
-                    "title": "Get a Free Amazon Store Audit!",
+                    "title": "Get a Free Website Proposal!",
                     "fields": {
                         "fullName": {
                             "label": "Full Name",
@@ -76,34 +76,12 @@
                             "label": "Phone Number",
                             "placeholder": "(201) 555-0123"
                         },
-                        "products": {
-                            "label": "Number of Products Listed",
-                            "placeholder": "Please Select",
-                            "options": [
-                                {
-                                    "value": "1-10",
-                                    "label": "1-10"
-                                },
-                                {
-                                    "value": "11-50",
-                                    "label": "11-50"
-                                },
-                                {
-                                    "value": "51-100",
-                                    "label": "51-100"
-                                },
-                                {
-                                    "value": "100+",
-                                    "label": "100+"
-                                }
-                            ]
-                        },
                         "country": {
                             "label": "Country"
                         },
                         "storeUrl": {
-                            "label": "Website URL/Amazon Store URL",
-                            "placeholder": "Website URL/Amazon Store URL"
+                            "label": "Website URL/Social Media Handle",
+                            "placeholder": "Website URL/Social Media Handle"
                         },
                         "budget": {
                             "label": "Estimated Budget",
@@ -130,6 +108,28 @@
                         "expectations": {
                             "label": "What are your expectations from us?",
                             "placeholder": "Let's break the ice. Write in as much detail as you want."
+                        },
+                        "brand": {
+                            "label": "Brand Name",
+                            "placeholder": "Your Brand"
+                        },
+                        "service": {
+                            "label": "Service",
+                            "placeholder": "Please Select",
+                            "options": [
+                                {
+                                    "value": "E-Commerce Website Development",
+                                    "label": "E-Commerce Website Development"
+                                },
+                                {
+                                    "value": "WordPress Website Development",
+                                    "label": "WordPress Website Development"
+                                },
+                                {
+                                    "value": "Custom Website Development",
+                                    "label": "Custom Website Development"
+                                }
+                            ]
                         }
                     },
                     "complimentaryTitle": "Complimentary Audit Includes:",
@@ -145,8 +145,8 @@
                             "stars": "/images/service/clutch-review-star.webp"
                         },
                         {
-                            "label": "Rated 5/5 stars",
-                            "icon": "/images/service/clutch-review-icon.webp",
+                            "label": "Rated 4.8/5 stars",
+                            "icon": "/images/service/google-review-icon.svg",
                             "stars": "/images/service/clutch-review-star.webp"
                         }
                     ],
@@ -497,7 +497,7 @@
                             },
                             {
                                 "title": "Amazon RDS",
-                                "icon": "/images/service/css-icon.svg",
+                                "icon": "/images/service/amazon-rds-icon.svg",
                                 "experience": "7 Years",
                                 "projects": "10",
                                 "workforce": "5",
@@ -505,7 +505,7 @@
                             },
                             {
                                 "title": "Amazon Redshift",
-                                "icon": "/images/service/js-icon.svg",
+                                "icon": "/images/service/amazon-redshift-icon.svg",
                                 "experience": "6 Years",
                                 "projects": "17",
                                 "workforce": "55",
@@ -526,7 +526,7 @@
                             },
                             {
                                 "title": "Azure DevOps",
-                                "icon": "/images/service/php-icon.svg",
+                                "icon": "/images/service/azure-devops-icon.svg",
                                 "experience": "1 Years",
                                 "projects": "10",
                                 "workforce": "5",
@@ -539,6 +539,30 @@
                                 "projects": "170",
                                 "workforce": "45",
                                 "description": "Harness AWS Developer Tools to build, test, and deploy applications using AWS services, enhancing your software development and operational performance."
+                            },
+                            {
+                                "title": "Google Developer Tools",
+                                "icon": "/images/service/google-developer-tools-icon.svg",
+                                "experience": "3 Years",
+                                "projects": "10",
+                                "workforce": "5",
+                                "description": "Use Google Developer Tools for a comprehensive suite of cloud computing services that improve productivity and scalability across software applications."
+                            },
+                            {
+                                "title": "Prometheus",
+                                "icon": "/images/service/prometheus-icon.svg",
+                                "experience": "3 Years",
+                                "projects": "10",
+                                "workforce": "5",
+                                "description": "Implement Prometheus for systems and service monitoring, using its powerful query language and multi-dimensional data model for real-time metrics and alerting."
+                            },
+                            {
+                                "title": "OpenShift",
+                                "icon": "/images/service/openshift-icon.svg",
+                                "experience": "2 Years",
+                                "projects": "10",
+                                "workforce": "55",
+                                "description": "Adopt OpenShift for an enterprise-ready Kubernetes container platform with full-stack automated operations to manage hybrid cloud and multicloud deployments."
                             }
                         ]
                     }
@@ -550,7 +574,7 @@
             "type": "sertCard",
             "enabled": true,
             "data": {
-                "title": "What you get working with BridgeWay Digtal",
+                "title": "What you get working with BridgeWay Digital",
                 "highlight": "BridgeWay Digital",
                 "cards": [
                     {
@@ -663,7 +687,7 @@
             "data": {
                 "beforeFirstTag": "With BridgeWay Digital, your website development services get ",
                 "firstTag": {
-                    "text": "Featured Pack",
+                    "text": "Featured-Pack",
                     "href": "#hero"
                 },
                 "betweenFirstSecondTag": ", giving you an unfair advantage of 3x returns in ",
@@ -752,35 +776,35 @@
                         "title": "Seamless Content Management Systems",
                         "textOne": "Optimize Digital Content Efficiency",
                         "color": "#F33B3E",
-                        "textTwo": "Unlock the full potential of your website with our Seamless Content Management Systems. Leveraging robust platforms like WordPress, Drupal, or custom solutions, we facilitate precise control over your digital content. Our CMS implementations support advanced features such as multi-language support, real-time content updates, and role-based access control, ensuring your website's content is always fresh, relevant, and secure.",
+                        "textTwo": "Unlock the full potential of your website with our Seamless Content Management Systems. Leveraging robust platforms like WordPress, Drupal, or custom solutions, we facilitate precise control over your digital content. Our CMS implementations support advanced features such as multi-language support, real-time content updates, and role-based access control, ensuring your website's content is always fresh, relevant, and secure.<br><br>Integrated SEO tools enhance visibility, while automated workflows streamline content delivery and management processes. By optimizing content across all digital touchpoints, we ensure a unified brand voice and a consistent user experience, enhancing engagement and boosting loyalty. This approach not only elevates user interaction but also drives operational efficiency, making your web presence as dynamic and scalable as your vision.",
                         "imgSrc": "/website/images/seamless-content-management-systems-for-effective-website-management.webp"
                     },
                     {
                         "title": "Advanced Front End Frameworks",
                         "textOne": "Enhance User Interaction and Engagement",
                         "color": "#FFB703",
-                        "textTwo": "Transform your digital interface with our Advanced Front End Frameworks that incorporate the latest technologies in React, Angular, or Vue.js. These powerful frameworks enable us to build highly responsive and interactive user interfaces, which are both aesthetically pleasing and functionally rich. By utilizing JSX, TypeScript, and ES6+ features, we craft cutting-edge applications that are optimized for performance and cross-browser compatibility.",
+                        "textTwo": "Transform your digital interface with our Advanced Front End Frameworks that incorporate the latest technologies in React, Angular, or Vue.js. These powerful frameworks enable us to build highly responsive and interactive user interfaces, which are both aesthetically pleasing and functionally rich. By utilizing JSX, TypeScript, and ES6+ features, we craft cutting-edge applications that are optimized for performance and cross-browser compatibility.<br><br>Our implementations include dynamic data binding, modular component architectures, and advanced state management techniques that ensure smooth and fast user experiences. Progressive Web App (PWA) capabilities are integrated to leverage offline functionality and device hardware access, significantly enhancing the mobile user experience. Through strategic design and technical excellence, we ensure that every interaction on your website is engaging, intuitive, and capable of driving conversions.",
                         "imgSrc": "/website/images/image-showing-animated-key-effects-for-seamless-web-design.webp"
                     },
                     {
                         "title": "Robust Back End Development",
                         "textOne": "Strengthen Your Website’s Core",
                         "color": "#FF763A",
-                        "textTwo": "Elevate the backbone of your digital platform with our Robust Back End Development services. Utilizing powerful server-side languages like Node.js, Python, and Ruby on Rails, we engineer scalable, efficient back-end systems that support high-volume traffic and complex data interactions. Our solutions incorporate microservices architectures, API-first design, and containerization using Docker and Kubernetes for enhanced scalability and deployment ease.",
+                        "textTwo": "Elevate the backbone of your digital platform with our Robust Back End Development services. Utilizing powerful server-side languages like Node.js, Python, and Ruby on Rails, we engineer scalable, efficient back-end systems that support high-volume traffic and complex data interactions. Our solutions incorporate microservices architectures, API-first design, and containerization using Docker and Kubernetes for enhanced scalability and deployment ease.<br><br>Secure RESTful APIs facilitate seamless connections between your front-end and back-end, ensuring data consistency and security. We integrate ORM (Object-Relational Mapping) for database interactions to protect against SQL injection attacks and streamline complex queries, all while maintaining optimal performance. With these advanced technologies, your website remains robust, secure, and agile, ready to adapt to new business challenges and growth opportunities.",
                         "imgSrc": "/website/images/robust-back-end-development-for-scalable-business-solutions.webp"
                     },
                     {
                         "title": "Web Performance Optimization",
                         "textOne": "Maximize Speed, Maximize Reach",
                         "color": "#626BFF",
-                        "textTwo": "Optimize your website’s performance to its peak with our Web Performance Optimization strategies. By implementing advanced techniques such as Critical Rendering Path optimization, asynchronous resource loading, and efficient asset minification, we significantly reduce load times and enhance user experience.",
+                        "textTwo": "Optimize your website’s performance to its peak with our Web Performance Optimization strategies. By implementing advanced techniques such as Critical Rendering Path optimization, asynchronous resource loading, and efficient asset minification, we significantly reduce load times and enhance user experience.<br><br>Our experts utilize tools like Google PageSpeed Insights and WebPageTest to diagnose performance bottlenecks and deploy solutions like CDN integration and SSL/TLS optimizations to ensure fast, secure content delivery. We apply lazy loading for images and videos, and leverage modern image formats like WebP for visually-rich yet lightweight web experiences. Our approach ensures that your website not only ranks higher in search engine results but also provides a smooth, engaging experience for all users, regardless of their entry point or device.",
                         "imgSrc": "/website/images/web-performance-optimization-for-faster-sites.webp"
                     },
                     {
                         "title": "Responsive Web Design",
                         "textOne": "Fluid Designs for Every Device",
                         "color": "#00A6F6",
-                        "textTwo": "Master the art of versatile web presentations with our Responsive Web Design services. Employing fluid grid layouts, flexible images, and CSS media queries, we ensure your website delivers a seamless viewing experience across all devices, from desktops to smartphones. Our designs prioritize accessibility and usability, adhering to the latest W3C standards and incorporating ARIA roles for enhanced accessibility.",
+                        "textTwo": "Master the art of versatile web presentations with our Responsive Web Design services. Employing fluid grid layouts, flexible images, and CSS media queries, we ensure your website delivers a seamless viewing experience across all devices, from desktops to smartphones. Our designs prioritize accessibility and usability, adhering to the latest W3C standards and incorporating ARIA roles for enhanced accessibility.<br><br>We strategically implement CSS Flexbox and Grid systems to create layouts that dynamically adjust and distribute space based on screen size, ensuring your content is always displayed optimally. This adaptive approach not only improves user engagement but also boosts SEO as search engines favor mobile-friendly websites. With our responsive designs, your website will captivate and retain users by providing consistently excellent usability and visual appeal across all platforms.",
                         "imgSrc": "/website/images/image-showing-animated-key-effects-for-seamless-web-design.webp"
                     }
                 ]
@@ -851,7 +875,7 @@
             "type": "sertSolutions",
             "enabled": true,
             "data": {
-                "heading": "What YOU get with BridgeWayDigital!",
+                "heading": "Full-Cycle Web Development Solutions Under One Umbrella",
                 "cards": [
                     {
                         "title": "Consulting",
@@ -1303,60 +1327,54 @@
                 "desc": "Web Development Services encompass a range of solutions tailored to enhance online presence. These services include responsive design, CMS integration, UI/UX development, cross-browser compatibility, and multimedia content integration. By leveraging these services, businesses can ensure their websites are visually appealing, functionally robust, and optimized for user engagement and search engine visibility.",
                 "tabs": [
                     {
-                        "title": "   Web Hosting Setup",
-                        "eventKey": "tab1"
+                        "label": "01 Web Hosting Setup"
                     },
                     {
-                        "title": "   UI/UX Development",
-                        "eventKey": "tab2"
+                        "label": "02 UI/UX Development"
                     },
                     {
-                        "title": "   Cross-Browser Compatibility",
-                        "eventKey": "tab3"
+                        "label": "03 Cross-Browser Compatibility"
                     },
                     {
-                        "title": "   CMS Integration",
-                        "eventKey": "tab4"
+                        "label": "04 CMS Integration"
                     },
                     {
-                        "title": "   Responsive Design",
-                        "eventKey": "tab5"
+                        "label": "05 Responsive Design"
                     },
                     {
-                        "title": "   Multimedia Content Integration",
-                        "eventKey": "tab6"
+                        "label": "06 Multimedia Content Integration"
                     }
                 ],
                 "tabContent": [
                     {
+                        "ImgSrc": "/website/images/optimized-listing-content-for-better-product-visibility-online.webp",
                         "title": "Optimized Hosting Solutions for Peak Performance",
-                        "para": "Selecting the right web hosting is crucial for the performance, security, and scalability of your website. Our Web Hosting Setup service meticulously evaluates your specific needs to recommend the most suitable hosting solution, be it shared, VPS, dedicated, or cloud-based. We optimize server configurations with advanced caching techniques, implement robust SSL/TLS encryption, and integrate Content Delivery Networks (CDNs) to enhance global accessibility and reduce latency.",
-                        "ImgSrc": "/images/service/web-hosting-img.webp"
+                        "para": "Selecting the right web hosting is crucial for the performance, security, and scalability of your website. Our Web Hosting Setup service meticulously evaluates your specific needs to recommend the most suitable hosting solution, be it shared, VPS, dedicated, or cloud-based. We optimize server configurations with advanced caching techniques, implement robust SSL/TLS encryption, and integrate Content Delivery Networks (CDNs) to enhance global accessibility and reduce latency.<br><br>Additionally, our setups are fortified with the latest security protocols to prevent unauthorized access and data breaches. We ensure that your hosting environment is configured to handle unexpected surges in traffic, maintaining optimal performance under all conditions. Regular performance audits are conducted to adjust and upgrade your hosting solutions as your site grows and evolves, guaranteeing uptime and swift content delivery that meets the modern user’s expectations."
                     },
                     {
+                        "ImgSrc": "/website/images/cost-effective-ppc-campaign-strategy-visual.webp",
                         "title": "Enhancing User Interaction Through Innovative Design",
-                        "para": "At the heart of our UI/UX Development service is a commitment to creating engaging and intuitive user experiences. Utilizing the latest in design technology and trends, we craft visually stunning and functionally rich interfaces that captivate and retain users. This process involves detailed user and market research to ensure our designs meet user expectations and business goals alike. We employ responsive design techniques to ensure seamless functionality across all devices, from desktops to smartphones.",
-                        "ImgSrc": "/images/service/ui-ux-dev-img.webp"
+                        "para": "At the heart of our UI/UX Development service is a commitment to creating engaging and intuitive user experiences. Utilizing the latest in design technology and trends, we craft visually stunning and functionally rich interfaces that captivate and retain users. This process involves detailed user and market research to ensure our designs meet user expectations and business goals alike. We employ responsive design techniques to ensure seamless functionality across all devices, from desktops to smartphones.<br><br>Our designers and developers work closely to integrate interactive elements like animations and micro-interactions that make navigation enjoyable and engaging. Accessibility is a priority, with adherence to international standards such as WCAG to ensure inclusivity. We utilize tools like heatmaps and user behavior analytics to continually refine designs based on real-world usage. Our comprehensive approach not only enhances aesthetic appeal but also drives user satisfaction and conversion rates, making your website a powerful tool for business growth."
                     },
                     {
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
                         "title": "Ensuring Uniform Performance Across All Platforms",
-                        "para": "In today’s diverse web environment, ensuring that your website operates flawlessly on all browsers is crucial. Our Cross-Browser Compatibility service meticulously tests your website across a variety of web and mobile browsers, including Chrome, Firefox, Safari, and Edge, to identify and resolve inconsistencies. We utilize advanced tools and scripting solutions to manage browser-specific issues, ensuring that HTML, CSS, and JavaScript behave consistently.",
-                        "ImgSrc": "/images/service/cross-browser-img.webp"
+                        "para": "In today’s diverse web environment, ensuring that your website operates flawlessly on all browsers is crucial. Our Cross-Browser Compatibility service meticulously tests your website across a variety of web and mobile browsers, including Chrome, Firefox, Safari, and Edge, to identify and resolve inconsistencies. We utilize advanced tools and scripting solutions to manage browser-specific issues, ensuring that HTML, CSS, and JavaScript behave consistently.<br><br>This process includes polyfills for supporting older browser versions and progressive enhancement techniques that optimize functionality for the latest browsers while maintaining compatibility for older ones. By focusing on comprehensive testing and adaptive fixes, we guarantee that every user receives the same high-quality experience, regardless of their browser choice, enhancing user engagement and reducing bounce rates."
                     },
                     {
+                        "ImgSrc": "/website/images/image-showing-fluid-layout-with-engaging-animated-key-design.webp",
                         "title": "Streamline Content Management",
-                        "para": "Empower your team to manage website content effectively with our CMS Integration services. We specialize in integrating and customizing top Content Management Systems like WordPress, Drupal, and Joomla to suit your specific business needs. This service includes setting up intuitive dashboards, customizing templates, and configuring essential plugins that extend functionality, such as SEO tools, security enhancements, and social media integrations.",
-                        "ImgSrc": "/images/service/cms-integration-img.webp"
+                        "para": "Empower your team to manage website content effectively with our CMS Integration services. We specialize in integrating and customizing top Content Management Systems like WordPress, Drupal, and Joomla to suit your specific business needs. This service includes setting up intuitive dashboards, customizing templates, and configuring essential plugins that extend functionality, such as SEO tools, security enhancements, and social media integrations.<br><br>Our experts ensure that your CMS is robust, secure, and scalable, supporting everything from simple blogs to complex e-commerce platforms. We also provide training and support to your staff, enabling them to update content seamlessly and independently, which ensures your website remains dynamic, fresh, and relevant to your audience."
                     },
                     {
+                        "ImgSrc": "/website/images/integrated-marketing-solutions-representing-a-unified-marketing-approach.webp",
                         "title": "Adaptive Interfaces for Every Device",
-                        "para": "Our Responsive Design service ensures that your website delivers a flawless user experience on any device. By employing fluid grid layouts, flexible images, and CSS3 media queries, we create designs that adapt and resize content based on the device’s screen size. This approach is crucial for maintaining usability and aesthetics from desktop monitors to smartphones.",
-                        "ImgSrc": "/images/service/responsive-design-img.webp"
+                        "para": "Our Responsive Design service ensures that your website delivers a flawless user experience on any device. By employing fluid grid layouts, flexible images, and CSS3 media queries, we create designs that adapt and resize content based on the device’s screen size. This approach is crucial for maintaining usability and aesthetics from desktop monitors to smartphones.<br><br>We prioritize mobile-first design to cater to the increasing number of users accessing the web via mobile devices, improving load times and interactive elements for touchscreens. Additionally, our responsive designs are tested under various user conditions to ensure they are not only functional but also aesthetically pleasing across all platforms, thereby increasing engagement and conversion rates while reducing maintenance needs."
                     },
                     {
+                        "ImgSrc": "/website/images/image-illustrating-a-smooth-user-interface-layout-with-fluid-animations.webp",
                         "title": "Enhancing Engagement through Interactive Media",
-                        "para": "Leverage the power of multimedia to engage your audience with our Multimedia Content Integration service. We incorporate audio, video, and other interactive elements into your website to create a rich, immersive user experience. This includes optimizing media files for fast loading and compatibility across all devices, using advanced compression techniques and modern formats like WebP for images and HTML5 video.",
-                        "ImgSrc": "/images/service/multimedia-content-img.webp"
+                        "para": "Leverage the power of multimedia to engage your audience with our Multimedia Content Integration service. We incorporate audio, video, and other interactive elements into your website to create a rich, immersive user experience. This includes optimizing media files for fast loading and compatibility across all devices, using advanced compression techniques and modern formats like WebP for images and HTML5 video.<br><br>Our team ensures that multimedia content is not only visually impressive but also enhances the narrative of your site without compromising on performance. We also implement accessible controls and fallback options to ensure that all users, regardless of their device or network conditions, can enjoy a full multimedia experience. This strategic integration captivates users, encouraging longer visits and deeper interaction with your site content."
                     }
                 ],
                 "buttonLink": "get-a-free-quote?service=web-development",

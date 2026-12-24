@@ -16,7 +16,7 @@
       "enabled": true,
       "data": {
         "formContent": {
-          "title": "Get a Free Amazon Store Audit!",
+          "title": "Get a Free Quote",
           "fields": {
             "fullName": {
               "label": "Full Name",
@@ -30,34 +30,12 @@
               "label": "Phone Number",
               "placeholder": "(201) 555-0123"
             },
-            "products": {
-              "label": "Number of Products Listed",
-              "placeholder": "Please Select",
-              "options": [
-                {
-                  "value": "1-10",
-                  "label": "1-10"
-                },
-                {
-                  "value": "11-50",
-                  "label": "11-50"
-                },
-                {
-                  "value": "51-100",
-                  "label": "51-100"
-                },
-                {
-                  "value": "100+",
-                  "label": "100+"
-                }
-              ]
-            },
             "country": {
               "label": "Country"
             },
             "storeUrl": {
-              "label": "Website URL/Amazon Store URL",
-              "placeholder": "Website URL/Amazon Store URL"
+              "label": "Website URL/Social Media Handle",
+              "placeholder": "Website URL/Social Media Handle"
             },
             "budget": {
               "label": "Estimated Budget",
@@ -84,13 +62,39 @@
             "expectations": {
               "label": "What are your expectations from us?",
               "placeholder": "Let's break the ice. Write in as much detail as you want."
+            },
+            "brand": {
+              "label": "Brand Name",
+              "placeholder": "Your Brand"
+            },
+            "service": {
+              "label": "Service",
+              "placeholder": "Please Select",
+              "options": [
+                {
+                  "value": "Website development",
+                  "label": "Website development"
+                },
+                {
+                  "value": "Website Design",
+                  "label": "Website Design"
+                },
+                {
+                  "value": "SEO",
+                  "label": "SEO"
+                },
+                {
+                  "value": "PPC",
+                  "label": "PPC"
+                }
+              ]
             }
           },
-          "complimentaryTitle": "Complimentary Audit Includes:",
+          "complimentaryTitle": "Free Quote Includes:",
           "complimentaryItems": [
-            "Keyword Research",
-            "Growth Potential",
-            "Expert Recommendations"
+            "Technical Website QA",
+            "Functional Design QA",
+            "Content Recommendations"
           ],
           "ratings": [
             {
@@ -99,8 +103,8 @@
               "stars": "/images/service/clutch-review-star.webp"
             },
             {
-              "label": "Rated 5/5 stars",
-              "icon": "/images/service/clutch-review-icon.webp",
+              "label": "Rated 4.8/5 stars",
+              "icon": "/images/service/google-review-icon.svg",
               "stars": "/images/service/clutch-review-star.webp"
             }
           ],

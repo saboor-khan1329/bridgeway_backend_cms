@@ -38,24 +38,24 @@
             "enabled": true,
             "data": {
                 "heading": "Laravel Web Development Company —Maximize Website Efficiency and User Interaction",
-                "description": "We are a Laravel web development company building secure, scalable apps. Laravel development for clean code, performance, and future-proof structure.",
+                "description": "Empower your business with expert Laravel web development services. Turn your ideas into powerful solutions—enhance growth and efficiency with Laravel.",
                 "btn": {
                     "text": "Get Your Free Quote"
                 },
                 "services": [
                     {
-                        "value": "3.1x",
-                        "label": "Increase in Global Search Visibility",
-                        "average": "1.9x"
+                        "value": "3.8x",
+                        "label": "Performance Boost",
+                        "average": "2.0x"
                     },
                     {
-                        "value": "2.6x",
-                        "label": "Growth in International Traffic",
-                        "average": "1.5x"
+                        "value": "3.2x",
+                        "label": "User Experience Improvement",
+                        "average": "1.7x"
                     },
                     {
-                        "value": "4.3x",
-                        "label": "Improvement in Global Engagement",
+                        "value": "4.5x",
+                        "label": "Scalability Enhancement",
                         "average": "2.1x"
                     }
                 ],
@@ -94,7 +94,7 @@
                             "label": "Rated 4.9/5 stars on Clutch"
                         }
                     ],
-                    "averageLabel": "Industry average"
+                    "averageLabel": "Industry Average"
                 }
             }
         },
@@ -107,28 +107,28 @@
                 "highlight": "500",
                 "logos": [
                     {
-                        "ImgSrc": "/images/service/ser-logo-1.svg",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/havas-logo-for-digital-marketing-services.webp",
+                        "alt": "Havas logo for digital marketing services"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-2.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/decathlon-logo-for-sports-and-retail-brand.webp",
+                        "alt": "Decathlon logo for sports and retail brand"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-3.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/ogilvy-logo-for-marketing-and-advertising.webp",
+                        "alt": "Ogilvy logo for marketing and advertising"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-4.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/mccann-logo-for-advertising-solutions.webp",
+                        "alt": "McCann logo for advertising solutions"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-5.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/citadines-logo-for-hospitality-industry.webp",
+                        "alt": "Citadines logo for hospitality industry"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-6.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/isobar-logo-for-digital-transformation.webp",
+                        "alt": "Isobar logo for digital transformation"
                     }
                 ]
             }
@@ -140,39 +140,39 @@
             "data": {
                 "MainTitle": "Create Impactful Websites with Laravel Web Development Services",
                 "desc": "Our Laravel Web Development services optimize your website for peak performance, seamless management, and sustainable growth. Partner with us to create a robust online presence that enhances user engagement and delivers measurable results, supporting your business’s long-term success.",
-                "btnText": "SEND ME A PROPOSAL ➜",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/website/images/l-custom-icon-for-customized-business-solutions.webp",
+                        "title": "Custom Development",
+                        "desc": "We build scalable websites tailored to your needs with custom Laravel development services. Our team ensures high performance, security, and seamless user experiences, delivering durable code that helps your business thrive in a competitive digital environment."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/website/images/l-api-icon-representing-an-api-for-business-solutions.webp",
+                        "title": "API Integration",
+                        "desc": "Enhance your site's functionality with Laravel API integration services. We specialize in third-party and custom APIs, ensuring smooth interaction with platforms. Our solutions improve data exchange, efficiency, and capabilities, supporting your business growth through streamlined processes."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/l-ecommerce-icon-representing-online-business-solutions.webp",
+                        "title": "E-commerce Solutions",
+                        "desc": "Elevate your online business with Laravel e-commerce solutions. We create secure, scalable, feature-rich platforms focused on delivering engaging shopping experiences, optimized performance, and seamless transactions to help you successfully launch and grow your store."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/l-cms-icon-representing-content-management-systems.webp",
+                        "title": "CMS Development",
+                        "desc": "Manage content effortlessly with Laravel CMS solutions. Our custom systems are intuitive, flexible, and user-friendly, giving you complete control over your website's content. Easily update without technical expertise, ensuring a dynamic online presence that meets your goals."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/l-extension-icon-for-business-software-extension.webp",
+                        "title": "Extension Services",
+                        "desc": "Enhance your Laravel application with custom extensions. We develop solutions that add features, improve performance, and optimize user experiences. Whether for e-commerce or business, our extensions seamlessly integrate with existing setups, boosting your application’s success."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/website/images/l-cloud-icon-representing-cloud-based-technology.webp",
+                        "title": "Cloud Integration",
+                        "desc": "Leverage cloud computing with Laravel cloud integration services. We connect your applications to leading cloud platforms, enabling efficient scaling, improved performance, and reduced costs. Our solutions support your digital transformation and foster long-term business growth."
                     }
                 ],
+                "btnText": "SEND ME A PROPOSAL ➜",
                 "btnHref": "/get-a-free-quote"
             }
         },
@@ -202,7 +202,7 @@
                 },
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET STARTED ➜"
+                    "text": "Get Started ➜"
                 }
             }
         },
@@ -273,7 +273,7 @@
                     "includedTitle": "What’s Included:",
                     "button": {
                         "href": "/get-a-free-quote",
-                        "text": "GET MY CUSTOM QUOTE ➜"
+                        "text": "Get a Custom Quote ➜"
                     },
                     "background": {
                         "src": "/images/service/SerPrice-bg.webp",
@@ -302,64 +302,64 @@
                 },
                 "sliderData": [
                     {
-                        "title": "Educational Client",
+                        "title": "E-Commerce Store",
                         "organization": "",
-                        "challenge": "Increase student interaction on an online learning platform.",
-                        "initiativeTextOne": "Development of interactive Angular JS quizzes and modules.",
-                        "initiativeTextTwo": "Enhancement of real-time chat and discussion features.",
-                        "initiativeTextThree": "Streamlining course navigation with Angular JS routing.",
-                        "percentage": "65%",
-                        "increase": "INCREASE IN STUDENT PARTICIPATION"
-                    },
-                    {
-                        "title": "SEO",
-                        "organization": "Greenleaf Landscaping",
-                        "challenge": "Increase organic search visibility and drive more qualified leads to the website.",
-                        "initiativeTextOne": "Conducted an in-depth SEO audit and implemented on-page and off-page optimization strategies.",
-                        "initiativeTextTwo": "Enhanced keyword targeting and content quality to improve search engine rankings.",
-                        "initiativeTextThree": "Developed a comprehensive backlink strategy to build domain authority.",
-                        "percentage": "90%",
-                        "increase": "Increase in organic traffic"
-                    },
-                    {
-                        "title": "Digital Marketing",
-                        "organization": "UrbanTrend Clothing",
-                        "challenge": "Boost brand awareness and drive online sales through targeted digital marketing campaigns.",
-                        "initiativeTextOne": "Created and executed multi-channel marketing campaigns across social media, email, and PPC platforms.",
-                        "initiativeTextTwo": "Developed engaging content and eye-catching ad creatives to capture audience attention.",
-                        "initiativeTextThree": "Utilized data analytics to fine-tune campaigns and maximize ROI.",
-                        "percentage": "60%",
-                        "increase": "Increase in brand engagement"
-                    },
-                    {
-                        "title": "Video Animation",
-                        "organization": "BrightMinds Learning",
-                        "challenge": "Create engaging educational content to enhance student learning and retention.",
-                        "initiativeTextOne": "Produced a series of animated educational videos with high-quality visuals and clear explanations.",
-                        "initiativeTextTwo": "Incorporated interactive elements to make learning more engaging.",
-                        "initiativeTextThree": "Ensured all videos were optimized for various devices and platforms.",
+                        "challenge": "Enhance website performance to support high traffic and complex transactions..",
+                        "initiativeTextOne": "Developed a scalable Laravel platform to manage increased user traffic",
+                        "initiativeTextTwo": "Implemented secure payment gateways for seamless transactions.",
+                        "initiativeTextThree": "Optimized database queries to improve site speed and responsiveness.",
                         "percentage": "70%",
-                        "increase": "Improved engagement"
+                        "increase": "Increase in website performance and customer satisfaction."
                     },
                     {
-                        "title": "Amazon Marketing",
-                        "organization": "TechGiant Electronics",
-                        "challenge": "Increase product visibility and sales on the Amazon marketplace.",
-                        "initiativeTextOne": "Optimized product listings with targeted keywords and high-quality images.",
-                        "initiativeTextTwo": "Implemented advanced PPC strategies to boost product ranking and visibility.",
-                        "initiativeTextThree": "Monitored and adjusted campaigns based on performance data to maximize results.",
-                        "percentage": "45%",
-                        "increase": "Increase in sales"
+                        "title": "Educational Institution",
+                        "organization": "",
+                        "challenge": "Streamline the online registration process to boost student enrollment.",
+                        "initiativeTextOne": "Developed a custom Laravel solution for easy online registration.",
+                        "initiativeTextTwo": "Integrated a secure payment system for course fees.",
+                        "initiativeTextThree": "Enhanced the user interface to improve navigation and user experience.",
+                        "percentage": "65%",
+                        "increase": "Increase in student enrollment and registration efficiency"
                     },
                     {
-                        "title": "Performance Marketing",
-                        "organization": "FitPro Supplements",
-                        "challenge": "Enhance the effectiveness of marketing campaigns to achieve higher conversion rates.",
-                        "initiativeTextOne": "Developed and executed performance-driven marketing strategies with a focus on conversion optimization.",
-                        "initiativeTextTwo": "Utilized A/B testing and data analysis to refine ad creatives and targeting.",
-                        "initiativeTextThree": "Implemented advanced tracking and reporting tools to measure campaign success.",
-                        "percentage": "50%",
-                        "increase": "Increase in conversions"
+                        "title": "Healthcare Provider",
+                        "organization": "",
+                        "challenge": "Improve patient engagement through an efficient and user-friendly website.",
+                        "initiativeTextOne": "Developed a custom Laravel platform for managing patient appointments.",
+                        "initiativeTextTwo": "Integrated a secure patient portal for easy access to medical records.",
+                        "initiativeTextThree": "Enhanced site performance to handle high traffic during peak hours.",
+                        "percentage": "60%",
+                        "increase": "Increase in patient engagement and appointment bookings."
+                    },
+                    {
+                        "title": "Online Marketplace",
+                        "organization": "",
+                        "challenge": "Revamp an outdated platform to handle a surge in users and transactions efficiently.",
+                        "initiativeTextOne": "Built a robust Laravel-based infrastructure to support higher user volumes.",
+                        "initiativeTextTwo": "Integrated advanced search features for improved user experience.",
+                        "initiativeTextThree": "Enhanced security protocols to safeguard user data and transactions.",
+                        "percentage": "65%",
+                        "increase": "Boost in site performance and a significant rise in user engagement."
+                    },
+                    {
+                        "title": "Subscription Service",
+                        "organization": "",
+                        "challenge": "Upgrade a legacy system to manage a growing subscriber base and complex billing processes.",
+                        "initiativeTextOne": "Developed a modern Laravel solution to streamline subscription management.",
+                        "initiativeTextTwo": "Introduced automated billing and account management features.",
+                        "initiativeTextThree": "Optimized backend processes for faster data processing and reduced latency.",
+                        "percentage": "75%",
+                        "increase": "Improvement in system efficiency and a higher retention rate."
+                    },
+                    {
+                        "title": "Educational Platform",
+                        "organization": "",
+                        "challenge": "Transform a slow and inefficient website into a fast, user-friendly learning environment.",
+                        "initiativeTextOne": "Migrated the platform to a scalable Laravel architecture to handle increased user activity.",
+                        "initiativeTextTwo": "Implemented interactive features and multimedia support for enhanced learning experiences.",
+                        "initiativeTextThree": "Optimized front-end performance to ensure quick load times and smooth navigation.",
+                        "percentage": "80%",
+                        "increase": "Increase in site speed and a notable improvement in user satisfaction."
                     }
                 ]
             }
@@ -369,7 +369,7 @@
             "type": "featureComparison",
             "enabled": true,
             "data": {
-                "heading": "Expert Technical SEO Services for Solid Digital Growth",
+                "heading": "Best in Class Laravel Website Development Company",
                 "comparisonTableData": {
                     "headings": {
                         "left": "WITH BRIDGEWAY DIGITAL",
@@ -377,44 +377,44 @@
                     },
                     "rows": [
                         {
-                            "left": "Hreflang implementation to target multiple languages and regions",
-                            "right": "Incorrect hreflang tags leading to content mismatch in different regions"
+                            "left": "Custom Laravel solutions tailored to your business needs",
+                            "right": "Generic solutions that fail to meet specific business requirements"
                         },
                         {
-                            "left": "International link building for authoritative global backlinks",
-                            "right": "Lack of quality backlinks impacting global search engine rankings"
+                            "left": "Mobile-responsive designs for an optimal user experience on all devices",
+                            "right": "Non-responsive designs resulting in a poor mobile user experience"
                         },
                         {
-                            "left": "Geo-targeting strategies to optimize content for specific countries",
-                            "right": "Poor geo-targeting resulting in irrelevant content for users"
+                            "left": "High-performance optimization for fast load times and smooth operation",
+                            "right": "Slow load times causing frustration and lower user engagement"
                         },
                         {
-                            "left": "Optimized global website structure for seamless user experience",
-                            "right": "Disorganized site structure confusing users across different regions"
+                            "left": "Comprehensive security features to protect your data and transactions",
+                            "right": "Weak security measures leading to potential data breaches and vulnerabilities"
                         },
                         {
-                            "left": "Regular updates to adapt to changing international SEO trends",
-                            "right": "Falling behind competitors due to outdated international SEO strategies"
+                            "left": "SEO-friendly development to improve search engine rankings",
+                            "right": "Poorly optimized code resulting in low search engine visibility"
                         }
                     ]
                 },
                 "rightData": {
-                    "comment": "Our website was struggling with slow load times and poor search rankings until BridgeWay Digital stepped in. They optimized our site's technical structure, implemented HTTPS, and improved our mobile responsiveness. The results were immediate and impressive.",
-                    "customerName": "Alex P, Sr Executive",
+                    "comment": "\"BridgeWay Digital delivered a powerful Laravel application that has streamlined our business operations and improved overall efficiency. The team's expertise in custom development and their attention to detail made all the difference.\"",
+                    "customerName": "Austin A, Director Marketing",
                     "achivements": [
                         {
-                            "value": "80%",
-                            "detail": "of clients saw increased international traffic with our SEO, outpacing competitors' 25% growth."
+                            "value": "60%",
+                            "detail": "of clients see a 40% boost in efficiency within 3 months of using our Laravel solutions."
                         },
                         {
-                            "value": "85%",
-                            "detail": "Clients reported better global engagement from localized content and geo-targeted strategies."
+                            "value": "80%",
+                            "detail": "of clients experience reductions in technical issues after migrating to our Laravel platform."
                         }
                     ]
                 },
                 "icon": {
-                    "src": "/images/service/Sub_Service-1.svg",
-                    "alt": "Code"
+                    "src": "/new_assets/images/open-close-body-image-for-flexible-business-solutions.webp",
+                    "alt": ""
                 }
             }
         },
@@ -427,49 +427,49 @@
                 "desc": "See why companies pick us as their dependable, long-term partner for Laravel web development.",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/website/images/proven-success-for-digital-marketing-and-business-solutions.webp",
+                        "title": "Client Success",
+                        "desc": "Our Laravel services boast a 98% client satisfaction rate. We consistently deliver solutions that surpass expectations, ensuring long-term success and business growth. Our commitment to excellence drives results that leave clients highly satisfied with every project."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/website/images/recognized-digital-marketing-expertise-and-achievements.webp",
+                        "title": "Expert Recognition",
+                        "desc": "With over a decade of experience, BridgeWay Digital is a trusted leader in Laravel development. Our expertise ensures your website meets the highest standards, offering reliability, scalability, and top-tier performance to help your business achieve its goals."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/measurable-results-icon-representing-quantifiable-business-outcomes.webp",
+                        "title": "Business Impact",
+                        "desc": "Our strategies deliver measurable results, improving website speed, user engagement, and conversion rates. Clients benefit from enhanced revenue, with our Laravel solutions driving millions in business success across various industries, all focused on tangible outcomes."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/scalable-solutions-for-business-growth-and-expansion.webp",
+                        "title": "Scalable Solutions",
+                        "desc": "Our Laravel services are designed to evolve with your business. As your needs change, our flexible, scalable solutions ensure continued website performance, driving sustained growth and long-term success in an ever-changing digital landscape."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/durable-product-showcase-visual.webp",
+                        "title": "Security Protocols",
+                        "desc": "Security is a top priority in our Laravel services. We implement advanced security protocols and conduct regular audits, protecting your website from threats. Our measures ensure a secure environment for users and safeguard your business’s reputation."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/personalized-marketing-strategies-for-target-audience-engagement.webp",
+                        "title": "Custom Solutions",
+                        "desc": "Each business is unique, and so are our solutions. We provide customized Laravel development strategies that align with your objectives, ensuring your website stands out and meets your business needs in a competitive digital market."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/innovative-business-icon-showcasing-new-and-advanced-solutions.webp",
+                        "title": "Innovative Techniques",
+                        "desc": "We stay ahead by employing cutting-edge tools and techniques in Laravel development. Our focus on innovation ensures your website is equipped with the latest features, optimized for peak performance, and ready for future growth."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/ongoing-project-updates-for-marketing-campaigns.webp",
+                        "title": "Ongoing Support",
+                        "desc": "Our service doesn't end at launch. We provide ongoing support and maintenance, ensuring your Laravel website stays updated, secure, and optimized. From technical assistance to updates, we’re here to support your business at every stage."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/website/images/responsive-web-design-for-optimized-user-experience-across-devices.webp",
+                        "title": "Responsive Design",
+                        "desc": "We prioritize responsive design in all Laravel projects, optimizing websites for mobile devices. This ensures a seamless user experience across platforms, boosting customer satisfaction and increasing mobile conversion rates for greater business success."
                     }
                 ]
             }
@@ -481,49 +481,46 @@
             "data": {
                 "tabs": [
                     {
-                        "id": "TechWave",
-                        "label": "TechWave Solutions"
+                        "id": "client-1",
+                        "label": "Tech Innovations Group"
                     },
                     {
-                        "id": "GreenLine",
-                        "label": "GreenLine Innovations"
+                        "id": "client-2",
+                        "label": "GreenTech Solutions"
                     },
                     {
-                        "id": "Pioneer",
-                        "label": "Pioneer Tech Labs"
+                        "id": "client-3",
+                        "label": "Global Ventures Inc."
                     },
                     {
-                        "id": "Quantum",
-                        "label": "Quantum IT Solutions"
+                        "id": "client-4",
+                        "label": "NextGen Enterprises"
                     }
                 ],
                 "tabContent": {
-                    "TechWave": {
-                        "title": "When TechWave Solutions needed to enhance their platform, they turned to BridgeWay Digital. Discover how our collaboration doubled their user engagement.",
-                        "para": "Our Angular JS implementation with BridgeWay Digital significantly enhanced our platform's performance. The user engagement has doubled within six months, thanks to their expertise.",
-                        "asideValue": "2X",
-                        "asideText": "Increase in User Engagement"
+                    "client-1": {
+                        "title": "Struggled with slow performance and inefficient operations that hampered user satisfaction and productivity.",
+                        "para": "BridgeWay Digital's Laravel Website Development Services have significantly enhanced our website's performance. The custom solutions they provided have streamlined our operations and improved user satisfaction.",
+                        "asideValue": "3X",
+                        "asideText": "Increase in Operational Efficiency"
                     },
-                    "GreenLine": {
-                        "bg": "/images/home/success-graph-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 30% within 6 months.",
-                        "asideValue": "+30%",
-                        "asideText": "Revenue Growth"
+                    "client-2": {
+                        "title": "Security vulnerabilities and scalability issues that limited the handling of increased traffic volumes.",
+                        "para": "Thanks to BridgeWay Digital, our Laravel-based website is now more secure and scalable. Their expertise has allowed us to handle higher traffic volumes without compromising speed or security.",
+                        "asideValue": "4X",
+                        "asideText": "Increase in Website Scalability"
                     },
-                    "Pioneer": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                    "client-3": {
+                        "title": "Encountered problems with mobile optimization that affected user experience and conversion rates.",
+                        "para": "BridgeWay Digital’s Laravel Web Development has optimized our website for mobile users, resulting in a better user experience and increased mobile conversions.",
+                        "asideValue": "5X",
+                        "asideText": "Growth in Mobile User Engagement"
                     },
-                    "Quantum": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                    "client-4": {
+                        "title": "Encountered problems with mobile optimization that affected user experience and conversion rates.",
+                        "para": "BridgeWay Digital’s Laravel Web Development has optimized our website for mobile users, resulting in a better user experience and increased mobile conversions.",
+                        "asideValue": "5X",
+                        "asideText": "Growth in Mobile User Engagement"
                     }
                 },
                 "heading": {
@@ -549,90 +546,26 @@
             "type": "goals",
             "enabled": true,
             "data": {
-                "MainTitle": "Yes. We cover your Angular JS development needs.",
-                "desc": "Our expert team of Angular JS developers have every possible contingency covered for you!",
+                "MainTitle": "Yes, we upgrade your Digital Presence with Laravel.",
+                "desc": "Our developers ensure seamless performance across diverse user needs and business goals.",
                 "cards": [
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization",
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization"
+                    "Routing System",
+                    "Eloquent ORM",
+                    "Blade Templating",
+                    "Middleware",
+                    "Authentication",
+                    "Authorization",
+                    "Artisan CLI"
                 ],
                 "bottomCards": [
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization",
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization"
-                ],
-                "heading": "Yes, we upgrade your Digital Presence with Laravel.",
-                "description": "Our developers ensure seamless performance across diverse user needs and business goals.",
-                "goalsList": [
-                    {
-                        "text": "Routing System"
-                    },
-                    {
-                        "text": "Eloquent ORM"
-                    },
-                    {
-                        "text": "Blade Templating"
-                    },
-                    {
-                        "text": "Middleware"
-                    },
-                    {
-                        "text": "Authentication"
-                    },
-                    {
-                        "text": "Authorization"
-                    },
-                    {
-                        "text": "Artisan CLI"
-                    },
-                    {
-                        "text": "Migration System"
-                    },
-                    {
-                        "text": "Seeders"
-                    },
-                    {
-                        "text": "Validation"
-                    },
-                    {
-                        "text": "Queuing System"
-                    },
-                    {
-                        "text": "Event Broadcasting"
-                    },
-                    {
-                        "text": "Error Handling"
-                    },
-                    {
-                        "text": "Localization"
-                    },
-                    {
-                        "text": "Package Management"
-                    }
+                    "Migration System",
+                    "Seeders",
+                    "Validation",
+                    "Queuing System",
+                    "Event Broadcasting",
+                    "Error Handling",
+                    "Localization",
+                    "Package Management"
                 ]
             }
         },
@@ -642,70 +575,38 @@
             "enabled": true,
             "data": {
                 "tag": "Why Companies Trust",
-                "heading": "Why Companies Trust Why Businesses Trust Bridgeway Digital As",
+                "heading": "Why Businesses Trust Bridgeway Digital As Their Go-To Laravel Website Development Company",
                 "description": "BridgeWay Digital is a leading provider of Laravel Website Development services, known for delivering robust, scalable, and secure websites and web apps. We focus on building custom Laravel solutions that align with your business goals, providing a solid foundation for your online success.",
                 "cardContent": [
                     {
-                        "imgSrc": "/images/service/WhyTrust-icon.svg",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-2.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-3.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-4.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-5.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-6.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    }
-                ],
-                "cards": [
-                    {
-                        "icon": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
+                        "imgSrc": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
                         "title": "Tailored Laravel Solutions",
-                        "description": "At BridgeWay Digital, we understand that each business has unique requirements. Our team crafts custom Laravel solutions to meet your specific needs, ensuring your website is optimized to enhance user engagement, streamline operations, and drive growth."
+                        "desc": "At BridgeWay Digital, we understand that each business has unique requirements. Our team crafts custom Laravel solutions to meet your specific needs, ensuring your website is optimized to enhance user engagement, streamline operations, and drive growth."
                     },
                     {
-                        "icon": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
+                        "imgSrc": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
                         "title": "Scalable Laravel Applications",
-                        "description": "Our Laravel Web Development services are designed to evolve with your business. We build scalable solutions that can grow alongside your enterprise, ensuring your website remains efficient and capable of handling increased traffic and functionality as your needs expand."
+                        "desc": "Our Laravel Web Development services are designed to evolve with your business. We build scalable solutions that can grow alongside your enterprise, ensuring your website remains efficient and capable of handling increased traffic and functionality as your needs expand."
                     },
                     {
-                        "icon": "/new_assets/images/vector-data-illustration-for-analytics.webp",
+                        "imgSrc": "/new_assets/images/vector-data-illustration-for-analytics.webp",
                         "title": "User-Centric Design",
-                        "description": "We emphasize user experience in every Laravel project. Our designs are intuitive, easy to navigate, and visually appealing, providing your users with a seamless and satisfying experience that encourages continued interaction and loyalty."
+                        "desc": "We emphasize user experience in every Laravel project. Our designs are intuitive, easy to navigate, and visually appealing, providing your users with a seamless and satisfying experience that encourages continued interaction and loyalty."
                     },
                     {
-                        "icon": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
+                        "imgSrc": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
                         "title": "Strong Security Features",
-                        "description": "Security is a top priority in our Laravel Web Development process. We integrate strong security measures to protect your website from potential threats, ensuring the safety of your users' data and reinforcing trust in your brand."
+                        "desc": "Security is a top priority in our Laravel Web Development process. We integrate strong security measures to protect your website from potential threats, ensuring the safety of your users' data and reinforcing trust in your brand."
                     },
                     {
-                        "icon": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
+                        "imgSrc": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
                         "title": "Performance-Driven Development",
-                        "description": "Our approach to development is guided by performance metrics and analytics. We use data-driven insights to shape our design and development choices, ensuring your Laravel application runs smoothly, maximizes efficiency, and supports your business objectives."
+                        "desc": "Our approach to development is guided by performance metrics and analytics. We use data-driven insights to shape our design and development choices, ensuring your Laravel application runs smoothly, maximizes efficiency, and supports your business objectives."
                     },
                     {
-                        "icon": "/new_assets/images/vector-shield-illustration-for-security.webp",
+                        "imgSrc": "/new_assets/images/vector-shield-illustration-for-security.webp",
                         "title": "Ongoing Support and Maintenance",
-                        "description": "At BridgeWay Digital, our services don’t end with the launch of your Laravel application. We offer continuous support and regular maintenance to keep your website updated, secure, and optimized, ensuring sustained success and growth for your business."
+                        "desc": "At BridgeWay Digital, our services don’t end with the launch of your Laravel application. We offer continuous support and regular maintenance to keep your website updated, secure, and optimized, ensuring sustained success and growth for your business."
                     }
                 ]
             }
@@ -715,38 +616,20 @@
             "type": "realWorldTicker",
             "enabled": true,
             "data": {
-                "title": "Real World Success With Angular JS Development",
+                "title": "Laravel Development Services That Are Trusted by Businesses Worldwide",
                 "items": [
                     {
-                        "count": "500+",
-                        "title": "Websites Developed",
-                        "description": "Enhancing businesses with Angular JS expertise."
-                    },
-                    {
-                        "count": "98%",
-                        "title": "Client Satisfaction",
-                        "description": "Delivering reliable and scalable Angular solutions."
-                    },
-                    {
-                        "count": "15+",
-                        "title": "Years Experience",
-                        "description": "Building enterprise-grade web applications."
-                    }
-                ],
-                "heading": "Laravel Development Services That Are Trusted by Businesses Worldwide",
-                "tickerData": [
-                    {
-                        "value": "50+",
+                        "count": "50+",
                         "title": "websites developed",
                         "description": "using Laravel across various industries."
                     },
                     {
-                        "value": "100%",
+                        "count": "100%",
                         "title": "client satisfaction rate",
                         "description": "for projects delivered using Laravel's reliable architecture."
                     },
                     {
-                        "value": "80%",
+                        "count": "80%",
                         "title": "average increase in performance",
                         "description": "and user engagement after launch."
                     }
@@ -758,25 +641,18 @@
             "type": "serTable",
             "enabled": true,
             "data": {
-                "heading": "Website Development Services Deliverables",
-                "description": "An in-depth overview of the deliverables for each web development service offered by BridgeWay Digital.",
+                "heading": "Laravel Website Development Packages & Deliverables",
+                "description": "A detailed breakdown of what our standard, business, and enterprise Laravel website development packages include.",
                 "tableData": {
+                    "title": "Service",
                     "columns": [
-                        "Basic Package",
-                        "Advanced Package",
-                        "Premium Package"
+                        "Standard Package",
+                        "Business Package",
+                        "Enterprise Package"
                     ],
                     "features": [
                         {
-                            "title": "Products",
-                            "values": [
-                                "text:Up to 5",
-                                "text:Up to 10",
-                                "text:Up to 15"
-                            ]
-                        },
-                        {
-                            "title": "Keyword Research",
+                            "title": "Custom Laravel Website Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -784,7 +660,7 @@
                             ]
                         },
                         {
-                            "title": "Campaign Setup",
+                            "title": "Mobile-Responsive Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -792,7 +668,7 @@
                             ]
                         },
                         {
-                            "title": "Ad Copywriting",
+                            "title": "Secure Payment Gateway Integration",
                             "values": [
                                 "tick",
                                 "tick",
@@ -800,7 +676,7 @@
                             ]
                         },
                         {
-                            "title": "Bid Management",
+                            "title": "SEO-Optimized Architecture",
                             "values": [
                                 "tick",
                                 "tick",
@@ -808,124 +684,102 @@
                             ]
                         },
                         {
-                            "title": "Negative Keyword Optimization",
+                            "title": "RESTful API Integration",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Ad Extensions",
+                            "title": "Advanced Routing and Middleware",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "A/B Testing",
+                            "title": "Multi-Language Support",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Campaign Monitoring",
+                            "title": "Custom Admin Dashboard",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Budget Management",
+                            "title": "Third-Party Integration",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Search Term Analysis",
+                            "title": "Analytics and Reporting",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Competitor Analysis",
+                            "title": "Custom Feature Development",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Conversion Tracking",
+                            "title": "Laravel Strategy Consulting",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Geotargeting",
+                            "title": "Post-Launch Support & Maintenance",
                             "values": [
-                                "tick",
-                                "tick",
+                                "text:3 Months",
+                                "text:6 Months",
+                                "text:12 Months"
+                            ]
+                        },
+                        {
+                            "title": "Performance Optimization",
+                            "values": [
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Performance Reporting",
+                            "title": "Advanced Security Features",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
-                        },
-                        {
-                            "title": "Continuous Optimization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Progressive Monthly Management Fee",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        }
-                    ],
-                    "title": "Features"
-                },
-                "staticRowData": {
-                    "title": "Connect With An Website Development Expert",
-                    "phone": {
-                        "text": "{{contact.phone.display}}",
-                        "link": "{{contact.phone.href}}"
-                    },
-                    "values": [
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
                         }
                     ]
+                },
+                "staticRowData": {
+                    "title": "",
+                    "phone": {
+                        "text": "",
+                        "link": ""
+                    },
+                    "values": []
                 },
                 "scrollHint": "👉 Swipe to view more"
             }
@@ -935,10 +789,10 @@
             "type": "serCta",
             "enabled": true,
             "data": {
-                "title": "Bridgeway Digital has earned hundreds of reviews praising our efficiency, expertise, and client-focused approach.",
+                "title": "BridgeWay Digital has a proven track record with hundreds of testimonials highlighting our expertise, innovation, and results.",
                 "button": {
-                    "href": "#",
-                    "text": "Client Testimonials ➜"
+                    "href": "#why-business",
+                    "text": "CLIENT TESTIMONIALS ➜"
                 },
                 "image": {
                     "src": "/images/service/ser-cta-img.webp",
@@ -955,7 +809,7 @@
                         "alt": "star"
                     },
                     "value": "4.9/5",
-                    "detail": "BASED ON OVER 500 THIRD-PARTY REVIEWS"
+                    "detail": "Based on over 600 third-party reviews."
                 }
             }
         },
@@ -1029,13 +883,13 @@
                 "title": "Upgarde Your Online Presence with BridgeWay Digital’s Laravel Expertise",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/contact-us"
+                    "href": "/get-a-free-quote"
                 },
-                "description": "BridgeWay Digital offers tailored Angular JS web development services that deliver high performance and superior user experiences.",
-                "highlightText": "Start your project with us today!",
+                "description": "With BridgeWay Digital, you can quickly launch a unique Laravel website. Why wait? Start today!",
+                "highlightText": "",
                 "image": {
                     "src": "/images/service/SerCtaTwo-img.webp",
-                    "alt": "Angular JS Development",
+                    "alt": "",
                     "width": 600,
                     "height": 280
                 }
@@ -1046,81 +900,64 @@
             "type": "developmentCost",
             "enabled": true,
             "data": {
-                "MainTitle": "How Much Does Angular JS Website Development Cost?",
-                "desc": "The cost of Angular JS website development can vary significantly depending on the scope and complexity of the project. Prices typically start at around $3,500 for basic applications and can go up to $60,000 for more advanced, feature-rich solutions. Each project is tailored to meet specific needs and budget requirements.",
+                "MainTitle": "How Much Does Laravel Web Development Cost?",
+                "desc": "The cost of Laravel web development services can vary significantly depending on the project's scope and complexity. Prices typically start at around $3,000 for basic web development needs and can go up to $50,000 or more for comprehensive, feature-rich solutions. Partnering with a reliable Laravel web development company can ensure that your project is tailored to your specific needs and budget.",
                 "tabs": [
                     {
-                        "label": "01   Project Complexity"
+                        "label": "01 Project Complexity"
                     },
                     {
-                        "label": "02   Custom Features"
+                        "label": "02 Customized Features"
                     },
                     {
-                        "label": "03   Third-Party Integrations"
+                        "label": "03 Third-Party Integrations"
                     },
                     {
-                        "label": "04   Design Requirements"
+                        "label": "04 Design Requirements"
                     },
                     {
-                        "label": "05   Cross-Platform Support"
+                        "label": "05 Cross-Platform Support"
                     },
                     {
-                        "label": "06   Team Expertise"
+                        "label": "06 Developer Expertise"
                     }
                 ],
                 "tabContent": [
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/optimized-listing-content-for-better-product-visibility-online.webp",
                         "title": "Project Complexity",
-                        "para": "The overall complexity of your Angular JS project..."
+                        "para": "The overall complexity of your Laravel web development project greatly influences the cost. For basic projects with minimal features, the cost might range from $2,000 to $5,000. However, as the complexity increases with custom integrations and advanced functionalities, the cost can escalate significantly, impacting the overall project budget. Working with an experienced Laravel web development company can help manage these complexities effectively."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
-                        "title": "Custom Features",
-                        "para": "Features like user login, admin panel, etc., increase cost..."
+                        "ImgSrc": "/website/images/cost-effective-ppc-campaign-strategy-visual.webp",
+                        "title": "Customized Features",
+                        "para": "Customized features are a significant cost factor in Laravel web development. At a basic level, implementing standard functionalities might add around $3,000 to $7,000 to the project. However, more sophisticated customizations, such as unique user interfaces or specialized workflows, require additional development time and resources, potentially increasing the overall project cost significantly. A professional Laravel web development company can provide detailed estimates based on your specific needs."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
                         "title": "Third-Party Integrations",
-                        "para": "APIs, payment gateways, and CRMs add to the budget..."
+                        "para": "The cost of integrating third-party services can vary widely in Laravel web development. Basic integrations, using pre-built solutions, typically cost between $1,000 and $3,000. However, if the project requires more complex integrations, such as custom API development or extensive synchronization with external systems, these can add up to $10,000 or more, significantly raising the total project cost. Partnering with a skilled Laravel web development company can streamline these integrations effectively."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/image-showing-fluid-layout-with-engaging-animated-key-design.webp",
                         "title": "Design Requirements",
-                        "para": "Unique UI/UX needs impact both cost and timeline..."
+                        "para": "Design requirements also play a crucial role in determining the cost of Laravel web development services. Basic design elements with simple layouts might add around $1,500 to $4,000. In contrast, more customized designs that include advanced UI/UX considerations and responsive frameworks require more time and expertise, which can significantly increase the total project cost. A reputable Laravel web development company will ensure the design meets your branding and functional needs."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/integrated-marketing-solutions-representing-a-unified-marketing-approach.webp",
                         "title": "Cross-Platform Support",
-                        "para": "Supporting mobile, tablet, and desktop adds effort..."
+                        "para": "Supporting Laravel applications across multiple platforms can impact development costs. Basic web support for a single platform might add another $1,000 to $2,500. However, ensuring compatibility across various devices and browsers, optimizing performance, involves additional testing and adjustments, thereby increasing the total cost. A Laravel web development company with extensive experience can help manage these challenges."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Team Expertise",
-                        "para": "Experienced teams may cost more but deliver better quality..."
+                        "ImgSrc": "/website/images/image-illustrating-a-smooth-user-interface-layout-with-fluid-animations.webp",
+                        "title": "Developer Expertise",
+                        "para": "The expertise of the Laravel web development company can significantly affect the overall project cost. Hiring developers with basic Laravel skills might cost between $25 and $50 per hour, depending on their experience and location. If the project demands highly experienced Laravel developers with specialized skills, this can lead to higher costs, increasing the overall project budget. Collaborating with a reputable Laravel web development company ensures that you have access to skilled professionals who can deliver high-quality results."
                     }
                 ],
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET YOUR FREE AUDIT →"
-                },
-                "points": [
-                    {
-                        "number": "01",
-                        "title": "Project Complexity",
-                        "description": "The overall complexity of your Laravel web development project greatly influences the cost. For basic projects with minimal features, the cost might range from $2,000 to $5,000. However, as the complexity increases with custom integrations and advanced functionalities, the cost can escalate significantly, impacting the overall project budget. Working with an experienced Laravel web development company can help manage these complexities effectively."
-                    },
-                    {
-                        "number": "02",
-                        "title": "Customized Features",
-                        "description": "Customized features are a significant cost factor in Laravel web development. At a basic level, implementing standard functionalities might add around $3,000 to $7,000 to the project. However, more sophisticated customizations, such as unique user interfaces or specialized workflows, require additional development time and resources, potentially increasing the overall project cost significantly. A professional Laravel web development company can provide detailed estimates based on your specific needs."
-                    },
-                    {
-                        "number": "03",
-                        "title": "Third-Party Integrations",
-                        "description": "The cost of integrating third-party services can vary widely in Laravel web development. Basic integrations, using pre-built solutions, typically cost between $1,000 and $3,000. However, if the project requires more complex integrations, such as custom API development or extensive synchronization with external systems, these can add up to $10,000 or more, significantly raising the total project cost. Partnering with a skilled Laravel web development company can streamline these integrations effectively."
-                    }
-                ]
+                    "text": "GET YOUR FREE AUDIT ➜"
+                }
             }
         },
         {
@@ -1153,7 +990,7 @@
                         "betweenText": " or email us at ",
                         "email": "{{contact.email}}",
                         "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWayDigital advantage today!"
+                        "afterText": " to unlock the BridgeWayDigital advantage in Laravel Developement today!"
                     }
                 ],
                 "toc": {
@@ -1161,38 +998,42 @@
                     "arrowIcon": "/images/service/black-arrow.svg",
                     "links": [
                         {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
+                            "text": "Types of Laravel Website Development Services",
+                            "href": "#sub-service"
                         },
                         {
-                            "text": "Types of Amazon Marketing Services",
-                            "href": "#ppc-accordion"
+                            "text": "Laravel Website Development Services Pricing",
+                            "href": "#pricing"
                         },
                         {
-                            "text": "Amazon Marketing Challenges Abridged!",
-                            "href": "#sert-card"
+                            "text": "Team and Case Studies",
+                            "href": "#expert-team"
                         },
                         {
-                            "text": "Can Your Amazon Store Perform Better?",
-                            "href": "#perform-card"
+                            "text": "Best In Class Laravel Website Development Services",
+                            "href": "#feature-comparison"
                         },
                         {
-                            "text": "Amazon Marketing Pricing",
-                            "href": "#packages"
+                            "text": "Laravel Website Development Features",
+                            "href": "#goals"
                         },
                         {
-                            "text": "Amazon Marketing Services Comparison",
-                            "href": "#benifits"
+                            "text": "Laravel Website Development Testimonials",
+                            "href": "#why-business"
                         },
                         {
-                            "text": "Amazon Marketing Services Packages & Deliverables",
+                            "text": "Laravel Website Development Deliverables",
                             "href": "#ser-table"
                         },
                         {
-                            "text": "Amazon Marketing FAQs",
-                            "href": "#faq"
+                            "text": "Laravel Website Development FAQs",
+                            "href": "#ser-faq"
                         }
-                    ]
+                    ],
+                    "button": {
+                        "text": "LEARN MORE",
+                        "href": "/get-a-free-quote"
+                    }
                 }
             }
         },
@@ -1204,7 +1045,7 @@
                 "title": "Laravel Website Development with BridgeWay Digital!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/get-a-free-quote-now"
+                    "href": "/get-a-free-quote"
                 },
                 "image": {
                     "src": "/images/service/cta-three-img.webp",
@@ -1213,7 +1054,7 @@
                     "alt": "Dynamic Web"
                 },
                 "stats": {
-                    "value": "105%",
+                    "value": "145%",
                     "label": "LEAD INCREASE"
                 }
             }
@@ -1225,16 +1066,16 @@
             "data": {
                 "uploadLabel": "Upload Reference/Sample (can send later as well)",
                 "uploadAccessibleLabel": "Upload reference or sample file",
-                "heading": "Get Laravel Web Solutions in the shortest possible time across the globe!",
+                "heading": "Get Laravel Website Development Services in the fastest turnaround time worldwide!",
                 "eyebrow": "Engage with us on your terms.",
                 "steps": [
-                    "Fill in our quick form",
+                    "Fill out our quick form",
                     "Our consultant will contact you to discuss your needs",
                     "Receive your website delivered securely before the deadline"
                 ],
                 "formTitle": "Book a Consultation",
-                "formNotice": "No Payment or Credit Card Required. Initially",
-                "formDescription": "Complete the form below and we'll contact you with further instructions and details about your project.",
+                "formNotice": "No Payment or Credit Card Required. Initially.",
+                "formDescription": "",
                 "fields": {
                     "name": {
                         "label": "Name",

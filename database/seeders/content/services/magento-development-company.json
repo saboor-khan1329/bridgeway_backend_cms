@@ -38,31 +38,31 @@
             "enabled": true,
             "data": {
                 "heading": "Magento Web Development Company — Elevate Your E-Commerce Experience",
-                "description": "Grow online sales with our Magento development company. We provide Magento website development for scalable, high-performance eCommerce experiences.",
+                "description": "Enhance your online store’s capabilities with our expert Magento web development services. Tailored solutions and advanced integrations—experience growth and success today.",
                 "btn": {
-                    "text": "Get Your Free Quote"
+                    "text": "Begin Your Project Now"
                 },
                 "services": [
                     {
-                        "value": "3.1x",
-                        "label": "Increase in Global Search Visibility",
-                        "average": "1.9x"
-                    },
-                    {
-                        "value": "2.6x",
-                        "label": "Growth in International Traffic",
+                        "value": "2.7x",
+                        "label": "RETURN ON INVESTMENT",
                         "average": "1.5x"
                     },
                     {
-                        "value": "4.3x",
-                        "label": "Improvement in Global Engagement",
-                        "average": "2.1x"
+                        "value": "3.1x",
+                        "label": "MARKET SHARE EXPANSION",
+                        "average": "1.3x"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "REVENUE GROWTH RATE",
+                        "average": "1.7x"
                     }
                 ],
                 "form": {
                     "label": "Enter your details",
                     "placeholder": "Enter your details",
-                    "submitText": "Get Your Free Quote"
+                    "submitText": "Begin Your Project Now"
                 },
                 "testimonial": {
                     "decoration": {
@@ -107,28 +107,28 @@
                 "highlight": "500",
                 "logos": [
                     {
-                        "ImgSrc": "/images/service/ser-logo-1.svg",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/havas-logo-for-digital-marketing-services.webp",
+                        "alt": "Havas logo for digital marketing services"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-2.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/decathlon-logo-for-sports-and-retail-brand.webp",
+                        "alt": "Decathlon logo for sports and retail brand"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-3.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/ogilvy-logo-for-marketing-and-advertising.webp",
+                        "alt": "Ogilvy logo for marketing and advertising"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-4.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/mccann-logo-for-advertising-solutions.webp",
+                        "alt": "McCann logo for advertising solutions"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-5.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/citadines-logo-for-hospitality-industry.webp",
+                        "alt": "Citadines logo for hospitality industry"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-6.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/isobar-logo-for-digital-transformation.webp",
+                        "alt": "Isobar logo for digital transformation"
                     }
                 ]
             }
@@ -140,39 +140,39 @@
             "data": {
                 "MainTitle": "Enhance Your E-commerce Success Through Expert Magento Development Services",
                 "desc": "Whether building a new eCommerce store or enhancing your Magento platform, our customizable Magento development services create dynamic, scalable stores that drive sales and boost customer engagement. Learn more about our tailored solutions.",
-                "btnText": "SEND ME A PROPOSAL ➜",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/website/images/l-custom-icon-for-customized-business-solutions.webp",
+                        "title": "B2B & B2C",
+                        "desc": "Deliver personalized experiences for both B2B and B2C customers using Magento. Our custom eCommerce solutions are designed to scale with your business, ensuring your platform caters to the specific needs of businesses, whether selling to companies or consumers."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/website/images/l-api-icon-representing-an-api-for-business-solutions.webp",
+                        "title": "API Integration",
+                        "desc": "Seamlessly connect your Magento store with third-party applications through API integration. We ensure smooth data exchange between your Magento platform and external systems, enhancing functionality, improving performance, and providing a seamless experience for your users across various tools and services."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/l-ecommerce-icon-representing-online-business-solutions.webp",
+                        "title": "Mobile Optimization",
+                        "desc": "Enhance the mobile shopping experience with our Magento optimization services. We focus on responsive design and fast loading times, ensuring your site performs seamlessly across all mobile devices, providing a smooth, engaging experience that drives mobile traffic and increases conversions."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/l-cms-icon-representing-content-management-systems.webp",
+                        "title": "Store Migration",
+                        "desc": "Effortlessly migrate your eCommerce store to Magento with no downtime or data loss. We handle the migration of everything from product catalogs to customer data, ensuring a smooth transition to a more robust and scalable platform without disruptions."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/l-extension-icon-for-business-software-extension.webp",
+                        "title": "Custom Themes",
+                        "desc": "Stand out with a custom Magento theme tailored to your brand. Our designers create unique, engaging themes that reflect your business identity, offering an intuitive shopping experience that enhances customer engagement and drives brand loyalty in the marketplace."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/website/images/l-cloud-icon-representing-cloud-based-technology.webp",
+                        "title": "Inventory Management",
+                        "desc": "Optimize your inventory management with Magento’s advanced tools. We implement solutions that allow you to track stock levels, automate reorders, and maintain product availability, ensuring efficient inventory processes that improve operational efficiency and customer satisfaction."
                     }
                 ],
+                "btnText": "SEND ME A PROPOSAL",
                 "btnHref": "/get-a-free-quote"
             }
         },
@@ -202,7 +202,7 @@
                 },
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET STARTED ➜"
+                    "text": "Get Started ➜"
                 }
             }
         },
@@ -270,10 +270,10 @@
                     },
                     "startingAt": "Starting at",
                     "priceSuffix": "/ project",
-                    "includedTitle": "What’s Included:",
+                    "includedTitle": "How We Determine Pricing",
                     "button": {
                         "href": "/get-a-free-quote",
-                        "text": "GET MY CUSTOM QUOTE ➜"
+                        "text": "Get a Custom Quote"
                     },
                     "background": {
                         "src": "/images/service/SerPrice-bg.webp",
@@ -302,64 +302,64 @@
                 },
                 "sliderData": [
                     {
-                        "title": "Educational Client",
+                        "title": "B2B Wholesale Client",
                         "organization": "",
-                        "challenge": "Increase student interaction on an online learning platform.",
-                        "initiativeTextOne": "Development of interactive Angular JS quizzes and modules.",
-                        "initiativeTextTwo": "Enhancement of real-time chat and discussion features.",
-                        "initiativeTextThree": "Streamlining course navigation with Angular JS routing.",
-                        "percentage": "65%",
-                        "increase": "INCREASE IN STUDENT PARTICIPATION"
+                        "challenge": "Develop a Magento-based platform for bulk order management.",
+                        "initiativeTextOne": "Custom Magento solution for bulk ordering",
+                        "initiativeTextTwo": "Integration with B2B payment solutions",
+                        "initiativeTextThree": "Implementation of advanced user roles and permissions",
+                        "percentage": "75%",
+                        "increase": "Increase in user satisfaction and site traffic"
                     },
                     {
-                        "title": "SEO",
-                        "organization": "Greenleaf Landscaping",
-                        "challenge": "Increase organic search visibility and drive more qualified leads to the website.",
-                        "initiativeTextOne": "Conducted an in-depth SEO audit and implemented on-page and off-page optimization strategies.",
-                        "initiativeTextTwo": "Enhanced keyword targeting and content quality to improve search engine rankings.",
-                        "initiativeTextThree": "Developed a comprehensive backlink strategy to build domain authority.",
-                        "percentage": "90%",
+                        "title": "Home Goods Client",
+                        "organization": "",
+                        "challenge": "Optimize Magento store for better SEO and user experience.",
+                        "initiativeTextOne": "On-page SEO enhancements",
+                        "initiativeTextTwo": "Speed optimization for faster load times",
+                        "initiativeTextThree": "Revamp of site navigation and structure",
+                        "percentage": "70%",
                         "increase": "Increase in organic traffic"
                     },
                     {
-                        "title": "Digital Marketing",
-                        "organization": "UrbanTrend Clothing",
-                        "challenge": "Boost brand awareness and drive online sales through targeted digital marketing campaigns.",
-                        "initiativeTextOne": "Created and executed multi-channel marketing campaigns across social media, email, and PPC platforms.",
-                        "initiativeTextTwo": "Developed engaging content and eye-catching ad creatives to capture audience attention.",
-                        "initiativeTextThree": "Utilized data analytics to fine-tune campaigns and maximize ROI.",
-                        "percentage": "60%",
-                        "increase": "Increase in brand engagement"
-                    },
-                    {
-                        "title": "Video Animation",
-                        "organization": "BrightMinds Learning",
-                        "challenge": "Create engaging educational content to enhance student learning and retention.",
-                        "initiativeTextOne": "Produced a series of animated educational videos with high-quality visuals and clear explanations.",
-                        "initiativeTextTwo": "Incorporated interactive elements to make learning more engaging.",
-                        "initiativeTextThree": "Ensured all videos were optimized for various devices and platforms.",
-                        "percentage": "70%",
-                        "increase": "Improved engagement"
-                    },
-                    {
-                        "title": "Amazon Marketing",
-                        "organization": "TechGiant Electronics",
-                        "challenge": "Increase product visibility and sales on the Amazon marketplace.",
-                        "initiativeTextOne": "Optimized product listings with targeted keywords and high-quality images.",
-                        "initiativeTextTwo": "Implemented advanced PPC strategies to boost product ranking and visibility.",
-                        "initiativeTextThree": "Monitored and adjusted campaigns based on performance data to maximize results.",
-                        "percentage": "45%",
-                        "increase": "Increase in sales"
-                    },
-                    {
-                        "title": "Performance Marketing",
-                        "organization": "FitPro Supplements",
-                        "challenge": "Enhance the effectiveness of marketing campaigns to achieve higher conversion rates.",
-                        "initiativeTextOne": "Developed and executed performance-driven marketing strategies with a focus on conversion optimization.",
-                        "initiativeTextTwo": "Utilized A/B testing and data analysis to refine ad creatives and targeting.",
-                        "initiativeTextThree": "Implemented advanced tracking and reporting tools to measure campaign success.",
+                        "title": "Automotive Client",
+                        "organization": "",
+                        "challenge": "Enhance the existing Magento store with advanced inventory management.",
+                        "initiativeTextOne": "Integration of real-time inventory tracking",
+                        "initiativeTextTwo": "Customization of Magento’s backend for streamlined management",
+                        "initiativeTextThree": "Implementation of automated reorder points",
                         "percentage": "50%",
-                        "increase": "Increase in conversions"
+                        "increase": "Reduction in stockouts"
+                    },
+                    {
+                        "title": "Healthcare Client",
+                        "organization": "",
+                        "challenge": "Create a user-friendly platform for selling specialized medical equipment.",
+                        "initiativeTextOne": "Custom Magento module for product specifications",
+                        "initiativeTextTwo": "Responsive design tailored for all devices",
+                        "initiativeTextThree": "Secure payment gateway integration",
+                        "percentage": "45%",
+                        "increase": "Increase in customer engagement"
+                    },
+                    {
+                        "title": "Electronics Client",
+                        "organization": "",
+                        "challenge": "Migrate existing eCommerce site to Magento without downtime or data loss.",
+                        "initiativeTextOne": "Comprehensive data migration strategy",
+                        "initiativeTextTwo": "Implementation of enhanced security features",
+                        "initiativeTextThree": "Seamless integration with third-party APIs",
+                        "percentage": "80%",
+                        "increase": "Improvement in site performance"
+                    },
+                    {
+                        "title": "Fashion Retail Client",
+                        "organization": "",
+                        "challenge": "Develop a scalable eCommerce platform to handle increased traffic and product diversity.",
+                        "initiativeTextOne": "Custom Magento theme development",
+                        "initiativeTextTwo": "Integration of advanced filtering options",
+                        "initiativeTextThree": "Optimization for mobile shopping experience",
+                        "percentage": "60%",
+                        "increase": "Increase in online sales"
                     }
                 ]
             }
@@ -369,7 +369,7 @@
             "type": "featureComparison",
             "enabled": true,
             "data": {
-                "heading": "Expert Technical SEO Services for Solid Digital Growth",
+                "heading": "Best in class Magento Web Development Service",
                 "comparisonTableData": {
                     "headings": {
                         "left": "WITH BRIDGEWAY DIGITAL",
@@ -377,44 +377,44 @@
                     },
                     "rows": [
                         {
-                            "left": "Hreflang implementation to target multiple languages and regions",
-                            "right": "Incorrect hreflang tags leading to content mismatch in different regions"
+                            "left": "Innovative, Custom Solutions that Evolve with Your Business",
+                            "right": "Stagnant, one-size-fits-all solutions that limit growth"
                         },
                         {
-                            "left": "International link building for authoritative global backlinks",
-                            "right": "Lack of quality backlinks impacting global search engine rankings"
+                            "left": "Seamless User Experience Across All Devices",
+                            "right": "Disjointed experience, causing frustration and lost sales"
                         },
                         {
-                            "left": "Geo-targeting strategies to optimize content for specific countries",
-                            "right": "Poor geo-targeting resulting in irrelevant content for users"
+                            "left": "Data-Driven Insights to Optimize Your Store's Performance",
+                            "right": "Lack of analytics, making it hard to identify areas for improvement"
                         },
                         {
-                            "left": "Optimized global website structure for seamless user experience",
-                            "right": "Disorganized site structure confusing users across different regions"
+                            "left": "Dedicated Project Manager for Personalized Support",
+                            "right": "Lack of personalized guidance, leading to miscommunication and delays"
                         },
                         {
-                            "left": "Regular updates to adapt to changing international SEO trends",
-                            "right": "Falling behind competitors due to outdated international SEO strategies"
+                            "left": "Proactive Strategy for Future-Proofing Your E-commerce Platform",
+                            "right": "Reactive approach, leaving your store vulnerable to future challenges"
                         }
                     ]
                 },
                 "rightData": {
-                    "comment": "Our website was struggling with slow load times and poor search rankings until BridgeWay Digital stepped in. They optimized our site's technical structure, implemented HTTPS, and improved our mobile responsiveness. The results were immediate and impressive.",
-                    "customerName": "Alex P, Sr Executive",
+                    "comment": "\"We required a comprehensive eCommerce platform, and BridgeWay Digital exceeded our expectations. Their Magento team crafted a customized solution that is both powerful and user-friendly, leading to an increase in sales.\"",
+                    "customerName": "Austin A, Director Marketing",
                     "achivements": [
                         {
-                            "value": "80%",
-                            "detail": "of clients saw increased international traffic with our SEO, outpacing competitors' 25% growth."
+                            "value": "68%",
+                            "detail": "of businesses saw a boost in conversion rates after launching their Magento stores."
                         },
                         {
-                            "value": "85%",
-                            "detail": "Clients reported better global engagement from localized content and geo-targeted strategies."
+                            "value": "75%",
+                            "detail": "of our clients experienced improved site performance with our Magento optimization."
                         }
                     ]
                 },
                 "icon": {
-                    "src": "/images/service/Sub_Service-1.svg",
-                    "alt": "Code"
+                    "src": "/new_assets/images/open-close-body-image-for-flexible-business-solutions.webp",
+                    "alt": ""
                 }
             }
         },
@@ -427,49 +427,49 @@
                 "desc": "Learn more about why businesses choose BridgeWay Digital as their Magento web development partner:",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/website/images/proven-success-for-digital-marketing-and-business-solutions.webp",
+                        "title": "Customized Magento Solutions",
+                        "desc": "At BridgeWay Digital, we tailor our Magento web development services to align with your specific business goals. Our customized solutions ensure that your e-commerce platform stands out, offering features and functionalities that perfectly suit your needs."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/website/images/recognized-digital-marketing-expertise-and-achievements.webp",
+                        "title": "Magento Migration Services",
+                        "desc": "Transition your existing website to Magento with ease through our seamless migration services. We ensure that your data, design, and functionalities are preserved, while enhancing performance and user experience for a smooth and efficient migration process."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/measurable-results-icon-representing-quantifiable-business-outcomes.webp",
+                        "title": "Optimized Magento Performance",
+                        "desc": "Our Magento web developers optimize your website’s performance to ensure faster load times, enhanced user experience, and improved search engine rankings. We focus on every detail, from server configurations to code optimization, delivering a lightning-fast Magento website."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/scalable-solutions-for-business-growth-and-expansion.webp",
+                        "title": "Responsive Magento Web Design",
+                        "desc": "We create fully responsive Magento websites that provide a consistent user experience across all devices. Whether your customers shop from a desktop, tablet, or smartphone, your Magento store will look and function flawlessly."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/durable-product-showcase-visual.webp",
+                        "title": "Magento SEO Strategies",
+                        "desc": "Our Magento web development services include advanced SEO strategies that boost your site’s visibility in search engines. From meta tags to site structure, we ensure your Magento website is fully optimized for search engine success."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/personalized-marketing-strategies-for-target-audience-engagement.webp",
+                        "title": "Magento Payment Gateway Integration",
+                        "desc": "We integrate secure payment gateways into your Magento store, ensuring your customers have a safe and seamless checkout experience. Our experts handle all aspects of integration, from setup to testing, for various payment methods."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/innovative-business-icon-showcasing-new-and-advanced-solutions.webp",
+                        "title": "Scalable Magento Solutions",
+                        "desc": "BridgeWay Digital offers scalable Magento solutions that grow with your business. Whether you’re expanding your product range or entering new markets, our Magento web development services provide the flexibility and scalability you need."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/ongoing-project-updates-for-marketing-campaigns.webp",
+                        "title": "Support and Maintenance Services",
+                        "desc": "Our support and maintenance services keep your Magento website running smoothly. We provide ongoing updates, security patches, and performance monitoring to ensure your e-commerce site remains secure, functional, and up-to-date."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/website/images/responsive-web-design-for-optimized-user-experience-across-devices.webp",
+                        "title": "Third-Party API Integration",
+                        "desc": "Enhance your Magento store’s capabilities with seamless third-party API integrations. We connect your Magento platform with essential tools and services, such as CRM, ERP, and marketing automation, to streamline operations and improve efficiency."
                     }
                 ]
             }
@@ -481,49 +481,46 @@
             "data": {
                 "tabs": [
                     {
-                        "id": "TechWave",
-                        "label": "TechWave Solutions"
+                        "id": "client-1",
+                        "label": "Innovative Apparel Co."
                     },
                     {
-                        "id": "GreenLine",
-                        "label": "GreenLine Innovations"
+                        "id": "client-2",
+                        "label": "Global Tech Supplies"
                     },
                     {
-                        "id": "Pioneer",
-                        "label": "Pioneer Tech Labs"
+                        "id": "client-3",
+                        "label": "Elegant Home Decor"
                     },
                     {
-                        "id": "Quantum",
-                        "label": "Quantum IT Solutions"
+                        "id": "client-4",
+                        "label": "Prime Sporting Goods"
                     }
                 ],
                 "tabContent": {
-                    "TechWave": {
-                        "title": "When TechWave Solutions needed to enhance their platform, they turned to BridgeWay Digital. Discover how our collaboration doubled their user engagement.",
-                        "para": "Our Angular JS implementation with BridgeWay Digital significantly enhanced our platform's performance. The user engagement has doubled within six months, thanks to their expertise.",
+                    "client-1": {
+                        "title": "When Innovative Apparel Co. needed a seamless and scalable e-commerce solution, they turned to BridgeWay Digital. Discover how our Magento web development services transformed their online presence.",
+                        "para": "Our sales have doubled since partnering with BridgeWay Digital. Their Magento expertise has been instrumental in our growth.",
                         "asideValue": "2X",
-                        "asideText": "Increase in User Engagement"
+                        "asideText": "Growth in Online Sales in Six Months"
                     },
-                    "GreenLine": {
-                        "bg": "/images/home/success-graph-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 30% within 6 months.",
-                        "asideValue": "+30%",
-                        "asideText": "Revenue Growth"
+                    "client-2": {
+                        "title": "Global Tech Supplies sought a robust platform to handle their growing inventory. Learn how BridgeWay Digital delivered a custom Magento solution that met their needs.",
+                        "para": "BridgeWay Digital's tailored approach to Magento development has streamlined our operations and significantly boosted efficiency.",
+                        "asideValue": "3X",
+                        "asideText": "Increase in Operational Efficiency"
                     },
-                    "Pioneer": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                    "client-3": {
+                        "title": "Elegant Home Decor needed an attractive and functional e-commerce site. BridgeWay Digital’s Magento web development services provided the perfect solution.",
+                        "para": "Our website's traffic and conversions have both skyrocketed thanks to BridgeWay Digital's work.",
+                        "asideValue": "4X",
+                        "asideText": "Increase in Conversion Rate"
                     },
-                    "Quantum": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                    "client-4": {
+                        "title": "Encountered problems with mobile optimization that affected user experience and conversion rates.",
+                        "para": "BridgeWay Digital’s Laravel Web Development has optimized our website for mobile users, resulting in a better user experience and increased mobile conversions.",
+                        "asideValue": "5X",
+                        "asideText": "Growth in Mobile User Engagement"
                     }
                 },
                 "heading": {
@@ -549,87 +546,25 @@
             "type": "goals",
             "enabled": true,
             "data": {
-                "MainTitle": "Yes. We cover your Angular JS development needs.",
-                "desc": "Our expert team of Angular JS developers have every possible contingency covered for you!",
+                "MainTitle": "Yes, Your Magento Project is in Safe Hands..",
+                "desc": "Our Magento web developers have every aspect of your ecommerce store covered!",
                 "cards": [
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization",
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization"
+                    "Custom Theme Design",
+                    "Responsive Layout",
+                    "SEO Optimization",
+                    "Performance Optimization",
+                    "Extension Development",
+                    "Third-Party Integrations",
+                    "Payment Gateway Setup"
                 ],
                 "bottomCards": [
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization",
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization"
-                ],
-                "heading": "Yes, Your Magento Project is in Safe Hands..",
-                "description": "Our Magento web developers have every aspect of your ecommerce store covered!",
-                "goalsList": [
-                    {
-                        "text": "Custom Theme Design"
-                    },
-                    {
-                        "text": "Responsive Layout"
-                    },
-                    {
-                        "text": "SEO Optimization"
-                    },
-                    {
-                        "text": "Performance Optimization"
-                    },
-                    {
-                        "text": "Extension Development"
-                    },
-                    {
-                        "text": "Third-Party Integrations"
-                    },
-                    {
-                        "text": "Payment Gateway Setup"
-                    },
-                    {
-                        "text": "Multi-Store Management"
-                    },
-                    {
-                        "text": "Security Enhancements"
-                    },
-                    {
-                        "text": "Custom Checkout Process"
-                    },
-                    {
-                        "text": "Inventory Management"
-                    },
-                    {
-                        "text": "Mobile Optimization"
-                    },
-                    {
-                        "text": "Analytics and Reporting"
-                    },
-                    {
-                        "text": "Scalability Solutions"
-                    }
+                    "Multi-Store Management",
+                    "Security Enhancements",
+                    "Custom Checkout Process",
+                    "Inventory Management",
+                    "Mobile Optimization",
+                    "Analytics and Reporting",
+                    "Scalability Solutions"
                 ]
             }
         },
@@ -638,71 +573,39 @@
             "type": "whyTrust",
             "enabled": true,
             "data": {
-                "tag": "Why Companies Trust",
-                "heading": "Why Businesses Choose Bridgeway Digital As Their Magento Web",
+                "tag": "Why Businesses Choose",
+                "heading": "Bridgeway Digital As Their Magento Web Development Agency",
                 "description": "BridgeWay Digital stands at the forefront of Magento web development, blending cutting-edge technology with deep expertise to deliver Magento eCommerce web development solutions that drive measurable growth. Our approach is client-focused, ensuring that every aspect of your online store aligns perfectly with your brand and business goals.",
                 "cardContent": [
                     {
-                        "imgSrc": "/images/service/WhyTrust-icon.svg",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-2.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-3.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-4.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-5.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-6.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    }
-                ],
-                "cards": [
-                    {
-                        "icon": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
+                        "imgSrc": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
                         "title": "Data-Driven Development",
-                        "description": "At BridgeWay Digital, data is at the heart of everything we do. Our team of Magento web developers leverages advanced analytics and insights to craft websites that not only look great but perform exceptionally. We continuously monitor and optimize to ensure your Magento eCommerce web development solution delivers maximum ROI."
+                        "desc": "At BridgeWay Digital, data is at the heart of everything we do. Our team of Magento web developers leverages advanced analytics and insights to craft websites that not only look great but perform exceptionally. We continuously monitor and optimize to ensure your Magento eCommerce web development solution delivers maximum ROI."
                     },
                     {
-                        "icon": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
+                        "imgSrc": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
                         "title": "Scalable Solutions",
-                        "description": "Whether you're a small business or a large enterprise, BridgeWay Digital's Magento web development services are designed to scale with your growth. We build flexible, modular solutions that allow you to expand your store's capabilities as your business evolves, ensuring long-term success in a competitive market."
+                        "desc": "Whether you're a small business or a large enterprise, BridgeWay Digital's Magento web development services are designed to scale with your growth. We build flexible, modular solutions that allow you to expand your store's capabilities as your business evolves, ensuring long-term success in a competitive market."
                     },
                     {
-                        "icon": "/new_assets/images/vector-data-illustration-for-analytics.webp",
+                        "imgSrc": "/new_assets/images/vector-data-illustration-for-analytics.webp",
                         "title": "Custom Magento Integrations",
-                        "description": "Every business has unique needs, and our Magento web developers specialize in creating custom integrations that streamline your operations. From third-party APIs to bespoke features, we ensure your Magento website works seamlessly with all your business tools, driving efficiency and enhancing user experience."
+                        "desc": "Every business has unique needs, and our Magento web developers specialize in creating custom integrations that streamline your operations. From third-party APIs to bespoke features, we ensure your Magento website works seamlessly with all your business tools, driving efficiency and enhancing user experience."
                     },
                     {
-                        "icon": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
+                        "imgSrc": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
                         "title": "Mobile-First Design",
-                        "description": "In today’s mobile-centric world, having a responsive eCommerce site is crucial. BridgeWay Digital ensures your custom Magento store is optimized for all devices, offering a consistent and engaging shopping experience whether your customers are on a desktop, tablet, or smartphone."
+                        "desc": "In today’s mobile-centric world, having a responsive eCommerce site is crucial. BridgeWay Digital ensures your custom Magento store is optimized for all devices, offering a consistent and engaging shopping experience whether your customers are on a desktop, tablet, or smartphone."
                     },
                     {
-                        "icon": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
+                        "imgSrc": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
                         "title": "Security You Can Trust",
-                        "description": "Security is a top priority for us. BridgeWay Digital implements robust security measures within your Magento web development project, protecting your store from threats and ensuring your customers' data is safe. With regular updates and maintenance, we keep your site secure and running smoothly."
+                        "desc": "Security is a top priority for us. BridgeWay Digital implements robust security measures within your Magento web development project, protecting your store from threats and ensuring your customers' data is safe. With regular updates and maintenance, we keep your site secure and running smoothly."
                     },
                     {
-                        "icon": "/new_assets/images/vector-shield-illustration-for-security.webp",
+                        "imgSrc": "/new_assets/images/vector-shield-illustration-for-security.webp",
                         "title": "Future-Proof Website",
-                        "description": "BridgeWay Digital's Magento web development services include future-proofing your site with the latest technologies and trends. We ensure that your Magento store remains competitive and adaptable, ready to meet the demands of tomorrow's market."
+                        "desc": "BridgeWay Digital's Magento web development services include future-proofing your site with the latest technologies and trends. We ensure that your Magento store remains competitive and adaptable, ready to meet the demands of tomorrow's market."
                     }
                 ]
             }
@@ -712,38 +615,20 @@
             "type": "realWorldTicker",
             "enabled": true,
             "data": {
-                "title": "Real World Success With Angular JS Development",
+                "title": "Trusted Magento Web Development Company by Businesses Worldwide",
                 "items": [
                     {
-                        "count": "500+",
-                        "title": "Websites Developed",
-                        "description": "Enhancing businesses with Angular JS expertise."
-                    },
-                    {
-                        "count": "98%",
-                        "title": "Client Satisfaction",
-                        "description": "Delivering reliable and scalable Angular solutions."
-                    },
-                    {
-                        "count": "15+",
-                        "title": "Years Experience",
-                        "description": "Building enterprise-grade web applications."
-                    }
-                ],
-                "heading": "Trusted Magento Web Development Company by Businesses Worldwide",
-                "tickerData": [
-                    {
-                        "value": "200+",
+                        "count": "200+",
                         "title": "Businesses",
                         "description": "have partnered with BridgeWay Digital for custom Magento web development services."
                     },
                     {
-                        "value": "15",
+                        "count": "15",
                         "title": "Industry Partnership",
                         "description": "for our commitment to delivering quality Magento solutions."
                     },
                     {
-                        "value": "10%",
+                        "count": "10%",
                         "title": "Growth in Client Base",
                         "description": "through satisfied referrals and repeat business."
                     }
@@ -755,25 +640,18 @@
             "type": "serTable",
             "enabled": true,
             "data": {
-                "heading": "Website Development Services Deliverables",
-                "description": "An in-depth overview of the deliverables for each web development service offered by BridgeWay Digital.",
+                "heading": "Magento Web Development Cost & Packages",
+                "description": "",
                 "tableData": {
+                    "title": "Features",
                     "columns": [
                         "Basic Package",
-                        "Advanced Package",
+                        "Advance Package",
                         "Premium Package"
                     ],
                     "features": [
                         {
-                            "title": "Products",
-                            "values": [
-                                "text:Up to 5",
-                                "text:Up to 10",
-                                "text:Up to 15"
-                            ]
-                        },
-                        {
-                            "title": "Keyword Research",
+                            "title": "Custom Magento Development",
                             "values": [
                                 "tick",
                                 "tick",
@@ -781,7 +659,7 @@
                             ]
                         },
                         {
-                            "title": "Campaign Setup",
+                            "title": "Responsive Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -789,7 +667,7 @@
                             ]
                         },
                         {
-                            "title": "Ad Copywriting",
+                            "title": "Database Integration",
                             "values": [
                                 "tick",
                                 "tick",
@@ -797,7 +675,7 @@
                             ]
                         },
                         {
-                            "title": "Bid Management",
+                            "title": "Basic Security Features",
                             "values": [
                                 "tick",
                                 "tick",
@@ -805,124 +683,118 @@
                             ]
                         },
                         {
-                            "title": "Negative Keyword Optimization",
+                            "title": "API Integration",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Ad Extensions",
+                            "title": "Performance Optimization",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "A/B Testing",
+                            "title": "E-commerce Development",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Campaign Monitoring",
+                            "title": "CMS Development",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Budget Management",
+                            "title": "Ongoing Maintenance and Support",
                             "values": [
-                                "tick",
+                                "dash",
+                                "dash",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "SEO Optimization",
+                            "values": [
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Search Term Analysis",
+                            "title": "Advanced Security Protocols",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Competitor Analysis",
+                            "title": "Custom Plugin Development",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Conversion Tracking",
+                            "title": "Ongoing Maintenance and Support",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Geotargeting",
+                            "title": "Scalable Web Solutions",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Performance Reporting",
+                            "title": "24/7 Technical Support",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Continuous Optimization",
+                            "title": "Custom Reports and Documentation",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Progressive Monthly Management Fee",
+                            "title": "",
                             "values": [
-                                "tick",
-                                "tick",
-                                "tick"
+                                "text:$2,500",
+                                "text:$8,000",
+                                "text:$15,000"
                             ]
-                        }
-                    ],
-                    "title": "Features"
-                },
-                "staticRowData": {
-                    "title": "Connect With An Website Development Expert",
-                    "phone": {
-                        "text": "{{contact.phone.display}}",
-                        "link": "{{contact.phone.href}}"
-                    },
-                    "values": [
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
                         }
                     ]
+                },
+                "staticRowData": {
+                    "title": "",
+                    "phone": {
+                        "text": "",
+                        "link": ""
+                    },
+                    "values": []
                 },
                 "scrollHint": "👉 Swipe to view more"
             }
@@ -932,10 +804,10 @@
             "type": "serCta",
             "enabled": true,
             "data": {
-                "title": "Bridgeway Digital has earned hundreds of reviews praising our efficiency, expertise, and client-focused approach.",
+                "title": "BridgeWay Digital has hundreds of reviews praising our innovation, expertise, and results.",
                 "button": {
-                    "href": "#",
-                    "text": "Client Testimonials ➜"
+                    "href": "#why-business",
+                    "text": "CLIENT TESTIMONIALS ➜"
                 },
                 "image": {
                     "src": "/images/service/ser-cta-img.webp",
@@ -951,8 +823,8 @@
                         "height": 18,
                         "alt": "star"
                     },
-                    "value": "4.9/5",
-                    "detail": "BASED ON OVER 500 THIRD-PARTY REVIEWS"
+                    "value": "4.8/5",
+                    "detail": "BASED ON OVER 300 CLIENT REVIEWS"
                 }
             }
         },
@@ -1034,13 +906,13 @@
                 "title": "Transform Your Online Presence with The Leading Magento Web Development Company!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/contact-us"
+                    "href": "/get-a-free-quote"
                 },
-                "description": "BridgeWay Digital offers tailored Angular JS web development services that deliver high performance and superior user experiences.",
-                "highlightText": "Start your project with us today!",
+                "description": "Build and launch a tailored Magento website quickly and efficiently. Don’t wait—start creating your ideal",
+                "highlightText": "",
                 "image": {
                     "src": "/images/service/SerCtaTwo-img.webp",
-                    "alt": "Angular JS Development",
+                    "alt": "",
                     "width": 600,
                     "height": 280
                 }
@@ -1051,81 +923,40 @@
             "type": "developmentCost",
             "enabled": true,
             "data": {
-                "MainTitle": "How Much Does Angular JS Website Development Cost?",
-                "desc": "The cost of Angular JS website development can vary significantly depending on the scope and complexity of the project. Prices typically start at around $3,500 for basic applications and can go up to $60,000 for more advanced, feature-rich solutions. Each project is tailored to meet specific needs and budget requirements.",
+                "MainTitle": "What Does Magento Web Development Cost in 2024?",
+                "desc": "Understanding the investment required for Magento web development is essential for businesses aiming to establish a robust online presence. At BridgeWay Digital, we offer transparent pricing tailored to your specific needs, ensuring you receive maximum value for your investment.",
                 "tabs": [
                     {
-                        "label": "01   Project Complexity"
+                        "label": "01 Assessing Project Complexity"
                     },
                     {
-                        "label": "02   Custom Features"
+                        "label": "02 Determining Feature Requirements"
                     },
                     {
-                        "label": "03   Third-Party Integrations"
-                    },
-                    {
-                        "label": "04   Design Requirements"
-                    },
-                    {
-                        "label": "05   Cross-Platform Support"
-                    },
-                    {
-                        "label": "06   Team Expertise"
+                        "label": "03 Ongoing Maintenance and Support"
                     }
                 ],
                 "tabContent": [
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Project Complexity",
-                        "para": "The overall complexity of your Angular JS project..."
+                        "ImgSrc": "/website/images/optimized-listing-content-for-better-product-visibility-online.webp",
+                        "title": "Assessing Project Complexity",
+                        "para": "The cost of Magento web development can vary significantly based on the complexity of the project. A basic e-commerce site with standard features will cost less than a highly customized platform with complex functionalities, such as multi-store capabilities, custom extensions, or advanced integrations."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
-                        "title": "Custom Features",
-                        "para": "Features like user login, admin panel, etc., increase cost..."
+                        "ImgSrc": "/website/images/cost-effective-ppc-campaign-strategy-visual.webp",
+                        "title": "Determining Feature Requirements",
+                        "para": "Magento's flexibility allows for extensive customization, but these features come with varying costs. Integrating custom themes, third-party extensions, advanced security protocols, and API connections can add to the overall cost. Clearly defining your must-have features is essential to obtain an accurate estimate."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
-                        "title": "Third-Party Integrations",
-                        "para": "APIs, payment gateways, and CRMs add to the budget..."
-                    },
-                    {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Design Requirements",
-                        "para": "Unique UI/UX needs impact both cost and timeline..."
-                    },
-                    {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Cross-Platform Support",
-                        "para": "Supporting mobile, tablet, and desktop adds effort..."
-                    },
-                    {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Team Expertise",
-                        "para": "Experienced teams may cost more but deliver better quality..."
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
+                        "title": "Ongoing Maintenance and Support",
+                        "para": "Magento web development isn't just a one-time investment. Regular maintenance, security updates, and performance optimization are crucial to ensure your website remains competitive and secure. Factoring in these ongoing costs is important for long-term budgeting."
                     }
                 ],
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET YOUR FREE AUDIT →"
-                },
-                "points": [
-                    {
-                        "number": "01",
-                        "title": "Assessing Project Complexity",
-                        "description": "The cost of Magento web development can vary significantly based on the complexity of the project. A basic e-commerce site with standard features will cost less than a highly customized platform with complex functionalities, such as multi-store capabilities, custom extensions, or advanced integrations."
-                    },
-                    {
-                        "number": "02",
-                        "title": "Determining Feature Requirements",
-                        "description": "Magento's flexibility allows for extensive customization, but these features come with varying costs. Integrating custom themes, third-party extensions, advanced security protocols, and API connections can add to the overall cost. Clearly defining your must-have features is essential to obtain an accurate estimate."
-                    },
-                    {
-                        "number": "03",
-                        "title": "Ongoing Maintenance and Support",
-                        "description": "Magento web development isn't just a one-time investment. Regular maintenance, security updates, and performance optimization are crucial to ensure your website remains competitive and secure. Factoring in these ongoing costs is important for long-term budgeting."
-                    }
-                ]
+                    "text": "GET YOUR FREE AUDIT ➜"
+                }
             }
         },
         {
@@ -1158,7 +989,7 @@
                         "betweenText": " or email us at ",
                         "email": "{{contact.email}}",
                         "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWayDigital advantage today!"
+                        "afterText": " to unlock the BridgeWayDigital advantage in Magento Developement today!"
                     }
                 ],
                 "toc": {
@@ -1166,38 +997,42 @@
                     "arrowIcon": "/images/service/black-arrow.svg",
                     "links": [
                         {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
+                            "text": "Types of Magento Web Development Services",
+                            "href": "#sub-service"
                         },
                         {
-                            "text": "Types of Amazon Marketing Services",
-                            "href": "#ppc-accordion"
+                            "text": "Magento Web Development Pricing",
+                            "href": "#pricing"
                         },
                         {
-                            "text": "Amazon Marketing Challenges Abridged!",
-                            "href": "#sert-card"
+                            "text": "Team and Case Studies",
+                            "href": "#expert-team"
                         },
                         {
-                            "text": "Can Your Amazon Store Perform Better?",
-                            "href": "#perform-card"
+                            "text": "Best In Class Magento Web Development",
+                            "href": "#feature-comparison"
                         },
                         {
-                            "text": "Amazon Marketing Pricing",
-                            "href": "#packages"
+                            "text": "Magento Web Development Features",
+                            "href": "#goals"
                         },
                         {
-                            "text": "Amazon Marketing Services Comparison",
-                            "href": "#benifits"
+                            "text": "Magento Web Development Testimonials",
+                            "href": "#why-business"
                         },
                         {
-                            "text": "Amazon Marketing Services Packages & Deliverables",
+                            "text": "Magento Web Development Deliverables",
                             "href": "#ser-table"
                         },
                         {
-                            "text": "Amazon Marketing FAQs",
-                            "href": "#faq"
+                            "text": "Magento Web Development FAQs",
+                            "href": "#ser-faq"
                         }
-                    ]
+                    ],
+                    "button": {
+                        "text": "LEARN MORE",
+                        "href": "/get-a-free-quote"
+                    }
                 }
             }
         },
@@ -1209,7 +1044,7 @@
                 "title": "Start Building Your Ideal Magento Store Today with BridgeWay Digital!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/get-a-free-quote-now"
+                    "href": "/get-a-free-quote"
                 },
                 "image": {
                     "src": "/images/service/cta-three-img.webp",
@@ -1218,7 +1053,7 @@
                     "alt": "Dynamic Web"
                 },
                 "stats": {
-                    "value": "105%",
+                    "value": "+131%",
                     "label": "LEAD INCREASE"
                 }
             }
@@ -1230,16 +1065,16 @@
             "data": {
                 "uploadLabel": "Upload Reference/Sample (can send later as well)",
                 "uploadAccessibleLabel": "Upload reference or sample file",
-                "heading": "Get Magento Web Solutions in the shortest possible time across the globe!",
-                "eyebrow": "Engage with us on your terms.",
+                "heading": "Get Your Magento Website Developed in the quickest possible time worldwide!",
+                "eyebrow": "Partner with Us on Your Terms.",
                 "steps": [
-                    "Fill in our quick form",
-                    "Our consultant will contact you to discuss your needs",
-                    "Receive your website delivered securely before the deadline"
+                    "Fill out our quick form",
+                    "Our consultant will contact you for project details",
+                    "Receive your fully developed Magento store via a secure link before the deadline"
                 ],
                 "formTitle": "Book a Consultation",
-                "formNotice": "No Payment or Credit Card Required. Initially",
-                "formDescription": "Complete the form below and we'll contact you with further instructions and details about your project.",
+                "formNotice": "No Payment or Credit Card Required. Initially.",
+                "formDescription": "Complete the form below, and we’ll contact you with the next steps and your project details.",
                 "fields": {
                     "name": {
                         "label": "Name",

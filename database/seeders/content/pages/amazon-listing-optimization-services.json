@@ -1,0 +1,797 @@
+{
+    "attributes": {
+        "slug": "amazon-listing-optimization-services",
+        "title": "Amazon Listing Optimization Services | Bridgeway Digital",
+        "template": "amazon-service",
+        "is_cms_managed": true,
+        "status": true,
+        "sort_order": 0
+    },
+    "seo": {
+        "meta_title": "Amazon Listing Optimization Services | Bridgeway Digital",
+        "meta_description": "Amazon listing optimization services that improve keywords, copy, images and A+ Content, ASIN by ASIN. Get a free Amazon listing audit.",
+        "seo_content": null,
+        "schema": null,
+        "microdata": null,
+        "enable_schema": true,
+        "enable_microdata": false,
+        "robots_index": "index",
+        "robots_follow": "follow",
+        "og_tags": null,
+        "canonical_url": "/amazon-listing-optimization-services",
+        "keywords": "Amazon Listing Optimization Services",
+        "og_title": "Amazon Listing Optimization Services | Bridgeway Digital",
+        "og_description": "Amazon listing optimization services that improve keywords, copy, images and A+ Content, ASIN by ASIN. Get a free Amazon listing audit.",
+        "og_type": "website",
+        "og_url": "https://bridgewaydigital.com/amazon-listing-optimization-services",
+        "og_image": "/images/og/bridgeway-digital.png",
+        "twitter_card": "summary_large_image",
+        "twitter_title": "Amazon Listing Optimization Services | Bridgeway Digital",
+        "twitter_description": "Amazon listing optimization services that improve keywords, copy, images and A+ Content, ASIN by ASIN. Get a free Amazon listing audit.",
+        "twitter_image": "/images/og/bridgeway-digital.png"
+    },
+    "images": [],
+    "sections": [
+        {
+            "id": "hero",
+            "type": "amzHero",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Listing Optimization Services",
+                "description": "Bridgeway Digital’s Amazon listing optimization services improve existing product pages through targeted keywords, persuasive copy, optimized imagery, and A+ Content. We help your products attract relevant shoppers, communicate value clearly, and convert more visits into sales.",
+                "highlight": "Get Amazon product listing optimization tailored to your products and customers.",
+                "points": [
+                    "Free Amazon listing audit",
+                    "ASIN-specific optimization",
+                    "Expert copy and creative support"
+                ],
+                "primaryButton": {
+                    "text": "Get My Free Listing Audit",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "See Pricing",
+                    "href": "#pricing"
+                },
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon store results shown as sales and growth charts"
+                }
+            }
+        },
+        {
+            "id": "stats",
+            "type": "amzStats",
+            "enabled": true,
+            "data": {
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
+                "logos": [
+                    {
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
+                    }
+                ]
+            }
+        },
+        {
+            "id": "gaps",
+            "type": "amzGaps",
+            "enabled": true,
+            "data": {
+                "title": "Where Your Amazon Listings Lose Potential Customers",
+                "description": "Every underperforming listing has a bottleneck. Our Amazon listing optimization identifies where shoppers lose interest, from search results to the product detail page, and addresses the underlying content gaps.",
+                "columns": [
+                    "What You See",
+                    "Why It Happens",
+                    "How We Fix It"
+                ],
+                "rows": [
+                    {
+                        "cells": [
+                            "Your products receive few search impressions",
+                            "Incomplete keyword coverage and weak search relevance",
+                            "Optimize search terms and relevant listing fields"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your products get impressions but few clicks",
+                            "Titles and main images fail to communicate product value",
+                            "Refine titles and improve main image presentation"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Shoppers visit your listings but rarely purchase",
+                            "Weak product content and unanswered buying concerns",
+                            "Improve product copy, imagery, and A+ Content"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "services",
+            "type": "amzServices",
+            "enabled": true,
+            "data": {
+                "title": "What Our Amazon Product Listing Optimization Services Include",
+                "description": "We optimize the elements that influence product discovery, shopper engagement, and purchasing decisions, using listing performance data and competitor insights to guide each improvement.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
+                },
+                "cards": [
+                    {
+                        "title": "Listing Audit and Competitor Analysis",
+                        "description": "We review existing listings and competing products to identify content weaknesses, missed opportunities, and factors limiting your listing performance.",
+                        "linkText": "Find My Listing Gaps",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Keyword and Search Term Optimization",
+                        "description": "We target relevant, high-intent keywords across visible content and backend search terms to strengthen product discoverability without keyword stuffing.",
+                        "linkText": "Improve My Search Visibility",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Product Title Optimization",
+                        "description": "We refine product titles to highlight essential attributes, improve search relevance, and help shoppers quickly understand what you sell.",
+                        "linkText": "Optimize My Product Titles",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Bullet Points and Product Descriptions",
+                        "description": "We turn product specifications into clear benefits, address purchase concerns, and communicate the features that differentiate your products.",
+                        "linkText": "Improve My Listing Copy",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Product Image and Infographic Optimization",
+                        "description": "We improve visual presentation through clearer product imagery, informative graphics, and lifestyle visuals that demonstrate product features and benefits.",
+                        "linkText": "Enhance My Product Images",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "A+ Content Optimization",
+                        "description": "We improve A+ Content for eligible brands through structured layouts, product comparisons, and visual storytelling that supports confident purchasing decisions.",
+                        "linkText": "Optimize My A+ Content",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Product Attributes and Variation Optimization",
+                        "description": "We refine product attributes and variation structures to improve listing accuracy, support discoverability, and simplify product selection for shoppers.",
+                        "linkText": "Improve My Listing Structure",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Performance Testing and Listing Refinement",
+                        "description": "We evaluate listing performance and test eligible content elements to identify improvements based on actual shopper behavior and available data.",
+                        "linkText": "Refine My Listing Performance",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "benefits",
+            "type": "amzBenefits",
+            "enabled": true,
+            "data": {
+                "title": "How We Measure Amazon Listing Optimization Performance",
+                "description": "We evaluate Amazon product listing optimization through available performance data to understand how shoppers discover, engage with, and purchase your products.",
+                "cards": [
+                    {
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Search Impressions",
+                        "description": "We track product visibility across relevant searches to assess improvements in keyword targeting and discoverability."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Click-Through Rate (CTR)",
+                        "description": "We measure how often shoppers click your products after seeing them in Amazon search results."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "Product Page Sessions",
+                        "description": "We monitor product page traffic to understand whether listing improvements are attracting more potential customers."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Unit Session Percentage",
+                        "description": "We assess units ordered relative to product page sessions to evaluate how effectively listings generate sales."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Advertising Conversion Rate",
+                        "description": "We analyze ad-attributed orders relative to clicks to understand how effectively paid traffic converts into purchases."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Sales Performance by ASIN",
+                        "description": "We review individual product sales trends alongside pricing, inventory, and advertising activity to assess listing performance."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
+                    }
+                ],
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
+                }
+            }
+        },
+        {
+            "id": "proof",
+            "type": "amzProof",
+            "enabled": true,
+            "data": {
+                "title": "We don’t promise performance — we prove it.",
+                "slides": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
+                    }
+                ],
+                "button": {
+                    "text": "Let's Optimize Your Listings",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "type": "amzSteps",
+            "enabled": true,
+            "data": {
+                "title": "What Makes Shoppers Choose Your Product Over Competitors?",
+                "paragraphs": [
+                    "Our Amazon product page optimization services help shoppers understand what makes your product different and why it meets their needs.",
+                    "We address common buying concerns, communicate product value, and make purchasing decisions easier through clear, compelling content."
+                ],
+                "steps": [
+                    {
+                        "title": "Clear Product Differentiation",
+                        "description": "Highlight meaningful product advantages that help shoppers distinguish your offering from competing alternatives."
+                    },
+                    {
+                        "title": "Benefits That Address Buyer Needs",
+                        "description": "Connect product features to practical benefits that matter most to your target customers."
+                    },
+                    {
+                        "title": "Visuals That Demonstrate Product Value",
+                        "description": "Show product functionality, dimensions, and real-life applications through informative, professionally designed visuals."
+                    },
+                    {
+                        "title": "Answers to Common Purchase Concerns",
+                        "description": "Address recurring customer questions about usage, compatibility, sizing, and other purchase considerations."
+                    },
+                    {
+                        "title": "Consistent and Accurate Product Information",
+                        "description": "Maintain accurate information across listing copy, images, specifications, and enhanced brand content."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pricing",
+            "type": "amzPricing",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Listing Optimization Pricing and Packages",
+                "pointsTitle": "Find Your Growth Plan",
+                "points": [
+                    "ASINs optimized",
+                    "Copy and keyword optimization",
+                    "Image and A+ Content",
+                    "Attributes and variations",
+                    "Implementation and review"
+                ],
+                "plans": [
+                    {
+                        "title": "Starter",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Our Amazon listing optimization service for a single priority ASIN.",
+                        "features": [
+                            "Single ASIN",
+                            "Core content optimization",
+                            "Image recommendations",
+                            "Attribute review",
+                            "Listing quality review"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Growth",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Growing brands improving performance across multiple product listings.",
+                        "features": [
+                            "Multiple ASINs",
+                            "Comprehensive content optimization",
+                            "Image and A+ Content review",
+                            "Variation optimization",
+                            "Performance review"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Enterprise",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Established brands requiring catalog-wide optimization and ongoing refinement.",
+                        "features": [
+                            "Larger catalogs",
+                            "Catalog-wide optimization",
+                            "Customized creative scope",
+                            "Catalog structure review",
+                            "Ongoing performance refinement"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Choose Bridgeway as Your Amazon Listing Optimization Agency?",
+                "highlight": "Bridgeway",
+                "labelHeading": "What You Get",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Hire",
+                    "Freelancer or VA"
+                ],
+                "rows": [
+                    {
+                        "label": "Optimization expertise",
+                        "ours": "Amazon-focused specialists",
+                        "others": [
+                            "Depends on hiring expertise",
+                            "Individual skill set"
+                        ]
+                    },
+                    {
+                        "label": "Copy and creative capabilities",
+                        "ours": "Integrated copy and design support",
+                        "others": [
+                            "Requires multiple skill sets",
+                            "Varies by specialization"
+                        ]
+                    },
+                    {
+                        "label": "Performance analysis",
+                        "ours": "Data-driven listing reviews",
+                        "others": [
+                            "Internally managed",
+                            "Depends on agreed scope"
+                        ]
+                    },
+                    {
+                        "label": "Management costs",
+                        "ours": "Defined service packages",
+                        "others": [
+                            "Salary and software expenses",
+                            "Hourly or project-based fees"
+                        ]
+                    },
+                    {
+                        "label": "Ongoing support",
+                        "ours": "Package-based optimization",
+                        "others": [
+                            "Internal team availability",
+                            "Project or contract dependent"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "team",
+            "type": "amzTeam",
+            "enabled": true,
+            "data": {
+                "title": "Every Listing Reviewed by Amazon Optimization Specialists",
+                "description": "Our specialists review each Amazon product listing optimization project for content accuracy, search relevance, and consistency before final delivery or implementation.",
+                "points": [
+                    "Amazon-focused specialists",
+                    "ASIN-level quality checks",
+                    "Documented recommendations"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
+                },
+                "cards": [
+                    {
+                        "title": "Product Information Accuracy",
+                        "description": "We verify product specifications, dimensions, features, and compatibility to ensure shoppers receive accurate information before purchasing."
+                    },
+                    {
+                        "title": "Keyword Relevance Review",
+                        "description": "We check keyword placement and search term relevance to maintain natural readability and avoid unnecessary repetition."
+                    },
+                    {
+                        "title": "Listing Content Readability",
+                        "description": "We review titles, bullet points, and descriptions for clarity, structure, and ease of understanding."
+                    },
+                    {
+                        "title": "Category-Specific Content Requirements",
+                        "description": "We check listing content against applicable Amazon category requirements to identify potential formatting and compliance issues."
+                    },
+                    {
+                        "title": "Mobile Shopping Experience",
+                        "description": "We assess content presentation on mobile devices to ensure essential product information remains clear and accessible."
+                    },
+                    {
+                        "title": "Image and Content Consistency",
+                        "description": "We verify that product visuals and written content communicate consistent features, specifications, and product benefits."
+                    },
+                    {
+                        "title": "Variation and Attribute Accuracy",
+                        "description": "We review product options and attributes to identify inconsistencies that could confuse shoppers during product selection."
+                    },
+                    {
+                        "title": "Final Listing Quality Review",
+                        "description": "We check completed listing improvements for accuracy, completeness, and alignment with agreed optimization objectives before delivery."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audience",
+            "type": "amzAudience",
+            "enabled": true,
+            "data": {
+                "title": "Who Benefits From Our Amazon Listing Optimization Services?",
+                "description": "Our Amazon product optimization services support sellers at different growth stages, with listing improvements tailored to their catalog size, competitive landscape, and performance challenges.",
+                "cards": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
+                        },
+                        "title": "Single-Product Sellers",
+                        "description": "Focus improvements on your core ASIN to address visibility and conversion gaps without spreading resources across multiple listings.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "Growing Private Label Brands",
+                        "description": "Strengthen product differentiation and brand messaging to compete against established sellers and attract more relevant shoppers.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "Established Amazon Brands",
+                        "description": "Refresh outdated listings and address declining performance to remain competitive as customer expectations and shopping behavior evolve.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "Large Product Catalogs",
+                        "description": "Prioritize underperforming ASINs and maintain consistent content quality, product accuracy, and optimization standards across your catalog.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audit",
+            "type": "amzAudit",
+            "enabled": true,
+            "data": {
+                "title": "Get a Free Amazon Listing Audit With Our Experts",
+                "description": "Our free audit identifies what's limiting your listing performance and helps you prioritize the right improvements before investing in an Amazon listing optimization service.",
+                "groups": [
+                    {
+                        "title": "Find Out What's Holding Your Listings Back",
+                        "description": "We evaluate your existing product pages to identify gaps at each stage of the buying journey.",
+                        "redCrosses": true,
+                        "items": [
+                            "Missing or underperforming keywords",
+                            "Uncompetitive titles and main images",
+                            "Weak product differentiation",
+                            "Incomplete product information",
+                            "Unanswered customer purchase concerns"
+                        ]
+                    },
+                    {
+                        "title": "Turn Our Findings Into an Optimization Plan",
+                        "description": "Based on our findings, we recommend targeted improvements and determine the optimization scope your listings need.",
+                        "redCrosses": false,
+                        "items": [
+                            "Priority issues to resolve",
+                            "ASINs that need immediate attention",
+                            "Recommended copy and visual improvements",
+                            "Relevant performance testing opportunities",
+                            "A suitable optimization package"
+                        ]
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
+                "button": {
+                    "text": "Get My Free Listing Audit",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "faq",
+            "type": "amzFaq",
+            "enabled": true,
+            "data": {
+                "title": "Frequently Asked Questions",
+                "description": "Find answers to common questions about listing optimization, pricing, deliverables, and performance to help you choose the right service for your products.",
+                "items": [
+                    {
+                        "question": "How Much Do Amazon Listing Optimization Services Cost?",
+                        "answer": "Pricing depends on your ASIN count, existing listing quality, and creative requirements. Services involving image optimization, A+ Content, or ongoing testing may require a broader scope. Our free audit helps determine the appropriate package."
+                    },
+                    {
+                        "question": "When Should I Optimize My Amazon Product Listings?",
+                        "answer": "Optimize your listings when search visibility declines, impressions fail to generate clicks, or product page traffic produces few sales. Changes in customer preferences, competitor offerings, and product specifications may also require listing updates."
+                    },
+                    {
+                        "question": "How Long Does Amazon Listing Optimization Take?",
+                        "answer": "Turnaround depends on the number of ASINs, existing content quality, and required improvements. Content updates may be completed relatively quickly, while measuring changes in search visibility and conversions requires sufficient performance data."
+                    },
+                    {
+                        "question": "How Is Listing Optimization Different From Amazon SEO?",
+                        "answer": "Amazon SEO primarily focuses on organic search visibility and keyword rankings. Listing optimization takes a broader approach by improving product copy, imagery, attributes, and enhanced content to support both discoverability and purchasing decisions."
+                    },
+                    {
+                        "question": "Can I Use Your Amazon Product Listing Optimization Service for a Single ASIN?",
+                        "answer": "Yes. We support single-product sellers and brands with larger catalogs. Our specialists assess your individual listing, identify performance gaps, and recommend targeted improvements based on your product category, competition, and business objectives."
+                    },
+                    {
+                        "question": "Are Product Photography and A+ Content Included?",
+                        "answer": "Image optimization and A+ Content support can be included depending on your package and brand eligibility. New product photography, video production, and additional creative assets are scoped according to your specific listing requirements."
+                    },
+                    {
+                        "question": "Can You Optimize Listings Without Losing Existing Keyword Coverage?",
+                        "answer": "We review existing keyword coverage and available ranking data before updating listing content. Our approach preserves relevant, high-performing search terms while addressing missed keyword opportunities without guaranteeing unchanged rankings."
+                    },
+                    {
+                        "question": "Do You Run A/B Tests on Amazon Listings?",
+                        "answer": "A/B testing depends on listing eligibility and the agreed service scope. Amazon's Manage Your Experiments enables eligible brands to test supported content elements, helping identify which variations perform better with shoppers."
+                    },
+                    {
+                        "question": "Will You Update My Listings Directly in Seller Central?",
+                        "answer": "Yes. We provide listing implementation support when included in your selected package. With the necessary Seller Central permissions, our specialists can implement approved content changes and review updates for accuracy and completeness."
+                    },
+                    {
+                        "question": "How Do I Choose an Amazon Listing Optimization Company?",
+                        "answer": "Look for Amazon-specific expertise, clearly defined deliverables, transparent pricing, and a structured approach to measuring performance. Choose a provider that understands your product category and addresses both search visibility and conversion challenges."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "contact",
+            "type": "amzContact",
+            "enabled": true,
+            "data": {
+                "title": "Let's Improve Your Amazon Listing Performance",
+                "description": "Tell us about your products, current listing challenges, and sales goals. Our specialists will recommend the right improvements for your business.",
+                "service": "Amazon Listing Optimization Services",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
+                    },
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
+                    },
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
+                    },
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
+                    },
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
+                    },
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
+                    }
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
+                }
+            }
+        }
+    ]
+}

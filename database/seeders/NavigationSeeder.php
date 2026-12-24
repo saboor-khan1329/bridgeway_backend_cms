@@ -192,6 +192,13 @@ class NavigationSeeder extends Seeder
                     ['text' => 'Amazon Product Listing Services', 'url' => '/amazon-product-listing-services'],
                     ['text' => 'Amazon Product Research Services', 'url' => '/amazon-product-research-services'],
                     ['text' => 'Amazon Product Photography Services', 'url' => '/amazon-photography-service'],
+                    ['text' => 'Amazon A+ Content Services', 'url' => '/amazon-a-plus-content-services'],
+                    ['text' => 'Amazon Account Management Services', 'url' => '/amazon-account-management-services'],
+                    ['text' => 'Amazon Account Reinstatement Services', 'url' => '/amazon-account-reinstatement'],
+                    ['text' => 'Amazon Consulting Services', 'url' => '/amazon-consulting-services'],
+                    ['text' => 'Amazon Listing Copywriting Service', 'url' => '/amazon-listing-copywriting-service'],
+                    ['text' => 'Amazon Listing Optimization Services', 'url' => '/amazon-listing-optimization-services'],
+                    ['text' => 'Amazon Store Setup Services', 'url' => '/amazon-store-setup-services'],
                 ]],
                 ['title' => 'SEO Services', 'url' => '#', 'subLinks' => [
                     ['text' => 'Local SEO Services', 'url' => '/local-seo-services'],

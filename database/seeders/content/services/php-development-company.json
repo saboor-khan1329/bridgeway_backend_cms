@@ -38,25 +38,25 @@
             "enabled": true,
             "data": {
                 "heading": "PHP Web Development Company – Solutions for Optimal Web Efficiency",
-                "description": "Get secure, scalable PHP development services from professionals. Our PHP development company creates robust web apps tailored to your unique business goals.",
+                "description": "Leverage our PHP web development services to create scalable, high-performance solutions, including custom eCommerce platforms and enterprise applications, ensuring seamless functionality and top-tier results.",
                 "btn": {
                     "text": "Get Your Free Quote"
                 },
                 "services": [
                     {
-                        "value": "3.1x",
-                        "label": "Increase in Global Search Visibility",
-                        "average": "1.9x"
-                    },
-                    {
-                        "value": "2.6x",
-                        "label": "Growth in International Traffic",
+                        "value": "2.7x",
+                        "label": "RETURN ON INVESTMENT",
                         "average": "1.5x"
                     },
                     {
-                        "value": "4.3x",
-                        "label": "Improvement in Global Engagement",
-                        "average": "2.1x"
+                        "value": "3.1x",
+                        "label": "MARKET SHARE EXPANSION",
+                        "average": "1.3x"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "REVENUE GROWTH RATE",
+                        "average": "1.7x"
                     }
                 ],
                 "form": {
@@ -107,28 +107,28 @@
                 "highlight": "500",
                 "logos": [
                     {
-                        "ImgSrc": "/images/service/ser-logo-1.svg",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/havas-logo-for-digital-marketing-services.webp",
+                        "alt": "Havas logo for digital marketing services"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-2.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/decathlon-logo-for-sports-and-retail-brand.webp",
+                        "alt": "Decathlon logo for sports and retail brand"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-3.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/ogilvy-logo-for-marketing-and-advertising.webp",
+                        "alt": "Ogilvy logo for marketing and advertising"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-4.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/mccann-logo-for-advertising-solutions.webp",
+                        "alt": "McCann logo for advertising solutions"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-5.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/citadines-logo-for-hospitality-industry.webp",
+                        "alt": "Citadines logo for hospitality industry"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-6.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/isobar-logo-for-digital-transformation.webp",
+                        "alt": "Isobar logo for digital transformation"
                     }
                 ]
             }
@@ -140,39 +140,39 @@
             "data": {
                 "MainTitle": "Transform Your Business with Scalable PHP Web Development Services",
                 "desc": "Whether you're looking to build custom applications or enhance existing platforms, our PHP web development services provide tailored, scalable solutions that drive business growth. Learn more about how we can turn your vision into reality with our cutting-edge PHP development strategies.",
-                "btnText": "SEND ME A PROPOSAL ➜",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/new_assets/images/enterprise-keywords-for-business-optimization-and-seo.webp",
+                        "title": "PHP E-commerce Development",
+                        "desc": "Our team excels in designing and developing feature-rich e-commerce solutions tailored to your business needs. We prioritize seamless payment integration, user-friendly interfaces, and responsive design to deliver an enhanced shopping experience that engages customers and drives conversions."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/new_assets/images/large-scale-operation-illustration-for-business-growth.webp",
+                        "title": "PHP Web Portal Development",
+                        "desc": "We specialize in crafting robust, scalable web portals designed to manage data efficiently, offer intuitive navigation, and ensure cross-device compatibility. Our PHP web development services are tailored to engage users, streamline business operations, and enhance overall user satisfaction across all platforms."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/new_assets/images/strategic-planning-for-website-optimization.webp",
+                        "title": "PHP API Integration",
+                        "desc": "Our PHP experts specialize in developing and integrating custom APIs that enable smooth, efficient communication between various systems. We focus on ensuring your applications are well-connected, enhancing performance, scalability, and overall capability to meet your business’s evolving needs."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/new_assets/images/multi-location-strategy-illustration-for-global-expansion.webp",
+                        "title": "PHP Framework Development",
+                        "desc": "Our skilled PHP developers utilize frameworks like Laravel and Symfony to create maintainable, modular applications designed to grow with your business. We focus on delivering robust, high-performance solutions that meet your business standards and support future scalability and adaptability."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/new_assets/images/seo-training-illustration-for-digital-marketing.webp",
+                        "title": "Custom PHP Development",
+                        "desc": "Transform your innovative business ideas into reality with our custom PHP application development services. We create bespoke solutions tailored to your unique needs, offering scalable features designed for optimal performance, a seamless user experience, and long-term business success."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/new_assets/images/schema-image-for-website-data-structure.webp",
+                        "title": "PHP CRM Development",
+                        "desc": "Enhance your customer relationship management with our tailored PHP CRM solutions. We build custom CRM systems that improve customer interactions, manage data effectively, and provide actionable insights, ultimately supporting business growth and driving higher customer satisfaction and loyalty."
                     }
                 ],
+                "btnText": "SEND ME A PROPOSAL ➜",
                 "btnHref": "/get-a-free-quote"
             }
         },
@@ -270,10 +270,10 @@
                     },
                     "startingAt": "Starting at",
                     "priceSuffix": "/ project",
-                    "includedTitle": "What’s Included:",
+                    "includedTitle": "How we determine pricing",
                     "button": {
                         "href": "/get-a-free-quote",
-                        "text": "GET MY CUSTOM QUOTE ➜"
+                        "text": "Get My Custom Quote ➜"
                     },
                     "background": {
                         "src": "/images/service/SerPrice-bg.webp",
@@ -302,64 +302,34 @@
                 },
                 "sliderData": [
                     {
-                        "title": "Educational Client",
+                        "title": "Travel Client",
                         "organization": "",
-                        "challenge": "Increase student interaction on an online learning platform.",
-                        "initiativeTextOne": "Development of interactive Angular JS quizzes and modules.",
-                        "initiativeTextTwo": "Enhancement of real-time chat and discussion features.",
-                        "initiativeTextThree": "Streamlining course navigation with Angular JS routing.",
+                        "challenge": "Build a comprehensive booking platform with real-time availability.",
+                        "initiativeTextOne": "Custom PHP development for booking management systems.",
+                        "initiativeTextTwo": "Integration of third-party APIs for real-time availability checks.",
+                        "initiativeTextThree": "Implementation of responsive design for seamless mobile booking.",
                         "percentage": "65%",
-                        "increase": "INCREASE IN STUDENT PARTICIPATION"
+                        "increase": "Increase in Booking Confirmations"
                     },
                     {
-                        "title": "SEO",
-                        "organization": "Greenleaf Landscaping",
-                        "challenge": "Increase organic search visibility and drive more qualified leads to the website.",
-                        "initiativeTextOne": "Conducted an in-depth SEO audit and implemented on-page and off-page optimization strategies.",
-                        "initiativeTextTwo": "Enhanced keyword targeting and content quality to improve search engine rankings.",
-                        "initiativeTextThree": "Developed a comprehensive backlink strategy to build domain authority.",
-                        "percentage": "90%",
-                        "increase": "Increase in organic traffic"
-                    },
-                    {
-                        "title": "Digital Marketing",
-                        "organization": "UrbanTrend Clothing",
-                        "challenge": "Boost brand awareness and drive online sales through targeted digital marketing campaigns.",
-                        "initiativeTextOne": "Created and executed multi-channel marketing campaigns across social media, email, and PPC platforms.",
-                        "initiativeTextTwo": "Developed engaging content and eye-catching ad creatives to capture audience attention.",
-                        "initiativeTextThree": "Utilized data analytics to fine-tune campaigns and maximize ROI.",
-                        "percentage": "60%",
-                        "increase": "Increase in brand engagement"
-                    },
-                    {
-                        "title": "Video Animation",
-                        "organization": "BrightMinds Learning",
-                        "challenge": "Create engaging educational content to enhance student learning and retention.",
-                        "initiativeTextOne": "Produced a series of animated educational videos with high-quality visuals and clear explanations.",
-                        "initiativeTextTwo": "Incorporated interactive elements to make learning more engaging.",
-                        "initiativeTextThree": "Ensured all videos were optimized for various devices and platforms.",
-                        "percentage": "70%",
-                        "increase": "Improved engagement"
-                    },
-                    {
-                        "title": "Amazon Marketing",
-                        "organization": "TechGiant Electronics",
-                        "challenge": "Increase product visibility and sales on the Amazon marketplace.",
-                        "initiativeTextOne": "Optimized product listings with targeted keywords and high-quality images.",
-                        "initiativeTextTwo": "Implemented advanced PPC strategies to boost product ranking and visibility.",
-                        "initiativeTextThree": "Monitored and adjusted campaigns based on performance data to maximize results.",
-                        "percentage": "45%",
-                        "increase": "Increase in sales"
-                    },
-                    {
-                        "title": "Performance Marketing",
-                        "organization": "FitPro Supplements",
-                        "challenge": "Enhance the effectiveness of marketing campaigns to achieve higher conversion rates.",
-                        "initiativeTextOne": "Developed and executed performance-driven marketing strategies with a focus on conversion optimization.",
-                        "initiativeTextTwo": "Utilized A/B testing and data analysis to refine ad creatives and targeting.",
-                        "initiativeTextThree": "Implemented advanced tracking and reporting tools to measure campaign success.",
+                        "title": "E-commerce Client",
+                        "organization": "",
+                        "challenge": "Develop a scalable and secure e-commerce platform to handle increasing customer demands.",
+                        "initiativeTextOne": "Custom PHP development for seamless product management.",
+                        "initiativeTextTwo": "Integration of secure payment gateways for multi-currency support.",
+                        "initiativeTextThree": "Optimization of site speed to enhance user experience.",
                         "percentage": "50%",
-                        "increase": "Increase in conversions"
+                        "increase": "Increase in Online Sales"
+                    },
+                    {
+                        "title": "Healthcare Client",
+                        "organization": "",
+                        "challenge": "Create a HIPAA-compliant web portal for patient data management.",
+                        "initiativeTextOne": "Development of secure data storage solutions.",
+                        "initiativeTextTwo": "Integration of real-time communication tools for patient-doctor interaction.",
+                        "initiativeTextThree": "Implementation of responsive design for accessibility across devices.",
+                        "percentage": "70%",
+                        "increase": "Improvement in Patient Engagement"
                     }
                 ]
             }
@@ -369,7 +339,7 @@
             "type": "featureComparison",
             "enabled": true,
             "data": {
-                "heading": "Expert Technical SEO Services for Solid Digital Growth",
+                "heading": "Best in Class PHP Web Development Company",
                 "comparisonTableData": {
                     "headings": {
                         "left": "WITH BRIDGEWAY DIGITAL",
@@ -377,44 +347,44 @@
                     },
                     "rows": [
                         {
-                            "left": "Hreflang implementation to target multiple languages and regions",
-                            "right": "Incorrect hreflang tags leading to content mismatch in different regions"
+                            "left": "Custom, scalable PHP applications tailored to your business needs",
+                            "right": "Generic, off-the-shelf solutions that limit your growth potential"
                         },
                         {
-                            "left": "International link building for authoritative global backlinks",
-                            "right": "Lack of quality backlinks impacting global search engine rankings"
+                            "left": "High-performance web solutions ensuring fast load times",
+                            "right": "Sluggish performance, resulting in a poor user experience"
                         },
                         {
-                            "left": "Geo-targeting strategies to optimize content for specific countries",
-                            "right": "Poor geo-targeting resulting in irrelevant content for users"
+                            "left": "SEO-optimized development driving increased traffic and visibility",
+                            "right": "No SEO considerations, leading to missed opportunities"
                         },
                         {
-                            "left": "Optimized global website structure for seamless user experience",
-                            "right": "Disorganized site structure confusing users across different regions"
+                            "left": "Advanced security protocols protecting your data and users",
+                            "right": "Basic security measures, increasing the risk of breaches"
                         },
                         {
-                            "left": "Regular updates to adapt to changing international SEO trends",
-                            "right": "Falling behind competitors due to outdated international SEO strategies"
+                            "left": "User-friendly, intuitive interfaces enhancing customer interaction",
+                            "right": "Complicated navigation, frustrating users and lowering engagement"
                         }
                     ]
                 },
                 "rightData": {
-                    "comment": "Our website was struggling with slow load times and poor search rankings until BridgeWay Digital stepped in. They optimized our site's technical structure, implemented HTTPS, and improved our mobile responsiveness. The results were immediate and impressive.",
-                    "customerName": "Alex P, Sr Executive",
+                    "comment": "\"We required a highly customized solution, and BridgeWay Digital exceeded our expectations. Their PHP development team delivered a secure, high-performance application that has transformed our business processes.\"",
+                    "customerName": "Austin A, Director Marketing",
                     "achivements": [
                         {
-                            "value": "80%",
-                            "detail": "of clients saw increased international traffic with our SEO, outpacing competitors' 25% growth."
+                            "value": "97%",
+                            "detail": "of businesses reported smoother operations after our PHP web development"
                         },
                         {
-                            "value": "85%",
-                            "detail": "Clients reported better global engagement from localized content and geo-targeted strategies."
+                            "value": "72%",
+                            "detail": "of our clients experienced increased customer engagement with our PHP web applications."
                         }
                     ]
                 },
                 "icon": {
-                    "src": "/images/service/Sub_Service-1.svg",
-                    "alt": "Code"
+                    "src": "/new_assets/images/open-close-body-image-for-flexible-business-solutions.webp",
+                    "alt": ""
                 }
             }
         },
@@ -427,49 +397,49 @@
                 "desc": "Learn why businesses across industries choose BridgeWay Digital for their PHP web development needs. From custom solutions to scalable applications, we offer everything you need to drive growth and enhance your online presence.",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/new_assets/images/client-satisfaction-badge-for-positive-client-feedback.webp",
+                        "title": "Custom PHP Development",
+                        "desc": "At BridgeWay Digital, we develop custom PHP applications tailored specifically to your business. Our solutions are built to meet your unique needs, ensuring optimal performance and providing a competitive advantage in the ever-evolving digital marketplace."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/new_assets/images/proven-expertise-illustration-for-business-credibility.webp",
+                        "title": "Client Satisfaction",
+                        "desc": "With a 95% client retention rate, BridgeWay Digital excels in customer satisfaction. Our commitment to delivering high-quality PHP web development ensures clients return repeatedly, appreciating our focus on long-term success and reliable project outcomes."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/new_assets/images/measurable-results-illustration-for-business-strategies.webp",
+                        "title": "Expertise & Proficiency",
+                        "desc": "With 10 years of PHP web development experience, BridgeWay Digital provides scalable, secure solutions across diverse industries. Our expertise ensures your business stays competitive by leveraging innovative technologies to meet modern challenges and requirements."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/new_assets/images/brand-awareness-strategies-for-digital-success.webp",
+                        "title": "Measurable Results",
+                        "desc": "BridgeWay Digital’s PHP services deliver tangible improvements. Clients report significant boosts in efficiency and performance, with some experiencing up to a 70% increase in operational capabilities, demonstrating our ability to drive meaningful business results."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/new_assets/images/tailored-strategies-image-for-business-solutions.webp",
+                        "title": "Secure PHP Applications",
+                        "desc": "We build secure, scalable PHP applications at BridgeWay Digital. Our focus ensures your web solutions are robust, supporting business growth while maintaining stringent security standards, giving you confidence in both performance and data protection."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/new_assets/images/continue-to-optimize-button-for-improved-user-experience.webp",
+                        "title": "Advanced PHP Technologies",
+                        "desc": "BridgeWay Digital employs cutting-edge PHP frameworks and technologies to build high-performing web applications. This forward-thinking approach ensures your business benefits from the most reliable, efficient, and advanced PHP solutions available in today’s marketplace."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/new_assets/images/comprehensive-services-offered-for-client-business-solutions.webp",
+                        "title": "Support & Maintenance",
+                        "desc": "We provide comprehensive support and maintenance for PHP applications at BridgeWay Digital. Our dedicated team ensures your solutions remain secure, updated, and optimized for performance, guaranteeing ongoing reliability and success for your business."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/new_assets/images/dedicated-support-icon-for-client-assistance-services.webp",
+                        "title": "Proven Success Rate",
+                        "desc": "BridgeWay Digital’s custom PHP solutions have driven success across industries like eCommerce and healthcare. Our applications are designed to meet your business's specific needs, ensuring you reach your goals efficiently and effectively."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/new_assets/images/long-term-commitment-illustration-for-business-relationships.webp",
+                        "title": "Agile PHP Development",
+                        "desc": "Our Agile approach ensures quick delivery of PHP projects, allowing for rapid adjustments and faster deployment. This flexibility aligns the final product with your business goals while reducing both development time and associated costs."
                     }
                 ]
             }
@@ -481,49 +451,46 @@
             "data": {
                 "tabs": [
                     {
-                        "id": "TechWave",
-                        "label": "TechWave Solutions"
+                        "id": "client-1",
+                        "label": "GlobalTech Enterprises"
                     },
                     {
-                        "id": "GreenLine",
-                        "label": "GreenLine Innovations"
+                        "id": "client-2",
+                        "label": "EcoFriendly Corp"
                     },
                     {
-                        "id": "Pioneer",
-                        "label": "Pioneer Tech Labs"
+                        "id": "client-3",
+                        "label": "HealthFirst Clinics"
                     },
                     {
-                        "id": "Quantum",
-                        "label": "Quantum IT Solutions"
+                        "id": "client-4",
+                        "label": "FinTech Solutions"
                     }
                 ],
                 "tabContent": {
-                    "TechWave": {
-                        "title": "When TechWave Solutions needed to enhance their platform, they turned to BridgeWay Digital. Discover how our collaboration doubled their user engagement.",
-                        "para": "Our Angular JS implementation with BridgeWay Digital significantly enhanced our platform's performance. The user engagement has doubled within six months, thanks to their expertise.",
+                    "client-1": {
+                        "title": "GlobalTech Enterprises needed a more efficient web infrastructure to improve operational performance and support their growing digital needs.",
+                        "para": "Our operations have become smoother and more efficient. BridgeWay Digital’s PHP expertise has been instrumental in driving our digital transformation, resulting in doubled efficiency.",
                         "asideValue": "2X",
-                        "asideText": "Increase in User Engagement"
+                        "asideText": "Operational efficiency in six months"
                     },
-                    "GreenLine": {
-                        "bg": "/images/home/success-graph-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 30% within 6 months.",
-                        "asideValue": "+30%",
-                        "asideText": "Revenue Growth"
+                    "client-2": {
+                        "title": "EcoFriendly Corp sought a secure, scalable solution to enhance their eCommerce platform's performance and accommodate growing customer demand.",
+                        "para": "Thanks to BridgeWay Digital, our eCommerce platform is faster, more secure, and our sales have increased significantly.",
+                        "asideValue": "3X",
+                        "asideText": "Sales growth in six months"
                     },
-                    "Pioneer": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                    "client-3": {
+                        "title": "HealthFirst Clinics required a HIPAA-compliant system to securely manage sensitive patient data and streamline their healthcare operations effectively.",
+                        "para": "BridgeWay Digital’s solution has transformed our data management, allowing us to provide better care for our patients.",
+                        "asideValue": "4X",
+                        "asideText": "Improved patient data management in six months"
                     },
-                    "Quantum": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                    "client-4": {
+                        "title": "FinTech Solutions needed a secure, scalable backend to handle their expanding customer base and ensure optimal security for transactions.",
+                        "para": "BridgeWay Digital’s PHP development services have been a game-changer for our backend security and scalability.",
+                        "asideValue": "2X",
+                        "asideText": "Increased security and scalability in six months"
                     }
                 },
                 "heading": {
@@ -549,90 +516,26 @@
             "type": "goals",
             "enabled": true,
             "data": {
-                "MainTitle": "Yes. We cover your Angular JS development needs.",
-                "desc": "Our expert team of Angular JS developers have every possible contingency covered for you!",
+                "MainTitle": "Yes, We Cover All Your PHP Needs.",
+                "desc": "Our team of expert developers specializes in PHP development, delivering custom solutions for every business need.",
                 "cards": [
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization",
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization"
+                    "Custom Development",
+                    "Scalability",
+                    "Security",
+                    "Performance Optimization",
+                    "API Integration",
+                    "Responsive Design",
+                    "Database Management"
                 ],
                 "bottomCards": [
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization",
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization"
-                ],
-                "heading": "Yes, We Cover All Your PHP Needs.",
-                "description": "Our team of expert developers specializes in PHP development, delivering custom solutions for every business need.",
-                "goalsList": [
-                    {
-                        "text": "Custom Development"
-                    },
-                    {
-                        "text": "Scalability"
-                    },
-                    {
-                        "text": "Security"
-                    },
-                    {
-                        "text": "Performance Optimization"
-                    },
-                    {
-                        "text": "API Integration"
-                    },
-                    {
-                        "text": "Responsive Design"
-                    },
-                    {
-                        "text": "Database Management"
-                    },
-                    {
-                        "text": "Testing"
-                    },
-                    {
-                        "text": "Code Quality"
-                    },
-                    {
-                        "text": "Version Control"
-                    },
-                    {
-                        "text": "Cross-Platform Support"
-                    },
-                    {
-                        "text": "Debugging"
-                    },
-                    {
-                        "text": "CMS Development"
-                    },
-                    {
-                        "text": "Maintenance"
-                    },
-                    {
-                        "text": "Third-Party Integrations"
-                    }
+                    "Testing",
+                    "Code Quality",
+                    "Version Control",
+                    "Cross-Platform Support",
+                    "Debugging",
+                    "CMS Development",
+                    "Maintenance",
+                    "Third-Party Integrations"
                 ]
             }
         },
@@ -641,71 +544,39 @@
             "type": "whyTrust",
             "enabled": true,
             "data": {
-                "tag": "Why Companies Trust",
-                "heading": "Why Companies Trust Bridgeway Digital As Their PHP Web Development Agency",
+                "tag": "Why Companies",
+                "heading": "Trust Bridgeway Digital As Their PHP Web Development Agency",
                 "description": "BridgeWay Digital leads in delivering top-notch PHP web development services, focusing on scalable, secure, and performance-driven solutions. We go the extra mile to understand your unique business needs, ensuring that our custom solutions drive your success.",
                 "cardContent": [
                     {
-                        "imgSrc": "/images/service/WhyTrust-icon.svg",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-2.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-3.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-4.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-5.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-6.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    }
-                ],
-                "cards": [
-                    {
-                        "icon": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
+                        "imgSrc": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
                         "title": "Data-Driven Development",
-                        "description": "Data is at the heart of our PHP web development company. Our team of expert developers uses data analytics to create solutions that are not only innovative but also tailored to meet your specific business goals, ensuring maximum ROI."
+                        "desc": "Data is at the heart of our PHP web development company. Our team of expert developers uses data analytics to create solutions that are not only innovative but also tailored to meet your specific business goals, ensuring maximum ROI."
                     },
                     {
-                        "icon": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
+                        "imgSrc": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
                         "title": "Scalable Solutions",
-                        "description": "As a leading PHP web development agency, our engineers are proficient in developing scalable solutions that grow with your business. We implement best practices in PHP development, ensuring your web applications can handle increasing demands effortlessly."
+                        "desc": "As a leading PHP web development agency, our engineers are proficient in developing scalable solutions that grow with your business. We implement best practices in PHP development, ensuring your web applications can handle increasing demands effortlessly."
                     },
                     {
-                        "icon": "/new_assets/images/vector-data-illustration-for-analytics.webp",
+                        "imgSrc": "/new_assets/images/vector-data-illustration-for-analytics.webp",
                         "title": "Custom PHP Applications",
-                        "description": "Our PHP web development services are designed to create custom applications that align perfectly with your business processes. We focus on delivering solutions that enhance your efficiency, streamline operations, and boost your competitive edge."
+                        "desc": "Our PHP web development services are designed to create custom applications that align perfectly with your business processes. We focus on delivering solutions that enhance your efficiency, streamline operations, and boost your competitive edge."
                     },
                     {
-                        "icon": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
+                        "imgSrc": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
                         "title": "Outsource PHP Web Development",
-                        "description": "When you outsource PHP web development to BridgeWay Digital, you gain access to a team of experienced developers dedicated to delivering quality, efficiency, and cost-effectiveness. We handle everything from initial concept to final deployment."
+                        "desc": "When you outsource PHP web development to BridgeWay Digital, you gain access to a team of experienced developers dedicated to delivering quality, efficiency, and cost-effectiveness. We handle everything from initial concept to final deployment."
                     },
                     {
-                        "icon": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
+                        "imgSrc": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
                         "title": "Performance-Optimized Development",
-                        "description": "Our PHP web development company prioritizes performance in every project. We optimize your web applications for speed and reliability, ensuring that your users enjoy a seamless experience, which ultimately drives higher engagement and conversions."
+                        "desc": "Our PHP web development company prioritizes performance in every project. We optimize your web applications for speed and reliability, ensuring that your users enjoy a seamless experience, which ultimately drives higher engagement and conversions."
                     },
                     {
-                        "icon": "/new_assets/images/vector-shield-illustration-for-security.webp",
+                        "imgSrc": "/new_assets/images/vector-shield-illustration-for-security.webp",
                         "title": "Robust Security Features",
-                        "description": "At BridgeWay Digital, security is a top priority in all our PHP web development services. We implement advanced security protocols and conduct regular audits to protect your web applications from vulnerabilities, ensuring your data remains safe and secure."
+                        "desc": "At BridgeWay Digital, security is a top priority in all our PHP web development services. We implement advanced security protocols and conduct regular audits to protect your web applications from vulnerabilities, ensuring your data remains safe and secure."
                     }
                 ]
             }
@@ -715,38 +586,20 @@
             "type": "realWorldTicker",
             "enabled": true,
             "data": {
-                "title": "Real World Success With Angular JS Development",
+                "title": "Trusted PHP Web Development by Businesses Worldwide",
                 "items": [
                     {
-                        "count": "500+",
-                        "title": "Websites Developed",
-                        "description": "Enhancing businesses with Angular JS expertise."
-                    },
-                    {
-                        "count": "98%",
-                        "title": "Client Satisfaction",
-                        "description": "Delivering reliable and scalable Angular solutions."
-                    },
-                    {
-                        "count": "15+",
-                        "title": "Years Experience",
-                        "description": "Building enterprise-grade web applications."
-                    }
-                ],
-                "heading": "Trusted PHP Web Development by Businesses Worldwide",
-                "tickerData": [
-                    {
-                        "value": "300+",
+                        "count": "300+",
                         "title": "Businesses Partnered",
                         "description": "for custom PHP web development services."
                     },
                     {
-                        "value": "5",
+                        "count": "5",
                         "title": "Industry Recognitions",
                         "description": "for delivering quality PHP solutions."
                     },
                     {
-                        "value": "10%",
+                        "count": "10%",
                         "title": "Growth in Client Base",
                         "description": "through satisfied referrals and repeat business."
                     }
@@ -761,6 +614,7 @@
                 "heading": "Website Development Services Deliverables",
                 "description": "An in-depth overview of the deliverables for each web development service offered by BridgeWay Digital.",
                 "tableData": {
+                    "title": "Features",
                     "columns": [
                         "Basic Package",
                         "Advanced Package",
@@ -768,15 +622,7 @@
                     ],
                     "features": [
                         {
-                            "title": "Products",
-                            "values": [
-                                "text:Up to 5",
-                                "text:Up to 10",
-                                "text:Up to 15"
-                            ]
-                        },
-                        {
-                            "title": "Keyword Research",
+                            "title": "Custom PHP Development",
                             "values": [
                                 "tick",
                                 "tick",
@@ -784,7 +630,7 @@
                             ]
                         },
                         {
-                            "title": "Campaign Setup",
+                            "title": "Responsive Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -792,7 +638,7 @@
                             ]
                         },
                         {
-                            "title": "Ad Copywriting",
+                            "title": "Database Integration",
                             "values": [
                                 "tick",
                                 "tick",
@@ -800,7 +646,7 @@
                             ]
                         },
                         {
-                            "title": "Bid Management",
+                            "title": "Basic Security Features",
                             "values": [
                                 "tick",
                                 "tick",
@@ -808,124 +654,118 @@
                             ]
                         },
                         {
-                            "title": "Negative Keyword Optimization",
+                            "title": "API Integration",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Ad Extensions",
+                            "title": "Performance Optimization",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "A/B Testing",
+                            "title": "E-commerce Development",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Campaign Monitoring",
+                            "title": "CMS Development",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Budget Management",
+                            "title": "SEO Reporting & Analytics",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Search Term Analysis",
+                            "title": "SEO Optimization",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Competitor Analysis",
+                            "title": "Advanced Security Protocols",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Conversion Tracking",
+                            "title": "Custom Plugin Development",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Geotargeting",
+                            "title": "Ongoing Maintenance and Support",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Performance Reporting",
+                            "title": "Scalable Web Solutions",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Continuous Optimization",
+                            "title": "24/7 Technical Support",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Progressive Monthly Management Fee",
+                            "title": "Custom Reports and Documentation",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
-                        }
-                    ],
-                    "title": "Features"
-                },
-                "staticRowData": {
-                    "title": "Connect With An Website Development Expert",
-                    "phone": {
-                        "text": "{{contact.phone.display}}",
-                        "link": "{{contact.phone.href}}"
-                    },
-                    "values": [
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
                         },
                         {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
+                            "title": "Pricing",
+                            "values": [
+                                "text:$3,500",
+                                "text:$9,000",
+                                "text:$16,000"
+                            ]
                         }
                     ]
+                },
+                "staticRowData": {
+                    "title": "",
+                    "phone": {
+                        "text": "",
+                        "link": ""
+                    },
+                    "values": []
                 },
                 "scrollHint": "👉 Swipe to view more"
             }
@@ -935,10 +775,10 @@
             "type": "serCta",
             "enabled": true,
             "data": {
-                "title": "Bridgeway Digital has earned hundreds of reviews praising our efficiency, expertise, and client-focused approach.",
+                "title": "BridgeWay Digital has hundreds of reviews praising our innovation, expertise, and results.",
                 "button": {
-                    "href": "#",
-                    "text": "Client Testimonials ➜"
+                    "href": "#why-business",
+                    "text": "CLIENT TESTIMONIALS ➜"
                 },
                 "image": {
                     "src": "/images/service/ser-cta-img.webp",
@@ -954,8 +794,8 @@
                         "height": 18,
                         "alt": "star"
                     },
-                    "value": "4.9/5",
-                    "detail": "BASED ON OVER 500 THIRD-PARTY REVIEWS"
+                    "value": "4.8/5",
+                    "detail": "Based on over 300 client reviews"
                 }
             }
         },
@@ -1037,13 +877,13 @@
                 "title": "Transform Your Online Presence with Our PHP Web Development Services!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/contact-us"
+                    "href": "/get-a-free-quote"
                 },
-                "description": "BridgeWay Digital offers tailored Angular JS web development services that deliver high performance and superior user experiences.",
-                "highlightText": "Start your project with us today!",
+                "description": "Build and launch a tailored PHP website quickly and efficiently. Don’t wait—start creating your ideal site now!",
+                "highlightText": "",
                 "image": {
                     "src": "/images/service/SerCtaTwo-img.webp",
-                    "alt": "Angular JS Development",
+                    "alt": "",
                     "width": 600,
                     "height": 280
                 }
@@ -1054,81 +894,64 @@
             "type": "developmentCost",
             "enabled": true,
             "data": {
-                "MainTitle": "How Much Does Angular JS Website Development Cost?",
-                "desc": "The cost of Angular JS website development can vary significantly depending on the scope and complexity of the project. Prices typically start at around $3,500 for basic applications and can go up to $60,000 for more advanced, feature-rich solutions. Each project is tailored to meet specific needs and budget requirements.",
+                "MainTitle": "What is the Cost of PHP Web Development?",
+                "desc": "The cost of PHP web development services can vary significantly depending on the project's requirements and complexity. Basic solutions typically start around $1,500 for simple functionalities and can go up to $8,000 or more for complex, feature-rich applications. Each project is customized to align with specific business needs, making it essential to choose the right PHP web development company or PHP web development agency that fits your budget and requirements.",
                 "tabs": [
                     {
-                        "label": "01   Project Complexity"
+                        "label": "01 Project Scope and Complexity"
                     },
                     {
-                        "label": "02   Custom Features"
+                        "label": "02 Customized Features"
                     },
                     {
-                        "label": "03   Third-Party Integrations"
+                        "label": "03 Third-Party Integrations"
                     },
                     {
-                        "label": "04   Design Requirements"
+                        "label": "04 Design and User Experience"
                     },
                     {
-                        "label": "05   Cross-Platform Support"
+                        "label": "05 Multi-Platform Compatibility"
                     },
                     {
-                        "label": "06   Team Expertise"
+                        "label": "06 Skill and Expertise Required"
                     }
                 ],
                 "tabContent": [
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Project Complexity",
-                        "para": "The overall complexity of your Angular JS project..."
+                        "ImgSrc": "/website/images/optimized-listing-content-for-better-product-visibility-online.webp",
+                        "title": "Project Scope and Complexity",
+                        "para": "The overall scope and complexity of your PHP web development project greatly influence the total cost. For straightforward projects with minimal features, the cost might range from $1,500 to $2,500. However, as the project scope expands to include more advanced functionalities like custom content management systems or dynamic web applications, the costs can increase substantially, impacting the overall budget. Choosing to outsource PHP web development can also affect the cost, depending on the level of expertise and the region where the development team is located."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
-                        "title": "Custom Features",
-                        "para": "Features like user login, admin panel, etc., increase cost..."
+                        "ImgSrc": "/website/images/cost-effective-ppc-campaign-strategy-visual.webp",
+                        "title": "Customized Features",
+                        "para": "Customized features are a key cost factor in PHP web development services. Implementing standard functionalities might add around $800 to $1,500 to the overall budget. More sophisticated customizations, such as bespoke user management systems or specialized data handling processes, require additional development time and specialized resources, which can significantly increase the total project expenditure. A reputable PHP web development agency will be able to provide a detailed estimate based on your specific needs."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
                         "title": "Third-Party Integrations",
-                        "para": "APIs, payment gateways, and CRMs add to the budget..."
+                        "para": "The cost of integrating third-party services in a PHP web development project varies widely. Simple integrations using standard APIs or plugins may cost between $50 and $400 per integration. However, if the project requires more complex integrations, like building custom APIs or extensive synchronization with external databases, the costs can add up to $1,500 or more per integration, considerably raising the overall project cost. Working with a specialized PHP web development company can help in managing these integrations efficiently."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Design Requirements",
-                        "para": "Unique UI/UX needs impact both cost and timeline..."
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
+                        "title": "Design and User Experience",
+                        "para": "Design and user experience are also crucial factors in determining the cost of PHP web development. Basic design elements with simple user interfaces might add around $800 to $3,000. In contrast, more customized designs that include advanced UI/UX considerations and responsive frameworks require more time and expertise, potentially increasing the total project cost. A well-established PHP web development agency can ensure that the design aligns with your brand and enhances user experience."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Cross-Platform Support",
-                        "para": "Supporting mobile, tablet, and desktop adds effort..."
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
+                        "title": "Multi-Platform Compatibility",
+                        "para": "Ensuring compatibility for PHP applications across multiple platforms can influence development costs. Basic support for a single platform might add another $300 to $800. However, providing seamless functionality across multiple devices and browsers, ensuring optimal performance, involves additional testing and adjustments, thereby increasing the total cost. Outsourcing PHP web development to experts can help manage these complexities effectively."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Team Expertise",
-                        "para": "Experienced teams may cost more but deliver better quality..."
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
+                        "title": "Skill and Expertise Required",
+                        "para": "The expertise required for a PHP web development project can significantly affect the overall cost. Hiring developers with basic PHP skills might cost between $40 and $60 per hour, depending on their experience and location. If the project scope demands highly experienced PHP developers with specialized skills, this can lead to higher costs, increasing the overall project budget. Partnering with a professional PHP web development company ensures that you have access to skilled developers who can deliver high-quality results."
                     }
                 ],
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET YOUR FREE AUDIT →"
-                },
-                "points": [
-                    {
-                        "number": "01",
-                        "title": "Project Scope and Complexity",
-                        "description": "The cost of PHP web development varies based on the complexity of the project. A simple website with basic functionalities will cost significantly less than a complex web application with custom features and integrations."
-                    },
-                    {
-                        "number": "02",
-                        "title": "Determining Feature Requirements",
-                        "description": "Custom features such as e-commerce integration, advanced security measures, and API development add to the overall cost. It's essential to outline your must-have features to get an accurate estimate."
-                    },
-                    {
-                        "number": "03",
-                        "title": "Ongoing Maintenance and Support",
-                        "description": "Web development is not a one-time expense. Ongoing maintenance, updates, and support are crucial to keeping your application running smoothly, which should be factored into your long-term budget."
-                    }
-                ]
+                    "text": "GET YOUR FREE AUDIT ➜"
+                }
             }
         },
         {
@@ -1161,7 +984,7 @@
                         "betweenText": " or email us at ",
                         "email": "{{contact.email}}",
                         "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWayDigital advantage today!"
+                        "afterText": " to unlock the BridgeWay Digital advantage in PHP Web Development today!"
                     }
                 ],
                 "toc": {
@@ -1169,38 +992,42 @@
                     "arrowIcon": "/images/service/black-arrow.svg",
                     "links": [
                         {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
+                            "text": "Types of PHP Web Development Services",
+                            "href": "#sub-service"
                         },
                         {
-                            "text": "Types of Amazon Marketing Services",
-                            "href": "#ppc-accordion"
+                            "text": "PHP Web Development Pricing",
+                            "href": "#pricing"
                         },
                         {
-                            "text": "Amazon Marketing Challenges Abridged!",
-                            "href": "#sert-card"
+                            "text": "Team and Case Studies",
+                            "href": "#expert-team"
                         },
                         {
-                            "text": "Can Your Amazon Store Perform Better?",
-                            "href": "#perform-card"
+                            "text": "Best In Class PHP Web Development",
+                            "href": "#feature-comparison"
                         },
                         {
-                            "text": "Amazon Marketing Pricing",
-                            "href": "#packages"
+                            "text": "PHP Web Development Features",
+                            "href": "#goals"
                         },
                         {
-                            "text": "Amazon Marketing Services Comparison",
-                            "href": "#benifits"
+                            "text": "PHP Web Development Testimonials",
+                            "href": "#why-business"
                         },
                         {
-                            "text": "Amazon Marketing Services Packages & Deliverables",
+                            "text": "PHP Web Development Deliverables",
                             "href": "#ser-table"
                         },
                         {
-                            "text": "Amazon Marketing FAQs",
-                            "href": "#faq"
+                            "text": "PHP Web Development FAQs",
+                            "href": "#ser-faq"
                         }
-                    ]
+                    ],
+                    "button": {
+                        "text": "LEARN MORE",
+                        "href": "/get-a-free-quote"
+                    }
                 }
             }
         },
@@ -1212,7 +1039,7 @@
                 "title": "Start Building Powerful Web Applications Today with BridgeWay Digital!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/get-a-free-quote-now"
+                    "href": "/get-a-free-quote"
                 },
                 "image": {
                     "src": "/images/service/cta-three-img.webp",
@@ -1221,7 +1048,7 @@
                     "alt": "Dynamic Web"
                 },
                 "stats": {
-                    "value": "105%",
+                    "value": "+131%",
                     "label": "LEAD INCREASE"
                 }
             }
@@ -1233,7 +1060,7 @@
             "data": {
                 "uploadLabel": "Upload Reference/Sample (can send later as well)",
                 "uploadAccessibleLabel": "Upload reference or sample file",
-                "heading": "Get PHP Web Solutions in the shortest possible time across the globe!",
+                "heading": "Get Custom Web Development in the fastest turnaround time worldwide!",
                 "eyebrow": "Engage with us on your terms.",
                 "steps": [
                     "Fill in our quick form",
@@ -1242,7 +1069,7 @@
                 ],
                 "formTitle": "Book a Consultation",
                 "formNotice": "No Payment or Credit Card Required. Initially",
-                "formDescription": "Complete the form below and we'll contact you with further instructions and details about your project.",
+                "formDescription": "Complete the form below and we’ll contact you with further instructions and details about your project.",
                 "fields": {
                     "name": {
                         "label": "Name",

@@ -1,0 +1,797 @@
+{
+    "attributes": {
+        "slug": "amazon-listing-copywriting-service",
+        "title": "Amazon Listing Copywriting Service | Bridgeway Digital",
+        "template": "amazon-service",
+        "is_cms_managed": true,
+        "status": true,
+        "sort_order": 0
+    },
+    "seo": {
+        "meta_title": "Amazon Listing Copywriting Service | Bridgeway Digital",
+        "meta_description": "Amazon copywriting service for titles, bullet points, descriptions and backend search terms, written for search and for shoppers. Get a free quote.",
+        "seo_content": null,
+        "schema": null,
+        "microdata": null,
+        "enable_schema": true,
+        "enable_microdata": false,
+        "robots_index": "index",
+        "robots_follow": "follow",
+        "og_tags": null,
+        "canonical_url": "/amazon-listing-copywriting-service",
+        "keywords": "Amazon Listing Copywriting Service",
+        "og_title": "Amazon Listing Copywriting Service | Bridgeway Digital",
+        "og_description": "Amazon copywriting service for titles, bullet points, descriptions and backend search terms, written for search and for shoppers. Get a free quote.",
+        "og_type": "website",
+        "og_url": "https://bridgewaydigital.com/amazon-listing-copywriting-service",
+        "og_image": "/images/og/bridgeway-digital.png",
+        "twitter_card": "summary_large_image",
+        "twitter_title": "Amazon Listing Copywriting Service | Bridgeway Digital",
+        "twitter_description": "Amazon copywriting service for titles, bullet points, descriptions and backend search terms, written for search and for shoppers. Get a free quote.",
+        "twitter_image": "/images/og/bridgeway-digital.png"
+    },
+    "images": [],
+    "sections": [
+        {
+            "id": "hero",
+            "type": "amzHero",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Copywriting Service",
+                "description": "Bridgeway Digital combines keyword research with persuasive writing to create Amazon product titles, bullet points, descriptions, and backend search terms. Our copy helps products reach relevant shoppers, communicate their value clearly, and encourage purchase decisions.",
+                "highlight": "Work with an Amazon listing copywriter who understands how shoppers search and what influences their purchases.",
+                "points": [
+                    "Free copywriting quote",
+                    "Custom copy built for conversions",
+                    "Amazon guideline compliance checks"
+                ],
+                "primaryButton": {
+                    "text": "Get My Free Quote",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "See Pricing",
+                    "href": "#pricing"
+                },
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon store results shown as sales and growth charts"
+                }
+            }
+        },
+        {
+            "id": "stats",
+            "type": "amzStats",
+            "enabled": true,
+            "data": {
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
+                "logos": [
+                    {
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
+                    }
+                ]
+            }
+        },
+        {
+            "id": "gaps",
+            "type": "amzGaps",
+            "enabled": true,
+            "data": {
+                "title": "Why Your Amazon Listing Copy Isn't Generating Sales",
+                "description": "Effective Amazon product listing copywriting addresses three common problems: poor search relevance, weak product positioning, and unclear benefits. We identify these gaps and rewrite copy around shopper intent.",
+                "columns": [
+                    "What You See",
+                    "Why It Happens",
+                    "How We Fix It"
+                ],
+                "rows": [
+                    {
+                        "cells": [
+                            "Your products rarely appear in relevant searches",
+                            "Important keywords are missing or poorly distributed",
+                            "We identify relevant search terms and integrate them into appropriate listing fields"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your products receive impressions but generate few clicks",
+                            "Unclear titles fail to communicate product identity and key selling points",
+                            "We write concise, descriptive titles and Item Highlights aligned with shopper intent"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your listings attract traffic but generate few sales",
+                            "Product copy describes features without explaining benefits or addressing concerns",
+                            "We write persuasive bullet points and descriptions that answer common buying questions"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "services",
+            "type": "amzServices",
+            "enabled": true,
+            "data": {
+                "title": "What Our Amazon Copywriting Services Include",
+                "description": "We develop product-specific copy for every essential listing field, balancing keyword relevance, persuasive messaging, shopper readability, and Amazon's content requirements to support sales.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
+                },
+                "cards": [
+                    {
+                        "title": "Amazon Product Title Writing",
+                        "description": "We write concise, descriptive product titles that incorporate priority keywords, communicate product identity, and follow Amazon's current title requirements.",
+                        "linkText": "Optimize My Product Titles",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Benefit-Driven Bullet Point Writing",
+                        "description": "We transform product specifications into compelling benefits that address shopper concerns, communicate selling points, and encourage confident purchase decisions.",
+                        "linkText": "Improve My Bullet Points",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon Product Description Writing Service",
+                        "description": "We create informative, persuasive descriptions that explain product functionality, highlight practical advantages, and incorporate relevant search terms naturally.",
+                        "linkText": "Rewrite My Product Descriptions",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Item Highlights Writing",
+                        "description": "We write concise Item Highlights that communicate additional product attributes and selling points within Amazon's 125-character limit.",
+                        "linkText": "Improve My Item Highlights",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Backend Search Term Optimization",
+                        "description": "We identify relevant synonyms and alternative search phrases for backend keyword fields while avoiding prohibited terms and unnecessary repetition.",
+                        "linkText": "Optimize My Search Terms",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon SEO Copywriting Services",
+                        "description": "We integrate relevant keywords into appropriate listing fields, prioritizing customer search intent and natural readability over excessive keyword repetition.",
+                        "linkText": "Improve My Listing Visibility",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Existing Listing Copy Rewrites",
+                        "description": "We replace unclear, outdated, or repetitive listing copy with persuasive messaging aligned with current product features and customer expectations.",
+                        "linkText": "Rewrite My Listing Copy",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Catalog-Wide Copywriting",
+                        "description": "We maintain consistent brand messaging across multiple ASINs while adapting individual listings to specific product benefits and target customers.",
+                        "linkText": "Discuss My Catalog",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "benefits",
+            "type": "amzBenefits",
+            "enabled": true,
+            "data": {
+                "title": "How Amazon Product Listing Copywriting Supports Sales",
+                "description": "Effective listing copy connects what shoppers search for with the information they need to make a purchase, keeping products relevant throughout the buying journey.",
+                "cards": [
+                    {
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Improved Product Discoverability",
+                        "description": "Relevant search terms help Amazon match your products with appropriate customer queries, improving organic visibility potential."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Higher Click-Through Potential",
+                        "description": "Clear, concise titles communicate product relevance quickly, helping shoppers identify suitable products within search results."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "Clearer Product Understanding",
+                        "description": "Well-structured descriptions explain functionality, compatibility, and usage, allowing customers to evaluate whether products meet their needs."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Stronger Purchase Confidence",
+                        "description": "Accurate specifications and clear product information reduce uncertainty about what shoppers receive and how products work."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Improved Conversion Potential",
+                        "description": "Benefit-focused messaging addresses common purchasing objections, giving shoppers compelling reasons to move from browsing to buying."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Consistent Brand Messaging",
+                        "description": "A recognizable tone across listings creates a cohesive brand experience when customers explore and compare your products."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
+                    }
+                ],
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
+                }
+            }
+        },
+        {
+            "id": "proof",
+            "type": "amzProof",
+            "enabled": true,
+            "data": {
+                "title": "We don’t promise performance — we prove it.",
+                "slides": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
+                    }
+                ],
+                "button": {
+                    "text": "Let's Improve Your Listing Copy",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "type": "amzSteps",
+            "enabled": true,
+            "data": {
+                "title": "We Write for How Amazon Shoppers Buy",
+                "paragraphs": [
+                    "Effective Amazon copywriting starts with the language shoppers use and the questions they ask before buying.",
+                    "Our Amazon SEO copywriting services turn those insights into concise messaging, prioritizing product relevance, verified benefits, and readability over generic sales claims."
+                ],
+                "steps": [
+                    {
+                        "title": "Identify What Your Customers Search For",
+                        "description": "We prioritize relevant search phrases based on product fit, customer intent, and search demand."
+                    },
+                    {
+                        "title": "Lead With Benefits That Matter",
+                        "description": "We explain how product features solve specific customer problems or improve everyday experiences."
+                    },
+                    {
+                        "title": "Answer Questions Before Checkout",
+                        "description": "We address concerns about dimensions, materials, compatibility, functionality, and included product accessories."
+                    },
+                    {
+                        "title": "Highlight Meaningful Product Differences",
+                        "description": "We use competitor research to communicate your verified product advantages without unsupported comparisons."
+                    },
+                    {
+                        "title": "Make Every Word Serve a Purpose",
+                        "description": "We remove filler, redundant keywords, and vague claims to maximize available listing space."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pricing",
+            "type": "amzPricing",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Copywriting Service Pricing",
+                "pointsTitle": "Find Your Copywriting Package",
+                "points": [
+                    "Listings covered",
+                    "Titles, bullets and descriptions",
+                    "Keyword research",
+                    "Backend search terms",
+                    "Additional features"
+                ],
+                "plans": [
+                    {
+                        "title": "Essential Listing Copy",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Sellers needing professional copy for an individual product listing.",
+                        "features": [
+                            "Single ASIN",
+                            "Titles, bullets and descriptions",
+                            "Existing keyword brief",
+                            "Backend search terms: optional",
+                            "Custom product messaging"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "SEO-Optimized Listing Copy",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Brands seeking keyword-optimized copy that supports visibility and conversions.",
+                        "features": [
+                            "Single or multiple ASINs",
+                            "Titles, bullets and descriptions",
+                            "Product-specific research",
+                            "Backend search terms",
+                            "Competitor research and SEO integration"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Catalog Copywriting",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Businesses requiring consistent, optimized copy across multiple product listings.",
+                        "features": [
+                            "Multiple ASINs",
+                            "Titles, bullets and descriptions",
+                            "Catalog-wide research",
+                            "Backend search terms",
+                            "Consistent brand voice across listings"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Work With Our Amazon Copywriting Experts?",
+                "highlight": "Amazon Copywriting Experts",
+                "labelHeading": "What You Get",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Team",
+                    "Freelancer or VA"
+                ],
+                "rows": [
+                    {
+                        "label": "Writing expertise",
+                        "ours": "Specialized Amazon product listing copywriters",
+                        "others": [
+                            "Depends on internal expertise",
+                            "Individual writing capabilities"
+                        ]
+                    },
+                    {
+                        "label": "Product and keyword research",
+                        "ours": "Product-specific research and keyword mapping",
+                        "others": [
+                            "Requires internal resources",
+                            "Varies by service scope"
+                        ]
+                    },
+                    {
+                        "label": "Conversion-focused messaging",
+                        "ours": "Persuasive, benefit-driven product copy",
+                        "others": [
+                            "Depends on copywriting experience",
+                            "Varies by individual expertise"
+                        ]
+                    },
+                    {
+                        "label": "Listing compliance",
+                        "ours": "Amazon-specific content and formatting checks",
+                        "others": [
+                            "Requires ongoing policy knowledge",
+                            "Depends on Amazon experience"
+                        ]
+                    },
+                    {
+                        "label": "Catalog scalability",
+                        "ours": "Consistent copywriting across multiple ASINs",
+                        "others": [
+                            "Limited by team capacity",
+                            "Limited by individual availability"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "team",
+            "type": "amzTeam",
+            "enabled": true,
+            "data": {
+                "title": "Meet Our Amazon Product Listing Copywriters",
+                "description": "Our Amazon product copywriters combine research, writing, and editorial review to ensure each listing communicates accurate information, follows applicable guidelines, and reflects your brand.",
+                "points": [
+                    "Dedicated copywriting specialists",
+                    "Product-specific content research",
+                    "Amazon compliance reviews"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
+                },
+                "cards": [
+                    {
+                        "title": "Product Fact Verification",
+                        "description": "We verify product dimensions, materials, compatibility, and specifications against the information you provide before drafting your listing copy."
+                    },
+                    {
+                        "title": "Title and Item Highlight Requirements",
+                        "description": "We follow Amazon's applicable 75-character product title limit and 125-character Item Highlights limit to maintain compliant, concise messaging."
+                    },
+                    {
+                        "title": "Bullet Point Readability",
+                        "description": "We structure bullet points around individual features and benefits, maintaining readability and following category-specific formatting requirements."
+                    },
+                    {
+                        "title": "Natural Keyword Integration",
+                        "description": "We incorporate relevant search terms across appropriate listing fields while maintaining natural language and avoiding excessive repetition."
+                    },
+                    {
+                        "title": "Accurate Product Claims",
+                        "description": "We avoid unsupported performance claims, misleading comparisons, and unverified certifications, keeping product messaging grounded in verified information."
+                    },
+                    {
+                        "title": "Brand Voice Consistency",
+                        "description": "We maintain consistent terminology, tone, and messaging across your listings while preserving each product's distinct selling points."
+                    },
+                    {
+                        "title": "Backend Search Term Compliance",
+                        "description": "We review backend search terms for prohibited keywords, unnecessary duplication, and compliance with Amazon's applicable byte limits."
+                    },
+                    {
+                        "title": "Final Editorial Review",
+                        "description": "We proofread listing copy for grammar, spelling, accuracy, and consistency before delivering the completed content for your review."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audience",
+            "type": "amzAudience",
+            "enabled": true,
+            "data": {
+                "title": "Who We Work With",
+                "description": "Our Amazon product copywriters support sellers at every stage of growth, from launching their first product to refreshing established listings across extensive product catalogs.",
+                "cards": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
+                        },
+                        "title": "Private Label Sellers",
+                        "description": "We create distinctive product copy that establishes your brand voice and communicates unique selling points in competitive categories.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "New Product Launches",
+                        "description": "We develop keyword-optimized listing copy that introduces your products and communicates their value to potential customers.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "Underperforming Amazon Listings",
+                        "description": "We rewrite existing listings to address keyword gaps, weak product messaging, and overlooked purchasing concerns.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "Multi-Product Brands",
+                        "description": "We create consistent, product-specific copy across multiple ASINs while maintaining your brand identity and messaging standards.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audit",
+            "type": "amzAudit",
+            "enabled": true,
+            "data": {
+                "title": "Speak With an Amazon Listing Copywriter on Our Team",
+                "description": "Discover where your listing copy is falling short. Our specialists identify content gaps and recommend improvements aligned with your product and sales objectives.",
+                "groups": [
+                    {
+                        "title": "Where Your Listing Copy Can Improve",
+                        "description": "We assess your existing content to identify weaknesses affecting visibility and conversions.",
+                        "redCrosses": true,
+                        "items": [
+                            "Missing relevant search terms",
+                            "Unclear or outdated product titles",
+                            "Feature-heavy bullet points",
+                            "Weak product differentiation",
+                            "Inconsistent product descriptions"
+                        ]
+                    },
+                    {
+                        "title": "What We Recommend",
+                        "description": "Based on our findings, we recommend targeted improvements to strengthen your listing copy.",
+                        "redCrosses": false,
+                        "items": [
+                            "Relevant keyword opportunities",
+                            "Clearer product positioning",
+                            "Benefit-focused copywriting",
+                            "Improved content structure and readability",
+                            "Prioritized listing content updates"
+                        ]
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
+                "button": {
+                    "text": "",
+                    "href": ""
+                }
+            }
+        },
+        {
+            "id": "faq",
+            "type": "amzFaq",
+            "enabled": true,
+            "data": {
+                "title": "Frequently Asked Questions",
+                "description": "Find answers to common questions about listing copywriting, keyword research, pricing, Amazon content requirements, and how our services support product visibility and conversions.",
+                "items": [
+                    {
+                        "question": "What do Amazon copywriting services include?",
+                        "answer": "Our services include product title writing, bullet points, descriptions, Item Highlights, keyword integration, backend search terms, and content compliance reviews. We tailor each deliverable to your product specifications, target audience, brand voice, and selected package."
+                    },
+                    {
+                        "question": "What does an Amazon copywriter do?",
+                        "answer": "An Amazon copywriting specialist researches products, customer needs, competitors, and relevant search terms to develop persuasive listing content that communicates product benefits, supports discoverability, and helps shoppers make informed purchasing decisions."
+                    },
+                    {
+                        "question": "How much does Amazon listing copywriting cost?",
+                        "answer": "Copywriting costs depend on the number of ASINs, research requirements, content complexity, and deliverables. Bridgeway Digital provides customized quotes based on your project scope, whether you need individual listing copy or catalog-wide content."
+                    },
+                    {
+                        "question": "Does professional copywriting improve Amazon rankings?",
+                        "answer": "Professional copywriting can support organic visibility by aligning listing content with relevant shopper queries. Persuasive messaging may also improve conversions, although Amazon rankings depend on multiple factors, including relevance, sales performance, pricing, and competition."
+                    },
+                    {
+                        "question": "What are Amazon's current product title requirements?",
+                        "answer": "Amazon introduced a 75-character title limit for non-media categories, effective July 27, 2026. Item Highlights allow up to 125 characters, providing additional space for relevant product attributes and selling points where applicable."
+                    },
+                    {
+                        "question": "Do you include keyword research and backend search terms?",
+                        "answer": "Yes. Depending on your package, we research relevant search phrases, prioritize product relevance and shopper intent, and prepare backend search terms within Amazon's applicable limits while avoiding prohibited and unnecessarily repeated keywords."
+                    },
+                    {
+                        "question": "Can you rewrite my existing Amazon listings?",
+                        "answer": "Yes. We review your existing titles, bullet points, descriptions, and keyword placement to identify content weaknesses. Our team rewrites underperforming copy to communicate product value more clearly and align with current Amazon requirements."
+                    },
+                    {
+                        "question": "Can AI-generated copy replace a professional Amazon copywriter?",
+                        "answer": "AI can assist with drafting and generating content ideas, but professional copywriters bring product research, brand understanding, editorial judgment, and policy knowledge. Human review remains important for accurate, distinctive, and persuasive product messaging."
+                    },
+                    {
+                        "question": "How long does listing copywriting take?",
+                        "answer": "Turnaround depends on the number of products, research complexity, available product information, and revision requirements. We establish an estimated delivery timeline after reviewing your project scope and confirming the required copywriting deliverables."
+                    },
+                    {
+                        "question": "Can you write copy for multiple ASINs?",
+                        "answer": "Yes. We support multi-product catalogs by developing consistent brand messaging across ASINs while tailoring keyword targeting, product specifications, features, and benefits to each individual listing and its intended customer audience."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "contact",
+            "type": "amzContact",
+            "enabled": true,
+            "data": {
+                "title": "Contact Us",
+                "description": "Tell us about your products and listing requirements. Our team will help you develop copy that communicates value and supports sales.",
+                "service": "Amazon Listing Copywriting Service",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
+                    },
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
+                    },
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
+                    },
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
+                    },
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
+                    },
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
+                    }
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
+                }
+            }
+        }
+    ]
+}

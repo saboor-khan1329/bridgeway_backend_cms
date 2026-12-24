@@ -119,14 +119,14 @@ XML;
     private function urlEntry(array $url): string
     {
         $loc = htmlspecialchars($this->siteUrl.$url['path'], ENT_XML1 | ENT_QUOTES);
-        $lastmod = $url['lastmod'] ?: now()->toAtomString();
+        // Static pages have no tracked edit date; a made-up one would mislead crawlers.
+        $lastmod = $url['lastmod'] ? "\n    <lastmod>{$url['lastmod']}</lastmod>" : '';
         $freq = $url['changefreq'] ?? 'weekly';
         $priority = $url['priority'] ?? '0.50';
 
         return <<<XML
   <url>
-    <loc>{$loc}</loc>
-    <lastmod>{$lastmod}</lastmod>
+    <loc>{$loc}</loc>{$lastmod}
     <changefreq>{$freq}</changefreq>
     <priority>{$priority}</priority>
   </url>

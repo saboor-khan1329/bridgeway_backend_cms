@@ -33,7 +33,7 @@ class InquiryApiController extends Controller
         $sharedFields = array_merge(Arr::only($validated, [
             'name', 'email', 'phone', 'subject', 'message', 'type_of_service_required', 'source_url',
         ]), [
-            'ip' => $request->header('CF-Connecting-IP') ?: $request->ip(),
+            'ip' => $request->ip(),
             'user_agent' => substr((string) $request->userAgent(), 0, 500),
             'spam_score' => $assessment['score'],
             'spam_reasons' => $assessment['reasons'],

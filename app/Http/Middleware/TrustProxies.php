@@ -7,25 +7,16 @@ use Illuminate\Http\Request;
 
 class TrustProxies extends Middleware
 {
-    /**
-     * Trust all proxies (Cloudflare, nginx, load balancers).
-     * Override via APP_TRUSTED_PROXIES env var if needed.
-     *
-     * @var array<int, string>|string|null
-     */
-    protected $proxies = '*';
+    /** Trust only the addresses configured in config/trustedproxy.php. */
+    protected $proxies = null;
 
     /**
-     * Headers to inspect for proxy-forwarded data.
-     * We include all standard headers so both Cloudflare and
-     * nginx-style setups work without configuration.
+     * The proxy may report the client IP and scheme, but it must not be able
+     * to replace the Host header used to generate admin links and redirects.
      *
      * @var int
      */
-    protected $headers =
-    Request::HEADER_X_FORWARDED_FOR    |
-        Request::HEADER_X_FORWARDED_HOST   |
-        Request::HEADER_X_FORWARDED_PORT   |
-        Request::HEADER_X_FORWARDED_PROTO  |
-        Request::HEADER_X_FORWARDED_AWS_ELB;
+    protected $headers = Request::HEADER_X_FORWARDED_FOR
+        | Request::HEADER_X_FORWARDED_PORT
+        | Request::HEADER_X_FORWARDED_PROTO;
 }

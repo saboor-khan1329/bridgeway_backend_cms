@@ -9,6 +9,7 @@ use App\Models\OnboardingSubmission;
 use App\Models\OnboardingSubmissionFile;
 use App\Models\SiteSetting;
 use App\Services\OnboardingValidationService;
+use App\Support\FrontendCache;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Cache;
@@ -33,9 +34,11 @@ class OnboardingApiController extends Controller
             return $disabled;
         }
 
-        $config = OnboardingFormConfig::active();
+        $data = FrontendCache::remember('onboarding:config', static function (): ?array {
+            return OnboardingFormConfig::active()?->toApiArray();
+        }, 300);
 
-        if (! $config) {
+        if (! $data) {
             return response()->json([
                 'success' => false,
                 'message' => 'No active onboarding form is configured.',
@@ -44,7 +47,7 @@ class OnboardingApiController extends Controller
 
         return response()->json([
             'success' => true,
-            'data'    => $config->toApiArray(),
+            'data'    => $data,
         ]);
     }
 
@@ -113,8 +116,9 @@ class OnboardingApiController extends Controller
             ], 422);
         }
 
+        $storedPaths = [];
         try {
-            $submission = DB::transaction(function () use ($request, $config) {
+            $submission = DB::transaction(function () use ($request, $config, &$storedPaths) {
                 $reference      = OnboardingSubmission::generateReference();
                 $stepData       = $this->extractStepData($request, $config);
                 $applicantName  = $this->extractApplicantName($stepData);
@@ -132,24 +136,20 @@ class OnboardingApiController extends Controller
                     'user_agent'          => substr((string) $request->userAgent(), 0, 500),
                 ]);
 
-                $this->storeUploadedFiles($request, $submission, $config);
+                $this->storeUploadedFiles($request, $submission, $config, $storedPaths);
 
                 return $submission;
             });
 
-            // Dispatch email job to queue (non-blocking, with overlap protection)
-            SendOnboardingEmails::dispatch($submission->id);
-
-            // Bust dashboard stats cache so counts update immediately
-            Cache::forget('dashboard_submission_stats');
-
-            return response()->json([
-                'success'          => true,
-                'message'          => 'Your application has been submitted successfully.',
-                'reference_number' => $submission->reference_number,
-            ], 201);
-
         } catch (\Throwable $e) {
+            // Database rollback cannot undo files already written to local storage.
+            try {
+                if ($storedPaths !== []) {
+                    \Illuminate\Support\Facades\Storage::disk('local')->delete($storedPaths);
+                }
+            } catch (\Throwable $cleanupError) {
+                Log::error('Onboarding file rollback cleanup failed', ['error' => $cleanupError->getMessage()]);
+            }
             Log::error('Onboarding submission failed', [
                 'error' => $e->getMessage(),
                 'trace' => $e->getTraceAsString(),
@@ -160,6 +160,29 @@ class OnboardingApiController extends Controller
                 'message' => 'Submission failed due to a server error. Please try again or contact support.',
             ], 500);
         }
+
+        // A notification or dashboard-cache outage must not turn a committed
+        // application into a 500 response that encourages a duplicate submit.
+        try {
+            SendOnboardingEmails::dispatch($submission->id);
+        } catch (\Throwable $e) {
+            Log::error('Onboarding email dispatch failed after submission was saved', [
+                'submission_id' => $submission->id,
+                'error' => $e->getMessage(),
+            ]);
+        }
+
+        try {
+            Cache::forget('dashboard_submission_stats');
+        } catch (\Throwable $e) {
+            Log::warning('Onboarding dashboard cache invalidation failed', ['error' => $e->getMessage()]);
+        }
+
+        return response()->json([
+            'success'          => true,
+            'message'          => 'Your application has been submitted successfully.',
+            'reference_number' => $submission->reference_number,
+        ], 201);
     }
 
     // ─── Private helpers ─────────────────────────────────────────────────────
@@ -224,6 +247,9 @@ class OnboardingApiController extends Controller
             $stepData = [];
 
             foreach ($step['fields'] ?? [] as $field) {
+                if (! ($field['is_enabled'] ?? true)) {
+                    continue;
+                }
                 $key  = $field['key'];
                 $type = $field['type'] ?? 'text';
 
@@ -264,6 +290,9 @@ class OnboardingApiController extends Controller
             }
             $item = [];
             foreach ($childFields as $field) {
+                if (! ($field['is_enabled'] ?? true)) {
+                    continue;
+                }
                 $fieldKey = $field['key'];
                 $type     = $field['type'] ?? 'text';
                 if (in_array($type, ['file', 'file_pair'], true)) {
@@ -284,12 +313,15 @@ class OnboardingApiController extends Controller
     /**
      * Store uploaded files from files[stepId][key] inputs.
      */
-    private function storeUploadedFiles(Request $request, OnboardingSubmission $submission, OnboardingFormConfig $config): void
+    private function storeUploadedFiles(Request $request, OnboardingSubmission $submission, OnboardingFormConfig $config, array &$storedPaths): void
     {
         foreach ($config->getSteps() as $step) {
             $stepId = $step['id'];
 
             foreach ($step['fields'] ?? [] as $field) {
+                if (! ($field['is_enabled'] ?? true)) {
+                    continue;
+                }
                 $key   = $field['key'];
                 $type  = $field['type'] ?? 'text';
                 $label = $field['label'] ?? $key;
@@ -297,7 +329,7 @@ class OnboardingApiController extends Controller
                 if ($type === 'file') {
                     $file = $request->file("files.{$stepId}.{$key}");
                     if ($file && $file->isValid()) {
-                        $this->persistFile($file, $submission, $key, $label, null);
+                        $this->persistFile($file, $submission, $key, $label, null, $storedPaths);
                     }
                 }
 
@@ -305,13 +337,13 @@ class OnboardingApiController extends Controller
                     foreach (['front', 'back'] as $side) {
                         $file = $request->file("files.{$stepId}.{$key}.{$side}");
                         if ($file && $file->isValid()) {
-                            $this->persistFile($file, $submission, "{$key}_{$side}", "{$label} ({$side})", null);
+                            $this->persistFile($file, $submission, "{$key}_{$side}", "{$label} ({$side})", null, $storedPaths);
                         }
                     }
                 }
 
                 if ($type === 'repeatable') {
-                    $this->storeRepeatableFiles($request, $submission, $field, $stepId);
+                    $this->storeRepeatableFiles($request, $submission, $field, $stepId, $storedPaths);
                 }
             }
         }
@@ -322,6 +354,7 @@ class OnboardingApiController extends Controller
         OnboardingSubmission $submission,
         array $field,
         string $stepId,
+        array &$storedPaths,
     ): void {
         $key      = $field['key'];
         $children = $field['fields'] ?? [];
@@ -334,6 +367,9 @@ class OnboardingApiController extends Controller
 
         foreach (array_keys($items) as $index) {
             foreach ($children as $child) {
+                if (! ($child['is_enabled'] ?? true)) {
+                    continue;
+                }
                 $childKey   = $child['key'];
                 $childType  = $child['type'] ?? 'text';
                 $childLabel = $child['label'] ?? $childKey;
@@ -341,7 +377,7 @@ class OnboardingApiController extends Controller
                 if ($childType === 'file') {
                     $file = $request->file("files.{$stepId}.{$key}.{$index}.{$childKey}");
                     if ($file && $file->isValid()) {
-                        $this->persistFile($file, $submission, "{$key}_{$childKey}", $childLabel, (int) $index);
+                        $this->persistFile($file, $submission, "{$key}_{$childKey}", $childLabel, (int) $index, $storedPaths);
                     }
                 }
 
@@ -349,7 +385,7 @@ class OnboardingApiController extends Controller
                     foreach (['front', 'back'] as $side) {
                         $file = $request->file("files.{$stepId}.{$key}.{$index}.{$childKey}.{$side}");
                         if ($file && $file->isValid()) {
-                            $this->persistFile($file, $submission, "{$key}_{$childKey}_{$side}", "{$childLabel} ({$side})", (int) $index);
+                            $this->persistFile($file, $submission, "{$key}_{$childKey}_{$side}", "{$childLabel} ({$side})", (int) $index, $storedPaths);
                         }
                     }
                 }
@@ -363,12 +399,16 @@ class OnboardingApiController extends Controller
         string $fieldKey,
         string $fieldLabel,
         ?int $itemIndex,
+        array &$storedPaths,
     ): void {
         $dir      = "onboarding/{$submission->id}";
         $filename = Str::uuid() . '.' . $file->getClientOriginalExtension();
         $path     = "{$dir}/{$filename}";
 
-        $file->storeAs($dir, $filename, ['disk' => 'local']);
+        if ($file->storeAs($dir, $filename, ['disk' => 'local']) === false) {
+            throw new \RuntimeException('Unable to store onboarding attachment.');
+        }
+        $storedPaths[] = $path;
 
         OnboardingSubmissionFile::create([
             'submission_id' => $submission->id,
@@ -387,7 +427,7 @@ class OnboardingApiController extends Controller
         $personal  = $stepData['personal'] ?? [];
         $firstName = $personal['first_names'] ?? $personal['firstName'] ?? '';
         $surname   = $personal['surname'] ?? '';
-        $full      = trim("{$firstName} {$surname}");
+        $full      = trim((is_scalar($firstName) ? (string) $firstName : '').' '.(is_scalar($surname) ? (string) $surname : ''));
         return $full !== '' ? substr($full, 0, 255) : null;
     }
 

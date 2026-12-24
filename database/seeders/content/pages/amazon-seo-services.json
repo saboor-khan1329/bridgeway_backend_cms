@@ -24,1239 +24,771 @@
         "og_description": "Secure a top 3 position in Amazon listings with the best Amazon SEO services. Choose Bridgeway Digital as your SEO agency to fast-track your climb to the top!",
         "og_type": "website",
         "og_url": "https://bridgewaydigital.com/amazon-seo-services",
-        "og_image": "/images/og/amazon-seo-services.jpg",
+        "og_image": "/images/og/bridgeway-digital.png",
         "twitter_card": "summary_large_image",
         "twitter_title": "Amazon SEO Services | Amazon SEO Agency | BridgeWayDigital",
         "twitter_description": "Secure a top 3 position in Amazon listings with the best Amazon SEO services. Choose Bridgeway Digital as your SEO agency to fast-track your climb to the top!",
-        "twitter_image": "/images/og/amazon-seo-services.jpg"
+        "twitter_image": "/images/og/bridgeway-digital.png"
     },
     "images": [],
     "sections": [
         {
             "id": "hero",
-            "type": "sertHero",
+            "type": "amzHero",
             "enabled": true,
             "data": {
                 "title": "Amazon SEO Services",
-                "del": "Upsell Trap. False Guarantees. Hidden Fees",
-                "detail": "Transparent Pricing, Enhanced Rankings, Lasting Results!",
-                "furtherDetail": "Unlock the full potential of your presence with our Amazon SEO services.<span> Engage with our Amazon SEO experts</span> or get a <span>Free SEO audit of your Amazon Store</span> to discover how we improve search rankings and drive organic traffic for brands just like yours!",
+                "description": "Bridgeway Digital’s Amazon SEO services help your products rank higher in Amazon search results, reach high-intent shoppers, and drive organic sales. We optimize product titles, bullet points, backend search terms, and A+ Content using keyword research and competitor analysis.",
+                "highlight": "Partner with an Amazon SEO agency focused on your organic growth.",
+                "points": [
+                    "Free Amazon Listing Audit & Discovery Call",
+                    "Weekly Amazon SEO consultation",
+                    "Transparent pricing, no hidden fees"
+                ],
+                "primaryButton": {
+                    "text": "Get My Free Listing Audit",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "View Pricing",
+                    "href": "#pricing"
+                },
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon SEO results shown as sales and growth charts"
+                }
+            }
+        },
+        {
+            "id": "stats",
+            "type": "amzStats",
+            "enabled": true,
+            "data": {
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
                 "logos": [
                     {
-                        "src": "/images/service/hero-logo-1.webp",
-                        "alt": "Logo 1",
-                        "width": 150,
-                        "height": 80
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
                     },
                     {
-                        "src": "/images/service/hero-logo-2.webp",
-                        "alt": "Logo 2",
-                        "width": 215,
-                        "height": 80
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
                     },
                     {
-                        "src": "/images/service/hero-logo-3.webp",
-                        "alt": "Logo 3",
-                        "width": 100,
-                        "height": 80
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
+                    }
+                ]
+            }
+        },
+        {
+            "id": "gaps",
+            "type": "amzGaps",
+            "enabled": true,
+            "data": {
+                "title": "Listings Not Ranking? Our Amazon Ranking Service Can Help!",
+                "description": "Poor keyword relevance, low click-through rates, and weak conversions can limit organic sales. Our Amazon ranking service analyzes search and purchase data at the ASIN level to identify performance gaps and prioritize listing improvements.",
+                "columns": [
+                    "What You See",
+                    "Why It Happens",
+                    "How We Fix It"
+                ],
+                "rows": [
+                    {
+                        "cells": [
+                            "Your products rarely appear in relevant Amazon searches.",
+                            "Missing keywords, incomplete product attributes, or indexing issues.",
+                            "We map keywords to each ASIN, optimize backend search terms, and check indexing."
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your listings generate impressions but few clicks.",
+                            "Unclear product titles, weak main images, or uncompetitive pricing.",
+                            "We refine titles, recommend image improvements, and benchmark competitors."
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your listings attract traffic but generate few sales.",
+                            "Weak product copy, limited A+ Content, or low customer trust.",
+                            "We optimize bullet points and A+ Content and identify pricing and review gaps."
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "services",
+            "type": "amzServices",
+            "enabled": true,
+            "data": {
+                "title": "Amazon SEO Services: What’s Included?",
+                "description": "Our Amazon SEO services include ASIN-level keyword research, competitor analysis, catalog optimization, product listing optimization, and performance tracking to improve organic search visibility, attract high-intent shoppers, and drive sales.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
+                },
+                "cards": [
+                    {
+                        "title": "Amazon Keyword Research Service",
+                        "description": "We identify high-intent keywords by analyzing search volume, purchase intent, and competitor keyword gaps to uncover valuable ranking opportunities.",
+                        "linkText": "Find My Ranking Opportunities",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Account Audit & Catalog Optimization",
+                        "description": "We identify suppressed listings, incorrect browse nodes, missing product attributes, variation errors, and indexing issues that restrict product discoverability.",
+                        "linkText": "Audit My Amazon Store",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon Listing SEO Service",
+                        "description": "We optimize product titles, bullet points, and descriptions with relevant keywords and compelling product benefits to improve search visibility and conversions.",
+                        "linkText": "Optimize My Listings",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Backend Search Term Optimization",
+                        "description": "We optimize backend keywords using relevant synonyms, alternate product names, and spelling variations while complying with Amazon's search term guidelines.",
+                        "linkText": "Improve Product Discoverability",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "AI Shopping Search Optimization",
+                        "description": "We analyze customer reviews and Q&As to optimize product content for conversational queries on Alexa for Shopping, formerly Rufus.",
+                        "linkText": "Optimize for AI Search",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon Rank Tracking & Reporting",
+                        "description": "We track organic keyword positions, impressions, clicks, and conversions, using available Amazon Brand Analytics data to identify performance gaps.",
+                        "linkText": "Track My SEO Performance",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon A+ Content & Visuals",
+                        "description": "We create A+ Content, product infographics, and comparison charts for eligible listings to address buying objections and support conversions.",
+                        "linkText": "Enhance My Product Content",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon SEO & PPC Alignment",
+                        "description": "We analyze advertising search term reports to identify converting keywords, refine organic listings, and align paid and organic strategies.",
+                        "linkText": "Align My PPC & SEO",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "benefits",
+            "type": "amzBenefits",
+            "enabled": true,
+            "data": {
+                "title": "How Our Amazon SEO Company Measures Success",
+                "description": "Our Amazon SEO optimization strategy focuses on six performance factors across the customer journey, from search impressions to purchases, helping improve product discoverability, buyer engagement, and organic sales.",
+                "cards": [
+                    {
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Keyword Relevance",
+                        "description": "Accurate product attributes and relevant keywords help Amazon match your listings with high-intent shopper searches."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Click-Through Rate",
+                        "description": "Optimized product titles, main images, and competitive offers encourage shoppers to click your search results."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "Search Query Performance",
+                        "description": "Query-level impressions, clicks, cart additions, and purchases reveal where your products lose potential Amazon customers."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Conversion Rate",
+                        "description": "Detailed specifications, benefit-driven copy, and informative visuals address purchase objections and help turn visitors into buyers."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Price and Availability",
+                        "description": "Competitive pricing, consistent inventory, and Featured Offer eligibility help reduce purchase barriers and missed sales."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Customer Ratings and Reviews",
+                        "description": "Authentic reviews and strong ratings build product credibility, address buyer concerns, and support purchase decisions."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
                     }
                 ],
-                "formContent": {
-                    "title": "Get a Free Amazon Store Audit!",
-                    "fields": {
-                        "fullName": {
-                            "label": "Full Name",
-                            "placeholder": "Full Name"
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
                         },
-                        "email": {
-                            "label": "Email Address",
-                            "placeholder": "Your Email"
-                        },
-                        "phone": {
-                            "label": "Phone Number",
-                            "placeholder": "(201) 555-0123"
-                        },
-                        "products": {
-                            "label": "Number of Products Listed",
-                            "placeholder": "Please Select",
-                            "options": [
-                                {
-                                    "value": "1-10",
-                                    "label": "1-10"
-                                },
-                                {
-                                    "value": "11-50",
-                                    "label": "11-50"
-                                },
-                                {
-                                    "value": "51-100",
-                                    "label": "51-100"
-                                },
-                                {
-                                    "value": "100+",
-                                    "label": "100+"
-                                }
-                            ]
-                        },
-                        "country": {
-                            "label": "Country"
-                        },
-                        "storeUrl": {
-                            "label": "Website URL/Amazon Store URL",
-                            "placeholder": "Website URL/Amazon Store URL"
-                        },
-                        "budget": {
-                            "label": "Estimated Budget",
-                            "placeholder": "Select Price",
-                            "options": [
-                                {
-                                    "value": "$0 - $500",
-                                    "label": "$0 - $500"
-                                },
-                                {
-                                    "value": "$500 - $1000",
-                                    "label": "$500 - $1000"
-                                },
-                                {
-                                    "value": "$1000 - $5000",
-                                    "label": "$1000 - $5000"
-                                },
-                                {
-                                    "value": "$5000+",
-                                    "label": "$5000+"
-                                }
-                            ]
-                        },
-                        "expectations": {
-                            "label": "What are your expectations from us?",
-                            "placeholder": "Let's break the ice. Write in as much detail as you want."
-                        }
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
                     },
-                    "complimentaryTitle": "Complimentary Audit Includes:",
-                    "complimentaryItems": [
-                        "Keyword Research",
-                        "Growth Potential",
-                        "Expert Recommendations"
-                    ],
-                    "ratings": [
-                        {
-                            "label": "Rated 5/5 stars",
-                            "icon": "/images/service/clutch-review-icon.webp",
-                            "stars": "/images/service/clutch-review-star.webp"
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
                         },
-                        {
-                            "label": "Rated 5/5 stars",
-                            "icon": "/images/service/clutch-review-icon.webp",
-                            "stars": "/images/service/clutch-review-star.webp"
-                        }
-                    ],
-                    "submitText": "SUBMIT"
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
                 }
             }
         },
         {
-            "id": "sert-slider",
-            "type": "sertSlider",
+            "id": "proof",
+            "type": "amzProof",
             "enabled": true,
             "data": {
-                "sliderSettings": {
-                    "delay": 2000
-                },
+                "title": "We don’t promise performance — we prove it.",
                 "slides": [
                     {
-                        "alignCenter": false,
-                        "items": [
-                            {
-                                "type": "text",
-                                "value": "$5M+",
-                                "label": "Revenue Driven"
-                            },
-                            {
-                                "type": "text",
-                                "value": "75+",
-                                "label": "Brands Managed"
-                            },
-                            {
-                                "type": "text",
-                                "value": "3.5M",
-                                "label": "Sessions Generated"
-                            },
-                            {
-                                "type": "text",
-                                "value": "10+",
-                                "label": "Impressions Created"
-                            },
-                            {
-                                "type": "text",
-                                "value": "1M+",
-                                "label": "Product Sold"
-                            }
-                        ]
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
                     },
                     {
-                        "alignCenter": true,
-                        "items": [
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-1.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-2.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-3.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-4.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-5.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            }
-                        ]
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ppc-accordion",
-            "type": "sertPpcAccordion",
-            "enabled": true,
-            "data": {
-                "heading": "Across the board Amazon SEO Services to Dominate The Rankings",
-                "data": [
-                    {
-                        "id": 0,
-                        "title": "Amazon SEO Strategy Development",
-                        "icon": "/website/images/image-showcasing-vibrant-layout-design-with-animation-effects.webp",
-                        "contentTitle": "Strategic SEO Blueprint",
-                        "contentDesc": "Establish a solid foundation for your Amazon presence with our Amazon SEO services. We initiate with an in-depth SERP analysis, competitive benchmarking, and algorithmic trend assessment to construct a tailored SEO blueprint that targets crucial performance metrics. Our Amazon optimization service encompasses comprehensive on-page optimizations, schema markup for enhanced indexing, and continuous refinement of search algorithms. Our Amazon SEO company not only boost your organic search rankings but also increase your digital footprint, driving higher traffic and enhancing conversion opportunities through improved search visibility.",
-                        "image": "/images/amazon-seo-services/seo-strategy-image-for-search-engine-optimization-success.webp"
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
                     },
                     {
-                        "id": 1,
-                        "title": "Amazon Ranking Service",
-                        "icon": "/website/images/image-demonstrating-user-focused-web-design-with-clean-animation-effects.webp",
-                        "contentTitle": "Precision Keyword Mapping",
-                        "contentDesc": "Leverage our advanced keyword research service to capitalize on organic search opportunities. Utilizing proprietary SEO tools and sophisticated data analytics, our amazon SEO experts conduct exhaustive keyword discovery and demand analysis to pinpoint high-leverage keywords integral for organic discovery. Strategic incorporation of these keywords optimizes your listings for Amazon’s A10 algorithm, elevating their position in search results and significantly enhancing organic reach. Our Amazon ranking service hence maximizes your exposure and aligns your products with the search intent of your ideal customer base.",
-                        "image": "/images/amazon-seo-services/seo-2.webp"
-                    },
-                    {
-                        "id": 2,
-                        "title": "Technical SEO Enhancements",
-                        "icon": "/website/images/image-showcasing-smooth-user-interaction-with-advanced-web-animation.webp",
-                        "contentTitle": "Optimize Structural SEO",
-                        "contentDesc": "Optimize your Amazon listings’ technical framework with our technical SEO enhancements service. Focusing on crucial elements such as URL structuring, canonical tags, and XML sitemaps, our dedicated amazon SEO expert ensures that your listings are meticulously aligned with Amazon’s indexing protocols. These enhancements facilitate smoother crawling and indexing by Amazon’s search bots, improving your products' visibility and searchability. Our SEO services for Amazon provide a strong foundation that supports higher organic rankings and drives increased traffic through improved algorithmic relevance.",
-                        "image": "/images/amazon-seo-services/seo-3.webp"
-                    },
-                    {
-                        "id": 3,
-                        "title": "Content Optimization for SEO",
-                        "icon": "/website/images/image-illustrating-creative-layout-and-interactive-web-features.webp",
-                        "contentTitle": "Sharpen Content Dynamics",
-                        "contentDesc": "Refine your product listings with our Amazon content optimization services. We enhance your textual content by integrating strategic keywords with high search volume and optimizing meta descriptions to engage both Amazon’s algorithms and potential buyers. Our dedicated Amazon SEO expert focuses on increasing the semantic richness of your content, utilizing LSI (Latent Semantic Indexing) keywords to boost relevance and engage shoppers effectively. These adjustments ensure that your listings on Amazon are not only more discoverable but also more compelling, leading to higher engagement rates and improved conversion ratios.",
-                        "image": "/images/amazon-seo-services/seo-4.webp"
-                    },
-                    {
-                        "id": 4,
-                        "title": "Backlink and Authority Building",
-                        "icon": "/website/images/enhanced-brand-content-layout-sample.webp",
-                        "contentTitle": "Amplify Link Equity",
-                        "contentDesc": "Enhance the authority of your Amazon storefront with our backlink and authority building service. By cultivating high- quality backlinks from esteemed industry portals and leveraging influencer partnerships, our Amazon SEO specialists amplify your listings’ domain authority and link equity. This strategic link- building initiative not only augments your SEO performance but also enhances referral traffic, which can significantly elevate sales and broaden your online presence. Effective backlink strategies reinforce your marketplace authority, providing a dual benefit of improved rankings and increased direct traffic.",
-                        "image": "/images/amazon-seo-services/seo-5.webp"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ser-call",
-            "type": "serCall",
-            "enabled": true,
-            "data": {
-                "contactOptions": [
-                    {
-                        "icon": "/images/service/SerCallbox-icon-1.svg",
-                        "eyebrow": "Toll Free",
-                        "label": "{{contact.phone.display}}",
-                        "href": "{{contact.phone.href}}"
-                    },
-                    {
-                        "icon": "/images/service/SerCallbox-icon-2.svg",
-                        "eyebrow": "Request",
-                        "label": "Call Back"
-                    },
-                    {
-                        "icon": "/images/service/SerCallbox-icon-3.svg",
-                        "eyebrow": "Start a",
-                        "label": "Live Chat"
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
                     }
                 ],
-                "heading": "Need Amazon SEO services ASAP? We're waiting for your call!",
-                "description": "Whether you need your Amazon SEO optimized from scratch or want to rank higher and drive more traffic, our Amazon SEO experts are behind the desk to start on your project with top priority. Call right away!"
+                "button": {
+                    "text": "Let's Grow on Amazon",
+                    "href": "#contact"
+                }
             }
         },
         {
-            "id": "revenue-calculate",
-            "type": "revenueCalculate",
+            "id": "process",
+            "type": "amzSteps",
             "enabled": true,
             "data": {
-                "titleBefore": "Profitable Amazon SEO Services Starting ",
-                "titleHighlight": "Low As $800",
-                "description": " Dominate the rankings with battle-tested SEO strategies that enhance your organic traffic and conversions. Start today!",
-                "descriptionHighlight": "Unlock your full SEO potential on Amazon. ",
-                "list": [
-                    "SEO Optimized Listings",
-                    "Enhanced Brand Content",
-                    "High Quality Backlinking",
-                    "Keyword Research & Mapping"
+                "title": "Our Five-Step Amazon SEO Optimization Process",
+                "paragraphs": [
+                    "Our Amazon SEO optimization process starts with an assessment of your current keyword rankings, search visibility, and conversion rates.",
+                    "Based on these insights, our Amazon SEO consultants prioritize products with the greatest growth potential, optimize listings for relevant keywords, and refine strategies based on performance data."
                 ],
-                "cardTitle": "Estimated Revenue",
-                "currency": "$",
-                "revenueMultiplier": 4,
-                "sliderIcon": "/images/service/revenue-slider-icon.svg",
-                "buttonText": "GET STARTED WITH",
-                "sliderOptions": [
+                "steps": [
                     {
-                        "investment": 800,
-                        "revenue": 2400
+                        "title": "Audit Your Amazon Product Listings",
+                        "description": "We assess catalog health, keyword coverage, and conversion barriers across your priority ASINs."
                     },
                     {
-                        "investment": 1500,
-                        "revenue": 4000
+                        "title": "Build an ASIN-Level Keyword Strategy",
+                        "description": "We map primary and supporting keywords to individual ASINs based on purchase intent."
                     },
                     {
-                        "investment": 3000,
-                        "revenue": 5600
+                        "title": "Implement and Validate Listing Changes",
+                        "description": "We optimize listing elements, verify published changes, and check indexing for priority keywords."
+                    },
+                    {
+                        "title": "Measure Changes in Listing Performance",
+                        "description": "We compare keyword rankings, search impressions, clicks, and conversions against established performance baselines."
+                    },
+                    {
+                        "title": "Test and Refine Your SEO Strategy",
+                        "description": "We test eligible listing elements and refine content using performance data and search trends."
                     }
                 ]
             }
         },
         {
-            "id": "sert-card",
-            "type": "sertCard",
+            "id": "pricing",
+            "type": "amzPricing",
             "enabled": true,
             "data": {
-                "title": "Amazon SEO Challenges, now Abridged with ease!",
-                "cards": [
+                "title": "Amazon SEO Service Packages and Pricing",
+                "pointsTitle": "Find Your Growth Plan",
+                "points": [
+                    "Products optimized",
+                    "Keywords per product",
+                    "Listing optimization",
+                    "Additional services",
+                    "Account management"
+                ],
+                "plans": [
                     {
-                        "image": {
-                            "src": "/website/images/expanding-ecommerce-to-global-markets.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Expanding ecommerce to global markets"
-                        },
-                        "title": "Maximize Search Visibility",
-                        "description": "Supercharge your product's online footprint. Our Amazon SEO experts implement advanced tactics including keyword density optimization, keyword mapping, meta-tagging, and alt-text enhancements. Our strategic deployment of search engine listing optimization techniques ensure your listings are highly visible, attract a global audience and induce conversions."
-                    },
-                    {
-                        "image": {
-                            "src": "/website/images/scale-when-required-for-business-growth-and-scalability.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Scale when required for business growth and scalability"
-                        },
-                        "title": "Elevate Organic Rankings",
-                        "description": "Dominate Amazon SERPs (Search Engine Result Pages). Utilize the expertise of the best-in-class Amazon SEO agency to incorporate on-page and off-page strategies like backlinking and structured data to bolster your product rankings. By aligning with Amazon’s ranking factors, we ensure your listings gain maximum exposure to potential customers."
-                    },
-                    {
-                        "image": {
-                            "src": "/website/images/navigating-amazon-with-ease-for-effective-seller-strategies.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Navigating Amazon with ease for effective seller strategies"
-                        },
-                        "title": "Improve Conversion Rates",
-                        "description": "Transform browsing into buying through targeted listing optimization. Our Amazon experts apply conversion rate optimization (CRO) strategies, including A/B testing for product descriptions and image placements, to enhance user engagement and persuade potential buyers. Using persuasive SEO content, combined with high-quality visual assets, our SEO agency drives higher conversion rates, boosting your sales volume."
-                    }
-                ]
-            }
-        },
-        {
-            "id": "packages",
-            "type": "sertPackages",
-            "enabled": true,
-            "data": {
-                "title": "Amazon SEO Services Packages Tailored To Your Needs",
-                "packages": [
-                    {
-                        "title": "Standard Package",
+                        "title": "Standard",
                         "price": "$800",
-                        "priceDuration": "/Month",
-                        "oldPrice": "$2,300",
-                        "discountText": "(65% OFF)",
-                        "listTitle": "Up To 5 Products",
+                        "duration": "/month",
+                        "oldPrice": "",
+                        "description": "For sellers seeking an Amazon SEO service to grow visibility.",
                         "features": [
-                            "(Up to 30 Keywords per Product)",
-                            "Product Description & Listing Optimization",
-                            "Campaign Setup",
-                            "Account Management"
+                            "Up to 5 products",
+                            "Up to 30 keywords",
+                            "Descriptions & listings",
+                            "Campaign setup",
+                            "Ongoing account management for your Amazon store"
                         ],
-                        "buttons": [
-                            {
-                                "text": "Send Me A Proposal",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=800&package-type=standard&service=seo"
-                            }
-                        ]
+                        "button": {
+                            "text": "Request a Proposal",
+                            "href": "/get-a-free-quote?amazon=1&price=800&package-type=standard&service=seo"
+                        }
                     },
                     {
-                        "title": "Business Package",
+                        "title": "Business",
                         "price": "$1,500",
-                        "priceDuration": "/Month",
-                        "oldPrice": "$4,300",
-                        "discountText": "(65% OFF)",
-                        "listTitle": "Up To 10 Products",
+                        "duration": "/month",
+                        "oldPrice": "",
+                        "description": "For growing brands expanding organic reach across more product listings.",
                         "features": [
-                            "Keyword Research (Up to 30 Keywords per Product)",
-                            "Product Description & Listing Optimization",
-                            "Image Asset Additions & Optimization",
-                            "Account Management"
+                            "Up to 10 products",
+                            "Up to 30 keywords",
+                            "Descriptions & listings",
+                            "Image additions & optimization",
+                            "Ongoing account management for your Amazon store"
                         ],
-                        "buttons": [
-                            {
-                                "text": "Send Me A Proposal",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=1500&package-type=bussiness&service=seo"
-                            }
+                        "button": {
+                            "text": "Request a Proposal",
+                            "href": "/get-a-free-quote?amazon=1&price=1500&package-type=bussiness&service=seo"
+                        }
+                    },
+                    {
+                        "title": "Enterprise",
+                        "price": "$3,000",
+                        "duration": "/month",
+                        "oldPrice": "",
+                        "description": "For established brands optimizing larger catalogs with enhanced multimedia content.",
+                        "features": [
+                            "Up to 15 products",
+                            "Up to 30 keywords",
+                            "Descriptions & listings",
+                            "Image/video additions & optimization",
+                            "Ongoing account management for your Amazon store"
+                        ],
+                        "button": {
+                            "text": "Request a Proposal",
+                            "href": "/get-a-free-quote?amazon=1&price=3000&package-type=enterprise&service=seo"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Choose Bridgeway Digital as Your Amazon SEO Agency?",
+                "highlight": "Bridgeway Digital",
+                "labelHeading": "What You Get",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Hire",
+                    "Freelancer or VA"
+                ],
+                "rows": [
+                    {
+                        "label": "SEO expertise",
+                        "ours": "Dedicated Amazon SEO expert",
+                        "others": [
+                            "Depends on employee expertise",
+                            "Varies by provider"
                         ]
                     },
                     {
-                        "title": "Enterprise Package",
-                        "price": "$3000",
-                        "priceDuration": "/Month",
-                        "oldPrice": "$8,600",
-                        "discountText": "(65% OFF)",
-                        "listTitle": "Up To 15 Products",
-                        "features": [
-                            "Keyword Research (Up to 30 Keywords per Product)",
-                            "Product Description & Listing Optimization",
-                            "Image/ Video Asset Additions and Optimization",
-                            "Account Management"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Send Me A Proposal",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=3000&package-type=enterprise&service=seo"
-                            }
+                        "label": "Monthly cost",
+                        "ours": "From $800/month",
+                        "others": [
+                            "Salary + software costs",
+                            "Hourly or project fees"
+                        ]
+                    },
+                    {
+                        "label": "Tools and data",
+                        "ours": "Helium 10, Amazon Brand Analytics",
+                        "others": [
+                            "Separately managed subscriptions",
+                            "Depends on service scope"
+                        ]
+                    },
+                    {
+                        "label": "Performance reporting",
+                        "ours": "Rankings, sessions, conversions, sales",
+                        "others": [
+                            "Internally managed reporting",
+                            "Scope-dependent reporting"
+                        ]
+                    },
+                    {
+                        "label": "Contract flexibility",
+                        "ours": "Month-to-month plans",
+                        "others": [
+                            "Employment terms",
+                            "Individual contract terms"
                         ]
                     }
                 ]
             }
         },
         {
-            "id": "sert-cta",
-            "type": "sertCta",
+            "id": "team",
+            "type": "amzTeam",
             "enabled": true,
             "data": {
-                "beforeFirstTag": "With BridgeWayDigital, your SEO services for Amazon get  ",
-                "firstTag": {
-                    "text": "Featured Pack",
-                    "href": "#hero"
+                "title": "Work With Amazon SEO Experts",
+                "description": "Our Amazon SEO experts use marketplace analytics, listing experiments, and competitor intelligence to identify growth opportunities, measure optimization results, and guide your organic sales strategy.",
+                "points": [
+                    "Dedicated Amazon SEO specialists",
+                    "Weekly Strategy Meetings",
+                    "Performance Reporting"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
                 },
-                "betweenFirstSecondTag": " giving you an unfair advantage of 3x returns in ",
-                "secondTag": {
-                    "text": "Comparison",
-                    "href": "#benefits"
-                },
-                "betweenSecondThirdTag": " to our counterparts, all whilst starting at just ",
-                "thirdTag": {
-                    "text": "$800",
-                    "href": "#packages"
-                },
-                "icons": {
-                    "arrowIcon": "/images/service/SertCta-arrow-icon.svg",
-                    "starIcon": "/images/service/ser-star-icon.svg",
-                    "diamondIcon": "/images/service/ser-dimond-icon.svg",
-                    "heartIcon": "/images/service/ser-heart-icon.svg"
-                }
-            }
-        },
-        {
-            "id": "perform-card",
-            "type": "performCard",
-            "enabled": true,
-            "data": {
-                "heading": "Can Your Amazon SEO Outperform Competitors?",
-                "detail": "We're confident it can! With our advanced tactics and data-driven approaches, our SEO services for Amazon help you outrank your competitor’s products, significantly boosting your visibility and sales.",
-                "cardContent": [
+                "cards": [
                     {
-                        "icon": "/website/images/initial-consultation-icon-representing-the-start-of-a-project.webp",
-                        "title": "SEO Audit and Strategy Consultation",
-                        "desc": "Your dedicated Amazon SEO expert begins with a comprehensive SEO audit of your Amazon listings, analyzing current performance, keyword utilization, and alignment with SEO best practices. This detailed evaluation forms the basis for a customized SEO strategy tailored specifically to enhance your competitive edge within your market niche."
+                        "title": "Search Query Performance Analysis",
+                        "description": "We analyze available Amazon Brand Analytics data to identify search terms where competitors capture a greater share of purchases."
                     },
                     {
-                        "icon": "/website/images/market-analysis-icon-showcasing-business-data-insights.webp",
-                        "title": "Competitive and Market Analysis",
-                        "desc": "Utilizing cutting-edge analytical tools, our Amazon SEO agency delves into market dynamics and competitive landscapes. This involves scrutinizing competitor keyword strategies, backlink profiles, and content effectiveness to pinpoint actionable opportunities for your SEO campaign."
+                        "title": "Competitor Keyword Gap Analysis",
+                        "description": "We identify relevant keywords where competing ASINs outperform your listings and prioritize opportunities based on relevance and search demand."
                     },
                     {
-                        "icon": "/website/images/strategic-planning-for-business-growth-and-development.webp",
-                        "title": "SEO Strategy Development",
-                        "desc": "Based on our in-depth analysis, we craft a robust Amazon SEO strategy focused on long-term success. This includes optimizing your listings for Amazon’s A10 algorithm with targeted keyword optimization, strategic meta-data enhancements, and structured data implementation to improve product discoverability and relevance."
+                        "title": "Organic and Paid Sales Analysis",
+                        "description": "We assess advertising-attributed sales alongside overall performance to identify opportunities for organic growth and improved advertising efficiency."
                     },
                     {
-                        "icon": "/website/images/brand-registry-representing-amazon-brand-protection.webp",
-                        "title": "Implementation of SEO Enhancements",
-                        "desc": "Our Amazon SEO experts meticulously implement the developed SEO strategies, applying on-page and off-page optimizations to your Amazon product listings. This includes refining product titles, enhancing descriptions with SEO-rich content, and optimizing backend search terms to maximize organic search potential."
+                        "title": "ASIN-Level Optimization Planning",
+                        "description": "We prioritize products based on revenue potential, keyword opportunities, conversion gaps, and the resources required for optimization."
                     },
                     {
-                        "icon": "/website/images/a-content-showcasing-enhanced-product-pages.webp",
-                        "title": "Continuous SEO Performance Monitoring",
-                        "desc": "Our Amazon SEO experts then monitor the performance of your SEO-enhanced listings continuously, using advanced tracking tools to measure improvements and adapt strategies as needed. This ongoing optimization ensures your listings remain competitive and adapt to changes in Amazon’s search algorithms and market trends."
+                        "title": "Seasonal Keyword Monitoring",
+                        "description": "We monitor changes in search demand to identify emerging keyword opportunities and prepare listings for seasonal buying periods."
                     },
                     {
-                        "icon": "/website/images/product-launch-symbolizing-product-introduction.webp",
-                        "title": "SEO Performance Review and Reporting",
-                        "desc": "When working with the best Amazon SEO agency, you will receive detailed reports outlining the performance and progress of SEO efforts. These reports provide transparency and deliver insights that help refine ongoing strategies and forecast future adjustments, ensuring sustained improvement and ROI from your Amazon SEO initiatives."
+                        "title": "Listing Compliance and Quality Control",
+                        "description": "We review product titles, backend search terms, and catalog attributes for accuracy and compliance with Amazon’s listing requirements."
+                    },
+                    {
+                        "title": "Product Listing A/B Testing",
+                        "description": "We use Amazon’s Manage Your Experiments tool on eligible ASINs to evaluate content variations and identify better-performing listing elements."
+                    },
+                    {
+                        "title": "Monthly Optimization Roadmap",
+                        "description": "Our Amazon SEO consulting provides prioritized recommendations, completed optimization summaries, upcoming activities, and measurable growth objectives based on performance data."
                     }
                 ]
             }
         },
         {
-            "id": "sert-cta-two",
-            "type": "sertCtaTwo",
+            "id": "audience",
+            "type": "amzAudience",
             "enabled": true,
             "data": {
-                "title": "Dominate Organic Search Results on Amazon by Spending as low as $800!",
-                "button": {
-                    "url": "/get-a-free-quote?amazon=1&service=seo",
-                    "text": "Let’s Start"
-                },
-                "bgImg": {
-                    "src": "/images/service/SertCtaTwo-bg.webp",
-                    "alt": "sertCtaTwo-bg"
-                }
-            }
-        },
-        {
-            "id": "sert-content",
-            "type": "sertContent",
-            "enabled": true,
-            "data": {
-                "heading": "Feature-Packed Amazon SEO Services To Transform Business Potential Into Real Gains!",
-                "secContent": [
-                    {
-                        "title": "Amazon Ranking Service Optimization",
-                        "textOne": "Unlocking Keyword Potential",
-                        "color": "#F33B3E",
-                        "textTwo": "Unlock the full potential of your Amazon listings with our Amazon ranking service optimization. We employ sophisticated tools to conduct deep keyword research, identifying high-traffic and high-conversion keywords tailored to your products and market niche. Our Amazon SEO experts strategically embed these keywords throughout your product titles, descriptions, and backend search terms, ensuring optimal visibility and relevance to Amazon's search queries. As the leading Amazon SEO agency, our approach includes long-tail keyword strategies that capture niche markets and reduce competition, enhancing your listings' organic reach. Continuous keyword performance monitoring and agile adjustments ensure that your SEO strategy remains effective amidst changing market trends and algorithm updates. With our expert keyword optimization, your products will not only rank higher but also attract more qualified traffic, significantly boosting your sales potential on Amazon.",
-                        "imgSrc": "/website/images/image-featuring-professional-layout-and-creative-web-design.webp"
-                    },
-                    {
-                        "title": "A10 Algorithm Mastery",
-                        "textOne": "Mastering A10, Leveraging Rankings",
-                        "color": "#FFB703",
-                        "textTwo": "Gain a competitive edge with our A10 Algorithm Mastery, designed to decode and leverage Amazon’s latest ranking algorithm for your benefit. Our team of Amazon SEO experts stays at the forefront of Amazon’s SEO developments, adapting swiftly to changes in ranking factors such as click-through rates, conversion rates, and customer satisfaction metrics. As the leading provider of Amazon SEO services, we optimize your listings to perform optimally under the A10 algorithm's unique preferences, focusing on enhancing user experience and product relevance. Our SEO services for Amazon align your listings with these core algorithmic components, ensuring higher rankings and increased visibility on Amazon. Additionally, our team of SEO experts make strategic adjustments with the aim to improve your product's perceived value and customer retention rates, directly contributing to sustained sales success and top SERP placements.",
-                        "imgSrc": "/website/images/image-showcasing-web-design-with-interactive-animated-key-transitions.webp"
-                    },
-                    {
-                        "title": "Semantic SEO Enhancement",
-                        "textOne": "Contextual Relevance Unlocked",
-                        "color": "#FF763A",
-                        "textTwo": "Elevate your listings' searchability with our Semantic SEO Enhancement services. Our SEO services for Amazon go beyond basic keywords to implement semantic search principles that align with how customers naturally search for products on Amazon. By analyzing user intent and contextual relevance, pir Amazon SEO experts refine your listings to answer potential customer queries more effectively. This involves optimizing content to include related terms, synonyms, and thematic keywords that Amazon's search algorithm uses to determine relevancy. As leading Amazon SEO consultants, we provide comprehensive semantic optimization helping your products appear in a broader array of search results, improving visibility and capturing a wider audience. This method not only improves organic search performance but also enhances user engagement by matching the contextual nuances of shopper inquiries, leading to higher conversion rates.",
-                        "imgSrc": "/website/images/semantic-seo-enhancement-for-better-search-engine-rankings.webp"
-                    },
-                    {
-                        "title": "SEO Performance Tracking",
-                        "textOne": "Track, Analyze, Optimize",
-                        "color": "#626BFF",
-                        "textTwo": "Stay ahead of the competition with our SEO Performance Tracking service. Our Amazon SEO services include state-of-the-art analytics tools, which we use to continuously monitor your listings' performance across key metrics such as SERP rankings, organic traffic, and keyword effectiveness. This real-time data allows us to make informed, strategic decisions that keep your listings optimized for Amazon's dynamic search environment. Our performance tracking covers a comprehensive spectrum from initial visibility to conversion analysis, providing a holistic view of your SEO efforts' effectiveness. By identifying trends and pinpointing areas for improvement, our ongoing optimization ensures your listings remain adaptable and competitive, maximizing ROI and securing a dominant online presence.",
-                        "imgSrc": "/website/images/seo-performance-tracking-for-website-optimization.webp"
-                    },
-                    {
-                        "title": "Amazon SERP Feature Targeting",
-                        "textOne": "Feature-Rich Listing Strategies",
-                        "color": "#00A6F6",
-                        "textTwo": "Leverage our Amazon SERP feature targeting to enhance your product listings’ prominence and attractiveness. Our Amazon SEO company specializes in optimizing your listings to qualify for Amazon's coveted SERP features like \"Amazon’s Choice\" and \"Best Seller\" badges. By tailoring your SEO tactics to meet the specific criteria of these features—such as optimized pricing strategies, stellar customer feedback, and high conversion rates—our Amazon SEO services focus to enhance your products' appeal and trustworthiness. Our strategic focus not only elevates your listings in search results but also instils buyer confidence, significantly increasing click-through and conversion rates. This targeted approach ensures that your products stand out in Amazon's vast marketplace, driving increased sales and enhancing brand recognition.",
-                        "imgSrc": "/website/images/image-illustrating-smooth-animation-effects-for-modern-web-design.webp"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-ticker",
-            "type": "sertTicker",
-            "enabled": true,
-            "data": {
-                "heading": "Boost Your Rankings With The Top-Tier Amazon SEO Consultant Agency",
-                "description": "Partner with BridgeWayDigital for tailored Amazon SEO services and witness substantial Year on Year (YoY) and Month on Month (MoM) improvements in your search rankings and overall market performance. Elevate your organic visibility, engage more effectively with potential buyers, and significantly enhance your conversion rates—your journey to SEO mastery on Amazon begins here!",
-                "tabContent": [
-                    {
-                        "title": 200,
-                        "sign": "+",
-                        "unit": "%",
-                        "text": "Increase in Revenue YoY"
-                    },
-                    {
-                        "title": 50,
-                        "sign": "+",
-                        "unit": "%",
-                        "text": "Decrease in ACoS MoM"
-                    },
-                    {
-                        "title": 90,
-                        "sign": "+",
-                        "unit": "%",
-                        "text": "Increase in Conversions YoY"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "made-the-choice",
-            "type": "madeTheChoice",
-            "enabled": true,
-            "data": {
-                "MainTitle": "Leading Amazon Brands That Made The Choice You’re Still Thinking About",
-                "headingclass": "sub-heading-two sub-heading-two-width",
-                "MadeTheChoiceData": [
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-1.webp",
-                        "textone": ">1.3M",
-                        "texttwo": "Views"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-2.webp",
-                        "textone": "3X",
-                        "texttwo": "Faster Time to Launch"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-3.webp",
-                        "textone": "27%",
-                        "texttwo": "Traffic Increases"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-4.webp",
-                        "textone": "4X",
-                        "texttwo": "Faster Speed to Market"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-ppc-accordion",
-            "type": "sertPpcAccordion",
-            "enabled": true,
-            "data": {
-                "heading": "What YOU get with BridgeWayDigital’s Amazon Product SEO Services",
-                "data": [
-                    {
-                        "id": 0,
-                        "title": "Unfair Advantage",
-                        "icon": "/images/service/amazon-accordion-icon.svg",
-                        "contentTitle": "Elevate Your SEO Dominance",
-                        "contentDesc": "Leverage cutting-edge SEO methodologies and data-driven insights to surpass your competitors. Experience the transformative power of meticulously optimized SEO that boosts your product's SERP rankings and significantly enhances organic traffic. Elevate your market position with strategies that not only increase visibility but also drive effective conversions, directly benefiting your bottom line.",
-                        "image": "/images/amazon-seo-services/reduced-operational-stress-for-business-efficiency-solutions.webp"
-                    },
-                    {
-                        "id": 1,
-                        "title": "Personalized Support",
-                        "icon": "/images/service/amazon-accordion-icon-2.svg",
-                        "contentTitle": "Custom SEO Solutions Crafted for You",
-                        "contentDesc": "Your SEO campaign is uniquely tailored, aligning precisely with your business goals. Benefit from customized strategies developed exclusively for your brand, ensuring each product performs optimally in Amazon's search ecosystem. Our personalized approach ensures your efforts resonate perfectly with your target audience, maximizing impact and engagement.",
-                        "image": "/images/amazon-seo-services/Unfair Adv.webp"
-                    },
-                    {
-                        "id": 2,
-                        "title": "Reduced Operational Stress",
-                        "icon": "/images/service/amazon-accordion-icon-3.svg",
-                        "contentTitle": "Streamline Your SEO Efforts",
-                        "contentDesc": "Entrust us with the complexities of Amazon SEO. From comprehensive keyword analysis to strategic link building and authoritative content creation, we manage all facets of your SEO. Free yourself from the operational complexities and focus on what you do best—growing your business.",
-                        "image": "/images/amazon-seo-services/Personalized Support.webp"
-                    },
-                    {
-                        "id": 3,
-                        "title": "More On Hand Time",
-                        "icon": "/images/service/amazon-accordion-icon-4.svg",
-                        "contentTitle": "Reclaim Your Valuable Time",
-                        "contentDesc": "Regain precious hours as our experts proficiently manage and enhance your Amazon SEO. Use this additional time to scale your business, explore new market opportunities, or strengthen other key business functions. With your SEO in expert hands, you can rest assured of continual optimization and top-tier performance.",
-                        "image": "/images/amazon-seo-services/Mpre on Hand Time copy.webp"
-                    },
-                    {
-                        "id": 4,
-                        "title": "Expert Guidance",
-                        "icon": "/images/service/amazon-accordion-icon.svg",
-                        "contentTitle": "Master Amazon SEO with Expert Help",
-                        "contentDesc": "Gain an edge with our seasoned SEO team guiding your Amazon strategy. Every strategy refinement and tactical deployment is thoughtfully designed to boost your visibility and shopper engagement. With our expert guidance, watch your sales rise and experience a substantial uplift in your ROI",
-                        "image": "/images/amazon-seo-services/Expert Guidance.webp"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "benifits",
-            "type": "benefits",
-            "enabled": true,
-            "data": {
-                "title": "Unlock The BridgeWayDigital Advantage with 3x Amazon SEO Services Returns Compared To Other Options",
+                "title": "Who Our Amazon Seller SEO Services Target",
+                "description": "Our Amazon SEO services are for sellers, brands, manufacturers, and agencies across different marketplaces, product categories, and account types. We tailor our strategies to your business model and growth objectives.",
                 "cards": [
                     {
                         "image": {
-                            "src": "/website/images/bwd-logo-black-design-for-brand-identification.svg",
-                            "width": 180,
-                            "height": 29,
-                            "alt": "BWD logo black design for brand identification"
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
                         },
-                        "list": [
-                            "Targeted SEO Strategies Using Advanced Amazon Insights",
-                            "Cost-Effective SEO Resource Management",
-                            "In-Depth Analytics for Precision SEO Adjustments",
-                            "Personalized SEO Services with a Dedicated Specialist"
-                        ]
+                        "title": "Amazon Sellers and Agencies",
+                        "description": "We help private label sellers, established brands, manufacturers, and agencies improve organic product visibility and grow sales.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "In-House Marketing",
-                        "list": [
-                            "May lack the depth of SEO tools and expertise required to leverage Amazon's complex algorithms fully.",
-                            "Significant expenses related to hiring, training, and equipping an SEO team with specialized knowledge and tools.",
-                            "Basic SEO monitoring might overlook essential data, leading to suboptimal performance and missed optimization opportunities.",
-                            "Limited access to SEO professionals with specific Amazon platform expertise could hinder timely and effective strategy implementation."
-                        ]
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "Amazon Marketplace Optimization",
+                        "description": "We tailor our Amazon marketplace optimization strategies to regional search behavior, language, competition, and local marketplace requirements.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "Typical Marketing Agency",
-                        "list": [
-                            "Often applies generic SEO tactics that do not account for Amazon's unique search dynamics, potentially limiting effectiveness.",
-                            "Likely to incur additional costs for ongoing SEO adjustments and scalability of strategies to meet market demands.",
-                            "Generic analytics services that may not provide the detailed insights needed for custom Amazon SEO strategy development.",
-                            "Divided attention among various clients can dilute the quality and responsiveness of the SEO services provided."
-                        ]
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "Sellers Across Product Categories",
+                        "description": "We adapt keyword strategies and listing content to your product category, shopper buying behavior, and category-specific requirements.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "Amazon Seller Central Accounts",
+                        "description": "We support Seller Central account holders using available Brand Registry tools and Amazon Brand Analytics data to guide optimization.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
                     }
                 ]
             }
         },
         {
-            "id": "table",
-            "type": "serTable",
+            "id": "audit",
+            "type": "amzAudit",
             "enabled": true,
             "data": {
-                "heading": "Amazon SEO Service Package Deliverables",
-                "description": "A transparent overview of all the deliverables in our Amazon SEO Service. Choose from options specifically tailored to meet your unique Amazon SEO needs within your allocated budget and products.",
-                "tableData": {
-                    "columns": [
-                        "Basic Package",
-                        "Advanced Package",
-                        "Premium Package"
-                    ],
-                    "features": [
-                        {
-                            "title": "Products",
-                            "values": [
-                                "text:Up to 5",
-                                "text:Up to 10",
-                                "text:Up to 15"
-                            ]
-                        },
-                        {
-                            "title": "Dedicated Amazon Marketing Specialist",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Marketing Specialist",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Initial Product Evaluation",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Comprehensive Product Analysis Documentation",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Competitive Product Pricing Assessment",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "User Engagement Analysis for Products",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Keyword Research for Individual Products",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Product Listing Keyword Mapping and Enhancement",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "LSI Optimization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Optimization of Product Titles",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Creation of Initial Product Descriptions",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Optimization of Key Product Attributes",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Fine-Tuning Product Categorization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Product Review Evaluation",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Incorporation of Client-Supplied Videos",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Integration of Client-Supplied Images",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Initial Photo Editing",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Launch of Campaign Development & Strategy",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Enhancement of Existing Product Listings",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Management of Amazon Cases",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Initial Inventory and Backend Analysis",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Guidance and Integration for New Product Launches",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Monitoring of In-Stock Rates",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Tracking Perfect Order Percentage",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Oversight of Inventory Planning for Amazon",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Recommendations for Global Marketplace Expansion",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Continuous Product Optimization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Quarterly Updates to Earned Media Content",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Quarterly Competitor Analysis",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Monthly Price Monitoring",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Monthly Sales Monitoring",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Monthly Reporting for Amazon",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Weekly Consultation Call",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Progressive Monthly Management Fee",
-                            "values": [
-                                "text:$800/Month",
-                                "text:$1,500/Month",
-                                "text:$3,000/Month"
-                            ]
-                        }
-                    ],
-                    "title": "Features"
-                },
-                "staticRowData": {
-                    "title": "Connect With An Amazon Expert",
-                    "phone": {
-                        "text": "{{contact.phone.display}}",
-                        "link": "{{contact.phone.href}}"
-                    },
-                    "values": [
-                        {
-                            "link": "/get-a-free-quote?amazon=1&price=800&package-type=standard&service=seo",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote?amazon=1&price=1500&package-type=bussiness&service=seo",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote?amazon=1&price=3000&package-type=enterprise&service=seo",
-                            "text": "GET STARTED"
-                        }
-                    ]
-                },
-                "scrollHint": "👉 Swipe to view more"
-            }
-        },
-        {
-            "id": "sert-cta-three",
-            "type": "sertCtaThree",
-            "enabled": true,
-            "data": {
-                "title": "Can’t Decide Where to Start?",
-                "textBefore": "Get Your ",
-                "textHighlight": " Free Amazon Store Audit",
-                "textAfter": " and see immediate business potential",
-                "button": {
-                    "text": "GET YOUR FREE AUDIT",
-                    "href": "/get-a-free-quote?amazon=1&service=seo"
-                }
-            }
-        },
-        {
-            "id": "development-cost",
-            "type": "developmentCost",
-            "enabled": true,
-            "data": {
-                "MainTitle": "How We Use Amazon SEO to Increase Store Sales?",
-                "desc": "Unlock the full potential of your Amazon store with our strategic Amazon SEO services. At BridgeWay Digital, we specialize in leveraging precise, data-driven SEO techniques to significantly enhance your product visibility and sales performance. By optimizing your listings from the ground up, we ensure that your products not only attract but also engage and convert potential buyers, boosting your bottom line on the world’s largest e-commerce platform.",
-                "tabs": [
+                "title": "Get a Free Audit with Our Amazon SEO Consultant",
+                "description": "At Bridgeway Digital, we start by understanding your Amazon business, identifying performance gaps, and determining where our SEO services can deliver the most value.",
+                "groups": [
                     {
-                        "title": "   Optimize SERP Performance",
-                        "eventKey": "tab1"
+                        "title": "Step 1: Discovery and Performance Assessment",
+                        "description": "We assess your existing Amazon listings to understand your challenges and uncover growth opportunities.",
+                        "redCrosses": false,
+                        "items": [
+                            "ASIN-level keyword gap and indexing assessment",
+                            "Product listing quality and catalog health review",
+                            "Competitor keyword rankings and search visibility comparison",
+                            "Search funnel analysis across impressions, clicks, and purchases",
+                            "Assessment of your business goals and growth potential"
+                        ]
                     },
                     {
-                        "title": "   Amplify CTR Optimization",
-                        "eventKey": "tab2"
-                    },
-                    {
-                        "title": "   Streamline Conversion Pathways",
-                        "eventKey": "tab3"
-                    },
-                    {
-                        "title": "   Targeted Keyword Deployment",
-                        "eventKey": "tab4"
-                    },
-                    {
-                        "title": "   Refine SEO Content Tactics",
-                        "eventKey": "tab5"
-                    },
-                    {
-                        "title": "   Enhance User Interaction",
-                        "eventKey": "tab6"
+                        "title": "Step 2: Building Your Amazon SEO Strategy",
+                        "description": "Based on our findings, we develop an optimization roadmap tailored to your business.",
+                        "redCrosses": false,
+                        "items": [
+                            "Prioritize ASINs with the greatest growth potential",
+                            "Identify keyword and listing optimization opportunities",
+                            "Recommend improvements based on potential impact and effort",
+                            "Establish measurable performance goals and optimization priorities"
+                        ]
                     }
                 ],
-                "tabContent": [
-                    {
-                        "title": "Optimize SERP Performance",
-                        "para": "Mastering Organic Rankings",
-                        "ImgSrc": "/images/service/web-hosting-img.webp"
-                    },
-                    {
-                        "title": "Amplify CTR Optimization",
-                        "para": "Strategies for Engagement",
-                        "ImgSrc": "/images/service/ctr-optimization-img.webp"
-                    },
-                    {
-                        "title": "Streamline Conversion Pathways",
-                        "para": "Efficient Buyer Conversion",
-                        "ImgSrc": "/images/service/cross-browser-img.webp"
-                    },
-                    {
-                        "title": "Targeted Keyword Deployment",
-                        "para": "Precision in Search Queries",
-                        "ImgSrc": "/images/service/cms-integration-img.webp"
-                    },
-                    {
-                        "title": "Refine SEO Content Tactics",
-                        "para": "Creating Narratives That Sell",
-                        "ImgSrc": "/images/service/responsive-design-img.webp"
-                    },
-                    {
-                        "title": "Enhance User Interaction",
-                        "para": "Optimizing User Experience",
-                        "ImgSrc": "/images/service/user-interaction-img.webp"
-                    }
-                ],
-                "btnLink": "get-a-free-quote?amazon=1&service=seo",
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
                 "button": {
-                    "href": "/get-a-free-quote",
-                    "text": "GET YOUR FREE AUDIT →"
+                    "text": "",
+                    "href": ""
                 }
             }
         },
         {
             "id": "faq",
-            "type": "serFaq",
+            "type": "amzFaq",
             "enabled": true,
             "data": {
-                "MainTitle": "Frequently Asked Questions",
-                "faqData": [
+                "title": "Frequently Asked Questions",
+                "description": "Get answers to common questions about Amazon SEO services, monthly pricing, ranking timelines, optimization strategies, and how we manage your account.",
+                "items": [
                     {
-                        "question": "What is Amazon SEO?",
-                        "answer": "Amazon SEO (Search Engine Optimization) involves optimizing product listings to rank higher in Amazon's search results. This process includes refining product titles, descriptions, keywords, and images to improve visibility and attract more buyers."
+                        "question": "What are Amazon SEO services?",
+                        "answer": "Amazon SEO services help sellers improve organic product rankings, search visibility, and sales on Amazon. They include keyword research, competitor analysis, product listing optimization, backend search term optimization, and ongoing performance tracking."
                     },
                     {
-                        "question": "What is the difference between Amazon SEO and PPC?",
-                        "answer": "Amazon SEO focuses on optimizing listings to earn organic search rankings, while PPC (Pay-Per-Click) involves paying for advertising spots to enhance visibility. SEO generally requires more time to see results but is cost-effective long-term, whereas PPC offers immediate visibility but at a cost."
+                        "question": "How much do Amazon SEO services cost?",
+                        "answer": "Bridgeway Digital offers Amazon SEO services starting at $800 per month for five products, $1,500 for ten products, and $3,000 for fifteen products. Each package supports up to 30 keywords per product."
                     },
                     {
-                        "question": "What are SEO Keywords on Amazon?",
-                        "answer": "SEO keywords on Amazon are specific words or phrases that shoppers use to search for products. Including relevant keywords in your product listings helps improve their visibility, making it easier for potential customers to find your products through search."
+                        "question": "How Long Does Amazon SEO Optimization take?",
+                        "answer": "Amazon SEO may show initial ranking improvements within several weeks, while sustained organic sales growth can take several months. Timelines depend on keyword competition, product demand, listing quality, pricing, and existing sales performance."
                     },
                     {
-                        "question": "What is A+ content in Amazon SEO?",
-                        "answer": "A+ content in Amazon SEO refers to enhanced product descriptions that include rich text, images, and comparison charts to help sellers showcase their products' benefits. This premium content feature allows for more detailed, visually appealing information, which can improve conversion rates and enhance brand storytelling."
+                        "question": "Do reviews affect Amazon rankings?",
+                        "answer": "Customer reviews can indirectly influence Amazon rankings by affecting buyer confidence, conversion rates, and sales performance. However, Amazon does not publicly disclose whether reviews are a direct ranking factor or their exact weighting."
                     },
                     {
-                        "question": "What is Amazon SEO Algorithm?",
-                        "answer": "The Amazon SEO algorithm, often referred to as the A9 algorithm, is the system that determines the ranking of products within Amazon's search results. It analyzes factors such as relevance to search queries, customer satisfaction, price, and sales velocity to rank products."
+                        "question": "What are backend search terms?",
+                        "answer": "Backend search terms are keywords entered in Seller Central that remain invisible to shoppers. They help Amazon discover relevant search associations through synonyms, alternative product names, and related terms not included in visible listing content."
                     },
                     {
-                        "question": "Is Amazon A10 Algorithm for SEO?",
-                        "answer": "Yes, the Amazon A10 algorithm is the latest update to Amazon's ranking mechanism. While Amazon has not officially titled it \"A10,\" this term is used by marketers to describe changes that focus more on customer behavior, including clicks and conversion rates, alongside traditional factors like keywords."
+                        "question": "Does A+ Content help with Amazon rankings?",
+                        "answer": "A+ Content primarily improves conversion potential by presenting detailed product information, enhanced visuals, and comparison charts. Although its direct ranking impact is unconfirmed, improved purchase decisions and sales performance may indirectly support organic rankings."
                     },
                     {
-                        "question": "How to rank in the USA using Amazon SEO?",
-                        "answer": "To rank effectively in the USA using Amazon SEO, focus on optimizing your product listings with relevant keywords, high-quality images, and detailed, engaging product descriptions. Encourage positive customer reviews, maintain competitive pricing, and ensure your inventory levels are sufficient to meet demand. Continuously analyze performance data and adapt your strategy to align with consumer trends and preferences."
+                        "question": "Should I run Amazon SEO and PPC together?",
+                        "answer": "Yes. Amazon SEO improves organic search visibility and supports long-term sales growth, while PPC provides immediate paid exposure. Combining both strategies helps identify high-converting keywords, strengthen listing performance, and reduce reliance on paid advertising over time."
+                    },
+                    {
+                        "question": "How do you optimize for Alexa for Shopping, formerly Rufus?",
+                        "answer": "We analyze customer reviews, product Q&As, and conversational search queries to identify common buying questions. We then optimize product titles, bullet points, descriptions, and attributes to support relevant AI-generated product recommendations."
+                    },
+                    {
+                        "question": "How do you access my Seller Central account?",
+                        "answer": "We request access through Amazon Seller Central’s Authorized Partners feature, using only the permissions needed for listing optimization and reporting. You retain account ownership and control without sharing your primary login credentials."
+                    },
+                    {
+                        "question": "Do You Offer Amazon Seller SEO Services for New Businesses?",
+                        "answer": "Yes. We help new Amazon sellers establish an SEO foundation through competitor research, product-specific keyword mapping, and listing optimization. We establish performance baselines to measure progress and refine strategies as your catalog grows."
                     }
                 ]
             }
         },
         {
-            "id": "table-of-content",
-            "type": "tableOfContent",
+            "id": "contact",
+            "type": "amzContact",
             "enabled": true,
             "data": {
-                "content": [
-                    {
-                        "className": "box-text-1",
-                        "text": "Boost Your Amazon Store Revenue with Advanced SEO Techniques"
+                "title": "Speak With an Amazon SEO Consultant",
+                "description": "Tell us about your Amazon business and growth goals. We'll recommend an SEO strategy tailored to your products and budget.",
+                "service": "Amazon SEO Services",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
                     },
-                    {
-                        "className": "box-text-2",
-                        "text": "Elevate your store's performance with our expert Amazon SEO services, designed to deeply penetrate Amazon's competitive market. By finely tuning your product titles, descriptions, and meta tags with highly targeted keywords, we optimize your visibility across search results. Our team employs a rigorous SEO strategy that includes thorough keyword research, strategic placement, and optimization of backend search terms to improve organic reach and buyer interaction. With continuous adjustments based on evolving market trends and algorithm updates, we ensure your listings maintain top rankings, driving increased traffic and conversions."
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
                     },
-                    {
-                        "className": "box-text-3",
-                        "text": "Choose BridgeWay Digital as Your Strategic Amazon SEO Partner"
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
                     },
-                    {
-                        "className": "box-text-2",
-                        "text": "At BridgeWay Digital, we don’t just optimize; we transform your Amazon presence. Our approach goes beyond traditional SEO by integrating user behavior analytics and competitive landscape analysis to craft strategies that position you ahead of the competition. Our commitment to excellence ensures not only improved visibility but also significant gains in revenue and customer engagement, culminating in a strong ROI."
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
                     },
-                    {
-                        "className": "box-text-5",
-                        "beforePhone": "Call us at ",
-                        "phone": "{{contact.phone.display}}",
-                        "phoneHref": "{{contact.phone.href}}",
-                        "betweenText": " or email us at ",
-                        "email": "{{contact.email}}",
-                        "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWay Digital advantage in Amazon Listing Optimization today!"
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
+                    },
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
                     }
-                ],
-                "toc": {
-                    "title": "Table of Contents",
-                    "arrowIcon": "/images/service/black-arrow.svg",
-                    "links": [
-                        {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
-                        },
-                        {
-                            "text": "Types of Amazon SEO Services",
-                            "href": "#ppc-accordion"
-                        },
-                        {
-                            "text": "Amazon SEO Challenges Abridged!",
-                            "href": "#sert-card"
-                        },
-                        {
-                            "text": "Can Your Amazon Store Perform Better?",
-                            "href": "#perform-card"
-                        },
-                        {
-                            "text": "Amazon SEO Pricing",
-                            "href": "#packages"
-                        },
-                        {
-                            "text": "Amazon SEO Services Comparison",
-                            "href": "#benifits"
-                        },
-                        {
-                            "text": "Amazon SEO Services Packages & Deliverables",
-                            "href": "#table"
-                        },
-                        {
-                            "text": "Amazon SEO FAQs",
-                            "href": "#faq"
-                        }
-                    ]
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
                 }
             }
         }

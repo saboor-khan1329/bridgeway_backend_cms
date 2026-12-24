@@ -38,25 +38,25 @@
             "enabled": true,
             "data": {
                 "heading": "E-Commerce Web Development — Optimized Online Stores For Growth!",
-                "description": "Launch better stores with expert e-commerce development. A performance-driven e-commerce agency for scalable, user-focused digital shopping experiences.",
+                "description": "Boost your online business with cutting-edge e-commerce development solutions. Turn your aspirations into success—boost growth and visibility today.",
                 "btn": {
                     "text": "Get Your Free Quote"
                 },
                 "services": [
                     {
-                        "value": "3.1x",
-                        "label": "Increase in Global Search Visibility",
+                        "value": "4x",
+                        "label": "Sales Growth",
+                        "average": "2.5x"
+                    },
+                    {
+                        "value": "3.7x",
+                        "label": "User Satisfaction Increase",
                         "average": "1.9x"
                     },
                     {
-                        "value": "2.6x",
-                        "label": "Growth in International Traffic",
-                        "average": "1.5x"
-                    },
-                    {
-                        "value": "4.3x",
-                        "label": "Improvement in Global Engagement",
-                        "average": "2.1x"
+                        "value": "5.1x",
+                        "label": "Conversion Rate Improvement",
+                        "average": "2.8x"
                     }
                 ],
                 "form": {
@@ -94,7 +94,7 @@
                             "label": "Rated 4.9/5 stars on Clutch"
                         }
                     ],
-                    "averageLabel": "Industry average"
+                    "averageLabel": "Industry Average"
                 }
             }
         },
@@ -107,28 +107,28 @@
                 "highlight": "500",
                 "logos": [
                     {
-                        "ImgSrc": "/images/service/ser-logo-1.svg",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/havas-logo-for-digital-marketing-services.webp",
+                        "alt": "Havas logo for digital marketing services"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-2.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/decathlon-logo-for-sports-and-retail-brand.webp",
+                        "alt": "Decathlon logo for sports and retail brand"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-3.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/ogilvy-logo-for-marketing-and-advertising.webp",
+                        "alt": "Ogilvy logo for marketing and advertising"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-4.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/mccann-logo-for-advertising-solutions.webp",
+                        "alt": "McCann logo for advertising solutions"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-5.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/citadines-logo-for-hospitality-industry.webp",
+                        "alt": "Citadines logo for hospitality industry"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-6.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/isobar-logo-for-digital-transformation.webp",
+                        "alt": "Isobar logo for digital transformation"
                     }
                 ]
             }
@@ -140,39 +140,39 @@
             "data": {
                 "MainTitle": "Lead Your Market With Expert E-Commerce Web Development Services",
                 "desc": "At BridgeWay Digital, our E-Commerce websites development services are designed to create reliable and attractive online stores that help increase your sales and keep your customers happy. We use the best technology and strategies to build websites that not only look good but also work well, helping your business stay ahead of the competition, always!",
-                "btnText": "SEND ME A PROPOSAL ➜",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/website/images/web-development-services-icon-for-digital-strategy.webp",
+                        "title": "Multi-Store E-Commerce Development",
+                        "desc": "We develop scalable platforms that allow you to manage multiple online stores from one centralized dashboard. Our solution ensures seamless integration across various markets, languages, and currencies, enabling you to serve diverse customer bases effectively. The unified admin interface streamlines inventory, order, and customer management."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/website/images/digital-marketing-services-icon.webp",
+                        "title": "E-Commerce CMS Development",
+                        "desc": "We build customizable content management systems (CMS) tailored to meet your business requirements, featuring user-friendly interfaces and robust functionalities. Our development ensures seamless integration, giving you comprehensive control over content, products, and the user experience. This service includes intuitive dashboards, easy content editing, and a scalable architecture."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/seo-services-icon-for-optimized-search-engine-performance.webp",
+                        "title": "E-Commerce Site Performance Optimization",
+                        "desc": "We analyze and optimize key aspects, including load times, server response, and user experience, to ensure superior performance. Our experts implement advanced techniques such as image compression, code minification, and CDN integration to enhance site speed and reliability."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/video-animation-services-icon-for-content-creation.webp",
+                        "title": "Inventory and Warehouse Management Integration",
+                        "desc": "Our service integrates inventory systems with your e-commerce platform, offering real-time stock visibility and automated order processing. This integration reduces errors, boosts efficiency, and streamlines your supply chain, helping you minimize costs and enhance customer satisfaction."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/image-showing-interactive-design-features-in-modern-web-layouts.webp",
+                        "title": "Payment Gateway Integration",
+                        "desc": "We integrate secure payment gateways into your platform, offering multi-currency support and fraud detection. This ensures smooth, secure transactions, boosting customer trust. Our service enhances checkout experiences, reduces cart abandonment, and increases conversions by providing multiple payment options."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/website/images/image-featuring-dynamic-user-interface-transitions-in-website-design.webp",
+                        "title": "Custom Product Page Development",
+                        "desc": "We create custom product pages that reflect your brand and engage users. Our ecommerce web development service includes dynamic displays, detailed descriptions, and interactive elements, optimized for mobile and fast loading. These tailored pages drive conversions, enhance user experience, and increase sales."
                     }
                 ],
+                "btnText": "SEND ME A PROPOSAL ➜",
                 "btnHref": "/get-a-free-quote"
             }
         },
@@ -202,7 +202,7 @@
                 },
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET STARTED ➜"
+                    "text": "Get Started ➜"
                 }
             }
         },
@@ -279,7 +279,7 @@
                     "includedTitle": "What’s Included:",
                     "button": {
                         "href": "/get-a-free-quote",
-                        "text": "GET MY CUSTOM QUOTE ➜"
+                        "text": "Get a Custom Quote"
                     },
                     "background": {
                         "src": "/images/service/SerPrice-bg.webp",
@@ -308,64 +308,64 @@
                 },
                 "sliderData": [
                     {
-                        "title": "Educational Client",
+                        "title": "Retail Brand",
                         "organization": "",
-                        "challenge": "Increase student interaction on an online learning platform.",
-                        "initiativeTextOne": "Development of interactive Angular JS quizzes and modules.",
-                        "initiativeTextTwo": "Enhancement of real-time chat and discussion features.",
-                        "initiativeTextThree": "Streamlining course navigation with Angular JS routing.",
-                        "percentage": "65%",
-                        "increase": "INCREASE IN STUDENT PARTICIPATION"
+                        "challenge": "Increase online sales by improving website performance and user experience.",
+                        "initiativeTextOne": "Developed a mobile-friendly e-commerce platform to enhance user accessibility.",
+                        "initiativeTextTwo": "Implemented a secure and efficient payment gateway to streamline transactions.",
+                        "initiativeTextThree": "Optimized product pages and checkout processes for better conversion rates.",
+                        "percentage": "",
+                        "increase": "Achieved a 60% increase in online sales"
                     },
                     {
-                        "title": "SEO",
-                        "organization": "Greenleaf Landscaping",
-                        "challenge": "Increase organic search visibility and drive more qualified leads to the website.",
-                        "initiativeTextOne": "Conducted an in-depth SEO audit and implemented on-page and off-page optimization strategies.",
-                        "initiativeTextTwo": "Enhanced keyword targeting and content quality to improve search engine rankings.",
-                        "initiativeTextThree": "Developed a comprehensive backlink strategy to build domain authority.",
-                        "percentage": "90%",
-                        "increase": "Increase in organic traffic"
+                        "title": "B2B Company",
+                        "organization": "",
+                        "challenge": "Boost lead generation through an optimized e-commerce platform.",
+                        "initiativeTextOne": "Designed a user-friendly interface to improve navigation and product discovery.",
+                        "initiativeTextTwo": "Integrated CRM tools to enhance customer relationship management.",
+                        "initiativeTextThree": "Implemented SEO strategies to increase site visibility in search engines.",
+                        "percentage": "",
+                        "increase": "Secured a 55% increase in qualified leads"
                     },
                     {
-                        "title": "Digital Marketing",
-                        "organization": "UrbanTrend Clothing",
-                        "challenge": "Boost brand awareness and drive online sales through targeted digital marketing campaigns.",
-                        "initiativeTextOne": "Created and executed multi-channel marketing campaigns across social media, email, and PPC platforms.",
-                        "initiativeTextTwo": "Developed engaging content and eye-catching ad creatives to capture audience attention.",
-                        "initiativeTextThree": "Utilized data analytics to fine-tune campaigns and maximize ROI.",
-                        "percentage": "60%",
-                        "increase": "Increase in brand engagement"
+                        "title": "Fashion Brand",
+                        "organization": "",
+                        "challenge": "Expand market reach by improving website scalability and performance.",
+                        "initiativeTextOne": "Migrated to a scalable e-commerce platform to support growing traffic.",
+                        "initiativeTextTwo": "Enhanced website speed and performance for a seamless shopping experience.",
+                        "initiativeTextThree": "Implemented personalized marketing tools to boost customer engagement.",
+                        "percentage": "",
+                        "increase": "Achieved a 50% growth in market reach"
                     },
                     {
-                        "title": "Video Animation",
-                        "organization": "BrightMinds Learning",
-                        "challenge": "Create engaging educational content to enhance student learning and retention.",
-                        "initiativeTextOne": "Produced a series of animated educational videos with high-quality visuals and clear explanations.",
-                        "initiativeTextTwo": "Incorporated interactive elements to make learning more engaging.",
-                        "initiativeTextThree": "Ensured all videos were optimized for various devices and platforms.",
-                        "percentage": "70%",
-                        "increase": "Improved engagement"
+                        "title": "Food & Beverage Company",
+                        "organization": "",
+                        "challenge": "Boost brand visibility and increase customer engagement online.",
+                        "initiativeTextOne": "Launched targeted social media campaigns to increase brand awareness.",
+                        "initiativeTextTwo": "Implemented loyalty programs to reward frequent customers and drive sales.",
+                        "initiativeTextThree": "Enhanced email marketing strategies to promote seasonal product offerings.",
+                        "percentage": "",
+                        "increase": "Achieved a 45% increase in brand recognition"
                     },
                     {
-                        "title": "Amazon Marketing",
-                        "organization": "TechGiant Electronics",
-                        "challenge": "Increase product visibility and sales on the Amazon marketplace.",
-                        "initiativeTextOne": "Optimized product listings with targeted keywords and high-quality images.",
-                        "initiativeTextTwo": "Implemented advanced PPC strategies to boost product ranking and visibility.",
-                        "initiativeTextThree": "Monitored and adjusted campaigns based on performance data to maximize results.",
-                        "percentage": "45%",
-                        "increase": "Increase in sales"
+                        "title": "Home & Garden Retailer",
+                        "organization": "",
+                        "challenge": "Expand market share by enhancing online shopping experience.",
+                        "initiativeTextOne": "Revamped website design to improve navigation and user experience.",
+                        "initiativeTextTwo": "Introduced personalized product recommendations based on customer behavior.",
+                        "initiativeTextThree": "Implemented a robust SEO strategy to increase organic traffic.",
+                        "percentage": "",
+                        "increase": "Achieved a 50% increase in online sales"
                     },
                     {
-                        "title": "Performance Marketing",
-                        "organization": "FitPro Supplements",
-                        "challenge": "Enhance the effectiveness of marketing campaigns to achieve higher conversion rates.",
-                        "initiativeTextOne": "Developed and executed performance-driven marketing strategies with a focus on conversion optimization.",
-                        "initiativeTextTwo": "Utilized A/B testing and data analysis to refine ad creatives and targeting.",
-                        "initiativeTextThree": "Implemented advanced tracking and reporting tools to measure campaign success.",
-                        "percentage": "50%",
-                        "increase": "Increase in conversions"
+                        "title": "Fashion Apparel Brand",
+                        "organization": "",
+                        "challenge": "Enhance online presence and drive higher customer conversion rates.",
+                        "initiativeTextOne": "Launched influencer marketing campaigns to target niche audiences.",
+                        "initiativeTextTwo": "Optimized product descriptions and images to improve search rankings.",
+                        "initiativeTextThree": "Redesigned checkout process to reduce cart abandonment rates.",
+                        "percentage": "",
+                        "increase": "Achieved a 70% increase in conversion rates"
                     }
                 ]
             }
@@ -375,7 +375,7 @@
             "type": "featureComparison",
             "enabled": true,
             "data": {
-                "heading": "Expert Technical SEO Services for Solid Digital Growth",
+                "heading": "Best in Class E-Commerce Website Development",
                 "comparisonTableData": {
                     "headings": {
                         "left": "WITH BRIDGEWAY DIGITAL",
@@ -383,44 +383,44 @@
                     },
                     "rows": [
                         {
-                            "left": "Hreflang implementation to target multiple languages and regions",
-                            "right": "Incorrect hreflang tags leading to content mismatch in different regions"
+                            "left": "Custom-built e-commerce platform tailored to your brand’s needs",
+                            "right": "Generic templates lacking unique features for your business"
                         },
                         {
-                            "left": "International link building for authoritative global backlinks",
-                            "right": "Lack of quality backlinks impacting global search engine rankings"
+                            "left": "User-friendly design ensuring easy navigation and a smooth shopping experience",
+                            "right": "Complex and confusing interfaces leading to poor user experience"
                         },
                         {
-                            "left": "Geo-targeting strategies to optimize content for specific countries",
-                            "right": "Poor geo-targeting resulting in irrelevant content for users"
+                            "left": "Fast loading times ensuring quick access to products",
+                            "right": "Slow loading pages causing customer frustration and cart abandonment"
                         },
                         {
-                            "left": "Optimized global website structure for seamless user experience",
-                            "right": "Disorganized site structure confusing users across different regions"
+                            "left": "SEO-optimized e-commerce site for better search engine visibility",
+                            "right": "Poorly optimized site leading to low search engine rankings"
                         },
                         {
-                            "left": "Regular updates to adapt to changing international SEO trends",
-                            "right": "Falling behind competitors due to outdated international SEO strategies"
+                            "left": "Ongoing support and maintenance to ensure site performance",
+                            "right": "Lack of support causing frequent downtime and technical issues"
                         }
                     ]
                 },
                 "rightData": {
-                    "comment": "Our website was struggling with slow load times and poor search rankings until BridgeWay Digital stepped in. They optimized our site's technical structure, implemented HTTPS, and improved our mobile responsiveness. The results were immediate and impressive.",
-                    "customerName": "Alex P, Sr Executive",
+                    "comment": "\"BridgeWay Digital’s e-commerce development team created a custom site that truly represents our brand. The user-friendly design and fast loading times have significantly improved our conversion rates.\"",
+                    "customerName": "Success Metrics:",
                     "achivements": [
                         {
-                            "value": "80%",
-                            "detail": "of clients saw increased international traffic with our SEO, outpacing competitors' 25% growth."
+                            "value": "75%",
+                            "detail": "of clients saw a 45% sales increase within 6 months of launch."
                         },
                         {
-                            "value": "85%",
-                            "detail": "Clients reported better global engagement from localized content and geo-targeted strategies."
+                            "value": "100%",
+                            "detail": "of clients reported higher satisfaction and repeat purchases with their new website."
                         }
                     ]
                 },
                 "icon": {
-                    "src": "/images/service/Sub_Service-1.svg",
-                    "alt": "Code"
+                    "src": "/new_assets/images/open-close-body-image-for-flexible-business-solutions.webp",
+                    "alt": ""
                 }
             }
         },
@@ -433,49 +433,49 @@
                 "desc": "Discover why businesses choose our E-Commerce web development services as their go-to service platform.",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/website/images/web-development-services-icon-for-digital-strategy.webp",
+                        "title": "Exceptional Client Success",
+                        "desc": "Our E-Commerce Website Development services boast a 96% client success rate, setting the benchmark in the industry. With a client retention rate 530% above average, we seamlessly integrate with your business to drive growth and enhance your online presence."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/website/images/digital-marketing-services-icon.webp",
+                        "title": "Trusted E-Commerce Expertise",
+                        "desc": "BridgeWay Digital is a trusted leader in E-Commerce Website Development, backed by over a decade of specialized experience. Our deep understanding of e-commerce platforms ensures your website stands out, offering a competitive edge in the digital marketplace."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/seo-services-icon-for-optimized-search-engine-performance.webp",
+                        "title": "Delivering Measurable Results",
+                        "desc": "Our development strategies are designed to produce tangible outcomes. Clients who partner with us see significant improvements in website performance, user engagement, and online sales. Over the past five years, our custom solutions have generated over $5 billion in revenue for our clients."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/video-animation-services-icon-for-content-creation.webp",
+                        "title": "Scalable Development Strategies",
+                        "desc": "Our E-Commerce Website Development services are tailored to grow with your business. As your company expands, our strategies adapt to ensure ongoing success, driving increased traffic and higher conversion rates while maintaining optimal site performance."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/image-showing-interactive-design-features-in-modern-web-layouts.webp",
+                        "title": "Comprehensive Security Measures",
+                        "desc": "Security is a key focus of our E-Commerce Website Development. We protect your website with regular audits and strict security protocols, safeguarding your brand from digital threats and ensuring a secure shopping experience for your customers."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/image-featuring-dynamic-user-interface-transitions-in-website-design.webp",
+                        "title": "Tailored E-Commerce Solutions",
+                        "desc": "We know that every business is unique. That’s why we offer custom e-commerce strategies that make your website stand out in search results, attract the right audience, and drive sales growth."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/image-featuring-dynamic-user-interface-transitions-in-website-design.webp",
+                        "title": "Innovative Solutions for Competitive Advantage",
+                        "desc": "Stay ahead in the online marketplace with BridgeWay Digital. We use advanced tools and techniques to ensure your e-commerce site remains at the forefront of industry trends, driving sustained growth and success."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/image-featuring-dynamic-user-interface-transitions-in-website-design.webp",
+                        "title": "Ongoing Support and Optimization",
+                        "desc": "Our commitment to your success continues beyond the launch. BridgeWay Digital offers continuous support to ensure your e-commerce strategy remains effective. Whether you need updates, monitoring, or performance enhancements, we are here to help."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/website/images/image-featuring-dynamic-user-interface-transitions-in-website-design.webp",
+                        "title": "Advanced Analytics and Reporting",
+                        "desc": "BridgeWay Digital provides robust analytics and reporting for your e-commerce website, ensuring you have valuable insights into customer behavior, sales trends, and site performance. Our data-driven approach helps you make informed decisions, optimize strategies, and continuously improve your online presence for maximum impact."
                     }
                 ]
             }
@@ -487,49 +487,46 @@
             "data": {
                 "tabs": [
                     {
-                        "id": "TechWave",
-                        "label": "TechWave Solutions"
+                        "id": "client-1",
+                        "label": "Global Reach Corp"
                     },
                     {
-                        "id": "GreenLine",
-                        "label": "GreenLine Innovations"
+                        "id": "client-2",
+                        "label": "Prestige Enterprises"
                     },
                     {
-                        "id": "Pioneer",
-                        "label": "Pioneer Tech Labs"
+                        "id": "client-3",
+                        "label": "Elite Marketing Solutions"
                     },
                     {
-                        "id": "Quantum",
-                        "label": "Quantum IT Solutions"
+                        "id": "client-4",
+                        "label": "Venture Global Ltd"
                     }
                 ],
                 "tabContent": {
-                    "TechWave": {
-                        "title": "When TechWave Solutions needed to enhance their platform, they turned to BridgeWay Digital. Discover how our collaboration doubled their user engagement.",
-                        "para": "Our Angular JS implementation with BridgeWay Digital significantly enhanced our platform's performance. The user engagement has doubled within six months, thanks to their expertise.",
+                    "client-1": {
+                        "title": "To enhance online store functionality and elevate user experience.",
+                        "para": "BridgeWay Digital’s E-Commerce Website Development has elevated our online store's functionality and user experience. We've seen a dramatic increase in sales and customer satisfaction.",
+                        "asideValue": "3X",
+                        "asideText": "Increase in Online Sales"
+                    },
+                    "client-2": {
+                        "title": "To improve search ranking and boost traffic.",
+                        "para": "Our e-commerce platform now ranks higher in search results, thanks to BridgeWay Digital’s development expertise. We’re experiencing more traffic and better conversion rates.",
+                        "asideValue": "4X",
+                        "asideText": "Improvement in Conversion Rates"
+                    },
+                    "client-3": {
+                        "title": "To create a seamless shopping experience and drive customer engagement.",
+                        "para": "BridgeWay Digital has optimized our e-commerce site for a seamless shopping experience, leading to higher customer engagement and repeat purchases.",
+                        "asideValue": "5X",
+                        "asideText": "Growth in Customer Retention"
+                    },
+                    "client-4": {
+                        "title": "To expand market presence and reach new customers.",
+                        "para": "Thanks to BridgeWay Digital’s E-Commerce Website Development, our brand is now reaching customers in new markets with ease. We’ve expanded our market presence significantly.",
                         "asideValue": "2X",
-                        "asideText": "Increase in User Engagement"
-                    },
-                    "GreenLine": {
-                        "bg": "/images/home/success-graph-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 30% within 6 months.",
-                        "asideValue": "+30%",
-                        "asideText": "Revenue Growth"
-                    },
-                    "Pioneer": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
-                    },
-                    "Quantum": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                        "asideText": "Expansion in Market Reach"
                     }
                 },
                 "heading": {
@@ -555,90 +552,26 @@
             "type": "goals",
             "enabled": true,
             "data": {
-                "MainTitle": "Yes. We cover your Angular JS development needs.",
-                "desc": "Our expert team of Angular JS developers have every possible contingency covered for you!",
+                "MainTitle": "Yes, We Work on All Ecommerce Technologies.",
+                "desc": "Our expert ecommerce web developers have expertise in almost every ecommerce framework.",
                 "cards": [
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization",
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization"
+                    "Shopify",
+                    "WooCommerce",
+                    "Magento",
+                    "BigCommerce",
+                    "Wix eCommerce",
+                    "Squarespace Commerce",
+                    "PrestaShop",
+                    "OpenCart"
                 ],
                 "bottomCards": [
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization",
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization"
-                ],
-                "heading": "Yes, We Work on All Ecommerce Technologies.",
-                "description": "Our expert ecommerce web developers have expertise in almost every ecommerce framework.",
-                "goalsList": [
-                    {
-                        "text": "Shopify"
-                    },
-                    {
-                        "text": "WooCommerce"
-                    },
-                    {
-                        "text": "Magento"
-                    },
-                    {
-                        "text": "BigCommerce"
-                    },
-                    {
-                        "text": "Wix eCommerce"
-                    },
-                    {
-                        "text": "Squarespace Commerce"
-                    },
-                    {
-                        "text": "PrestaShop"
-                    },
-                    {
-                        "text": "OpenCart"
-                    },
-                    {
-                        "text": "Salesforce Commerce Cloud"
-                    },
-                    {
-                        "text": "PHP"
-                    },
-                    {
-                        "text": "JavaScript"
-                    },
-                    {
-                        "text": "HTML/CSS"
-                    },
-                    {
-                        "text": "React"
-                    },
-                    {
-                        "text": "Node.js"
-                    },
-                    {
-                        "text": "Python"
-                    }
+                    "Salesforce Commerce Cloud",
+                    "PHP",
+                    "JavaScript",
+                    "HTML/CSS",
+                    "React",
+                    "Node.js",
+                    "Python"
                 ]
             }
         },
@@ -647,71 +580,39 @@
             "type": "whyTrust",
             "enabled": true,
             "data": {
-                "tag": "Why Companies Trust",
-                "heading": "Why Businesses Choose BridgeWay Digital for E-Commerce Website Development",
+                "tag": "Why Businesses Choose",
+                "heading": "BridgeWay Digital for E-Commerce Website Development",
                 "description": "BridgeWay Digital is a leading provider of E-Commerce Website Development services, focused on creating powerful online stores that drive sales and enhance user experience. We specialize in building customized e-commerce solutions that align with your business goals, ensuring a seamless shopping experience for your customers.",
                 "cardContent": [
                     {
-                        "imgSrc": "/images/service/WhyTrust-icon.svg",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-2.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-3.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-4.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-5.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-6.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    }
-                ],
-                "cards": [
-                    {
-                        "icon": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
+                        "imgSrc": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
                         "title": "Customized E-Commerce Solutions",
-                        "description": "At BridgeWay Digital, we understand that every e-commerce business is unique. Our team develops tailored solutions that cater to your specific needs, ensuring your online store is optimized to attract, engage, and convert visitors into loyal customers."
+                        "desc": "At BridgeWay Digital, we understand that every e-commerce business is unique. Our team develops tailored solutions that cater to your specific needs, ensuring your online store is optimized to attract, engage, and convert visitors into loyal customers."
                     },
                     {
-                        "icon": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
+                        "imgSrc": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
                         "title": "Scalable E-Commerce Platforms",
-                        "description": "Our e-commerce website development services are designed to grow with your business. We create scalable platforms that support your expansion, ensuring that as your business grows, your online store remains efficient, user-friendly, and capable of handling increased traffic and transactions."
+                        "desc": "Our e-commerce website development services are designed to grow with your business. We create scalable platforms that support your expansion, ensuring that as your business grows, your online store remains efficient, user-friendly, and capable of handling increased traffic and transactions."
                     },
                     {
-                        "icon": "/new_assets/images/vector-data-illustration-for-analytics.webp",
+                        "imgSrc": "/new_assets/images/vector-data-illustration-for-analytics.webp",
                         "title": "User-Centric Design",
-                        "description": "We prioritize user experience in every e-commerce project we undertake. Our designs are not only visually appealing but also intuitive and easy to navigate, providing your customers with a smooth and enjoyable shopping experience that encourages repeat business."
+                        "desc": "We prioritize user experience in every e-commerce project we undertake. Our designs are not only visually appealing but also intuitive and easy to navigate, providing your customers with a smooth and enjoyable shopping experience that encourages repeat business."
                     },
                     {
-                        "icon": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
+                        "imgSrc": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
                         "title": "Durable Security Measures",
-                        "description": "Security is a top priority in our e-commerce website development process. We implement robust security features to protect your online store from potential threats, ensuring your customers' data remains safe and secure, and building trust in your brand."
+                        "desc": "Security is a top priority in our e-commerce website development process. We implement robust security features to protect your online store from potential threats, ensuring your customers' data remains safe and secure, and building trust in your brand."
                     },
                     {
-                        "icon": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
+                        "imgSrc": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
                         "title": "Data-Driven Development",
-                        "description": "Our development process is guided by data. We use in-depth analytics to inform our design and functionality decisions, ensuring your e-commerce site performs at its best, driving higher conversions and maximizing sales."
+                        "desc": "Our development process is guided by data. We use in-depth analytics to inform our design and functionality decisions, ensuring your e-commerce site performs at its best, driving higher conversions and maximizing sales."
                     },
                     {
-                        "icon": "/new_assets/images/vector-shield-illustration-for-security.webp",
+                        "imgSrc": "/new_assets/images/vector-shield-illustration-for-security.webp",
                         "title": "Ongoing Support and Optimization",
-                        "description": "At BridgeWay Digital, our commitment doesn’t end with the launch of your e-commerce site. We provide ongoing support and continuous optimization to ensure your online store stays updated, secure, and ahead of the competition, delivering long-term success for your business."
+                        "desc": "At BridgeWay Digital, our commitment doesn’t end with the launch of your e-commerce site. We provide ongoing support and continuous optimization to ensure your online store stays updated, secure, and ahead of the competition, delivering long-term success for your business."
                     }
                 ]
             }
@@ -721,38 +622,20 @@
             "type": "realWorldTicker",
             "enabled": true,
             "data": {
-                "title": "Real World Success With Angular JS Development",
+                "title": "Trusted By The Leading Brands For E-Commerce Web Development Services",
                 "items": [
                     {
-                        "count": "500+",
-                        "title": "Websites Developed",
-                        "description": "Enhancing businesses with Angular JS expertise."
-                    },
-                    {
-                        "count": "98%",
-                        "title": "Client Satisfaction",
-                        "description": "Delivering reliable and scalable Angular solutions."
-                    },
-                    {
-                        "count": "15+",
-                        "title": "Years Experience",
-                        "description": "Building enterprise-grade web applications."
-                    }
-                ],
-                "heading": "Trusted By The Leading Brands For E-Commerce Web Development Services",
-                "tickerData": [
-                    {
-                        "value": "1k+",
+                        "count": "1k+",
                         "title": "E-commerce",
                         "description": "platforms built across various sectors"
                     },
                     {
-                        "value": "15",
+                        "count": "15",
                         "title": "Strategic Partnerships",
                         "description": "with leading e-commerce technology providers."
                     },
                     {
-                        "value": "40%",
+                        "count": "40%",
                         "title": "Increase in site performance",
                         "description": "and customer engagement after launch."
                     }
@@ -764,9 +647,10 @@
             "type": "serTable",
             "enabled": true,
             "data": {
-                "heading": "Website Development Services Deliverables",
-                "description": "An in-depth overview of the deliverables for each web development service offered by BridgeWay Digital.",
+                "heading": "E-Commerce Web Development Packages & Deliverables",
+                "description": "A detailed breakdown of what our standard, business, and enterprise E-commerce website development packages include.",
                 "tableData": {
+                    "title": "Deliverables",
                     "columns": [
                         "Basic Package",
                         "Advanced Package",
@@ -774,15 +658,7 @@
                     ],
                     "features": [
                         {
-                            "title": "Products",
-                            "values": [
-                                "text:Up to 5",
-                                "text:Up to 10",
-                                "text:Up to 15"
-                            ]
-                        },
-                        {
-                            "title": "Keyword Research",
+                            "title": "Custom E-Commerce Website Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -790,7 +666,7 @@
                             ]
                         },
                         {
-                            "title": "Campaign Setup",
+                            "title": "Mobile-Responsive Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -798,7 +674,7 @@
                             ]
                         },
                         {
-                            "title": "Ad Copywriting",
+                            "title": "Secure Payment Gateway Integration",
                             "values": [
                                 "tick",
                                 "tick",
@@ -806,7 +682,23 @@
                             ]
                         },
                         {
-                            "title": "Bid Management",
+                            "title": "Product Management System",
+                            "values": [
+                                "dash",
+                                "dash",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Ongoing Support & Maintenance",
+                            "values": [
+                                "text:3 Months",
+                                "text:6 Months",
+                                "text:12 Months"
+                            ]
+                        },
+                        {
+                            "title": "SEO-Friendly Architecture",
                             "values": [
                                 "tick",
                                 "tick",
@@ -814,124 +706,94 @@
                             ]
                         },
                         {
-                            "title": "Negative Keyword Optimization",
+                            "title": "Advanced Search Functionality",
                             "values": [
-                                "tick",
+                                "dash",
+                                "dash",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Multi-Currency Support",
+                            "values": [
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Ad Extensions",
+                            "title": "Multi-Language Support",
                             "values": [
-                                "tick",
+                                "dash",
+                                "dash",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Custom Checkout Process",
+                            "values": [
+                                "dash",
+                                "dash",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Third-Party API Integration",
+                            "values": [
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "A/B Testing",
+                            "title": "Security Features",
                             "values": [
-                                "tick",
+                                "text:Standard Security",
+                                "text:Advanced Security",
+                                "text:Enterprise Security"
+                            ]
+                        },
+                        {
+                            "title": "Analytics and Reporting",
+                            "values": [
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Campaign Monitoring",
+                            "title": "Custom Feature Development",
+                            "values": [
+                                "dash",
+                                "dash",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "E-Commerce Strategy Consulting",
+                            "values": [
+                                "dash",
+                                "dash",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Post-Launch Support & Maintenance",
                             "values": [
                                 "tick",
                                 "tick",
                                 "tick"
                             ]
-                        },
-                        {
-                            "title": "Budget Management",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Search Term Analysis",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Competitor Analysis",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Conversion Tracking",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Geotargeting",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Performance Reporting",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Continuous Optimization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Progressive Monthly Management Fee",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        }
-                    ],
-                    "title": "Features"
-                },
-                "staticRowData": {
-                    "title": "Connect With An Website Development Expert",
-                    "phone": {
-                        "text": "{{contact.phone.display}}",
-                        "link": "{{contact.phone.href}}"
-                    },
-                    "values": [
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
                         }
                     ]
+                },
+                "staticRowData": {
+                    "title": "",
+                    "phone": {
+                        "text": "",
+                        "link": ""
+                    },
+                    "values": []
                 },
                 "scrollHint": "👉 Swipe to view more"
             }
@@ -941,10 +803,10 @@
             "type": "serCta",
             "enabled": true,
             "data": {
-                "title": "Bridgeway Digital has earned hundreds of reviews praising our efficiency, expertise, and client-focused approach.",
+                "title": "BridgeWay Digital has a proven track record with hundreds of testimonials highlighting our expertise, innovation, and results.",
                 "button": {
-                    "href": "#",
-                    "text": "Client Testimonials ➜"
+                    "href": "#why-business",
+                    "text": "CLIENT TESTIMONIALS ➜"
                 },
                 "image": {
                     "src": "/images/service/ser-cta-img.webp",
@@ -961,7 +823,7 @@
                         "alt": "star"
                     },
                     "value": "4.9/5",
-                    "detail": "BASED ON OVER 500 THIRD-PARTY REVIEWS"
+                    "detail": "BASED ON OVER 600 INDEPENDENT CLIENT REVIEWS"
                 }
             }
         },
@@ -1063,13 +925,13 @@
                 "title": "Enhance Your Business with BridgeWay Digital’s E-Commerce Website Development!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/contact-us"
+                    "href": "/get-a-free-quote"
                 },
-                "description": "BridgeWay Digital offers tailored Angular JS web development services that deliver high performance and superior user experiences.",
-                "highlightText": "Start your project with us today!",
+                "description": "Launch your E-commerce website easily with BridgeWay Digital. Why wait?",
+                "highlightText": "",
                 "image": {
                     "src": "/images/service/SerCtaTwo-img.webp",
-                    "alt": "Angular JS Development",
+                    "alt": "",
                     "width": 600,
                     "height": 280
                 }
@@ -1080,81 +942,64 @@
             "type": "developmentCost",
             "enabled": true,
             "data": {
-                "MainTitle": "How Much Does Angular JS Website Development Cost?",
-                "desc": "The cost of Angular JS website development can vary significantly depending on the scope and complexity of the project. Prices typically start at around $3,500 for basic applications and can go up to $60,000 for more advanced, feature-rich solutions. Each project is tailored to meet specific needs and budget requirements.",
+                "MainTitle": "How Much Do E-Commerce Website Development Services Cost?",
+                "desc": "The cost of e-commerce website development services can vary widely depending on several factors, including the project's complexity and the specific needs of the business. Typically, prices start around $3,500 for basic e-commerce web packages and can go up to $20,000 or more for comprehensive solutions. Each project is tailored to meet unique business objectives and requirements.",
                 "tabs": [
                     {
-                        "label": "01   Project Complexity"
+                        "label": "01 Project Scope and Complexity"
                     },
                     {
-                        "label": "02   Custom Features"
+                        "label": "02 Custom Features and Functionalities"
                     },
                     {
-                        "label": "03   Third-Party Integrations"
+                        "label": "03 Platform and Technology Choice"
                     },
                     {
-                        "label": "04   Design Requirements"
+                        "label": "04 Database and Inventory Management"
                     },
                     {
-                        "label": "05   Cross-Platform Support"
+                        "label": "05 Security and Compliance"
                     },
                     {
-                        "label": "06   Team Expertise"
+                        "label": "06 Testing and Quality Assurance"
                     }
                 ],
                 "tabContent": [
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Project Complexity",
-                        "para": "The overall complexity of your Angular JS project..."
+                        "ImgSrc": "/website/images/optimized-listing-content-for-better-product-visibility-online.webp",
+                        "title": "Project Scope and Complexity",
+                        "para": "The scope and complexity of your e-commerce website development project are crucial factors that determine the cost. For simple online stores with standard features, costs typically range from $1,000 to $8,000. However, more advanced e-commerce sites requiring custom functionalities, such as b2b ecommerce web development, may cost between $10,000 and $20,000, depending on the project’s complexity."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
-                        "title": "Custom Features",
-                        "para": "Features like user login, admin panel, etc., increase cost..."
+                        "ImgSrc": "/website/images/cost-effective-ppc-campaign-strategy-visual.webp",
+                        "title": "Custom Features and Functionalities",
+                        "para": "Custom features and functionalities significantly impact the cost of e-commerce web packages. Basic features like product catalogs and shopping carts may add $2,000 to $4,000. More advanced features, such as custom payment gateways, personalized user experiences, or integration with third-party systems, can increase costs to $6,000 to $10,000, based on the level of customization required."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
-                        "title": "Third-Party Integrations",
-                        "para": "APIs, payment gateways, and CRMs add to the budget..."
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
+                        "title": "Platform and Technology Choice",
+                        "para": "The choice of platform and technology also affects development costs. Building an e-commerce site on popular platforms like Shopify or WooCommerce might cost between $1,000 and $7,000. For more robust platforms such as Magento or custom-built solutions for b2b ecommerce web development, costs can range from $8,000 to $15,000, depending on the project's scale and requirements."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Design Requirements",
-                        "para": "Unique UI/UX needs impact both cost and timeline..."
+                        "ImgSrc": "/website/images/image-showing-fluid-layout-with-engaging-animated-key-design.webp",
+                        "title": "Database and Inventory Management",
+                        "para": "Efficient database and inventory management are essential for successful e-commerce websites and can influence costs. Basic inventory management systems might cost between $2,000 and $3,500. More sophisticated systems, capable of handling large inventories and complex data structures, can increase costs to $4,000 to $7,000, depending on the business’s specific needs."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Cross-Platform Support",
-                        "para": "Supporting mobile, tablet, and desktop adds effort..."
+                        "ImgSrc": "/website/images/integrated-marketing-solutions-representing-a-unified-marketing-approach.webp",
+                        "title": "Security and Compliance",
+                        "para": "Security and compliance are critical for e-commerce sites, especially for b2b ecommerce web development, where sensitive data is often handled. Basic security measures, such as SSL certificates and standard data protection, might cost between $1,500 and $2,500. More comprehensive security solutions, including advanced encryption and compliance with specific industry regulations, can increase costs to $4,000 to $6,000."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Team Expertise",
-                        "para": "Experienced teams may cost more but deliver better quality..."
+                        "ImgSrc": "/website/images/image-illustrating-a-smooth-user-interface-layout-with-fluid-animations.webp",
+                        "title": "Testing and Quality Assurance",
+                        "para": "Testing and quality assurance are vital to ensuring that the e-commerce website functions correctly and provides a smooth user experience. Basic testing services might cost between $2,000 and $3,000. More comprehensive testing, including automated scripts and extensive testing across multiple browsers and devices, can increase costs to $4,000 to $6,000."
                     }
                 ],
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET YOUR FREE AUDIT →"
-                },
-                "points": [
-                    {
-                        "number": "01",
-                        "title": "Project Scope and Complexity",
-                        "description": "The scope and complexity of your e-commerce website development project are crucial factors that determine the cost. For simple online stores with standard features, costs typically range from $1,000 to $8,000. However, more advanced e-commerce sites requiring custom functionalities, such as b2b ecommerce web development, may cost between $10,000 and $20,000, depending on the project’s complexity."
-                    },
-                    {
-                        "number": "02",
-                        "title": "Custom Features and Functionalities",
-                        "description": "Custom features and functionalities significantly impact the cost of e-commerce web packages. Basic features like product catalogs and shopping carts may add $2,000 to $4,000. More advanced features, such as custom payment gateways, personalized user experiences, or integration with third-party systems, can increase costs to $6,000 to $10,000, based on the level of customization required."
-                    },
-                    {
-                        "number": "03",
-                        "title": "Platform and Technology Choice",
-                        "description": "The choice of platform and technology also affects development costs. Building an e-commerce site on popular platforms like Shopify or WooCommerce might cost between $1,000 and $7,000. For more robust platforms such as Magento or custom-built solutions for b2b ecommerce web development, costs can range from $8,000 to $15,000, depending on the project's scale and requirements."
-                    }
-                ]
+                    "text": "GET YOUR FREE AUDIT"
+                }
             }
         },
         {
@@ -1187,7 +1032,7 @@
                         "betweenText": " or email us at ",
                         "email": "{{contact.email}}",
                         "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWayDigital advantage today!"
+                        "afterText": " to unlock the BridgeWayDigital in E-Commerce Website Development today!"
                     }
                 ],
                 "toc": {
@@ -1195,38 +1040,42 @@
                     "arrowIcon": "/images/service/black-arrow.svg",
                     "links": [
                         {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
+                            "text": "Types of Eccomerce Website Development Services",
+                            "href": "#sub-service"
                         },
                         {
-                            "text": "Types of Amazon Marketing Services",
-                            "href": "#ppc-accordion"
+                            "text": "Eccomerce Website Development Services Pricing",
+                            "href": "#pricing"
                         },
                         {
-                            "text": "Amazon Marketing Challenges Abridged!",
-                            "href": "#sert-card"
+                            "text": "Team and Case Studies",
+                            "href": "#expert-team"
                         },
                         {
-                            "text": "Can Your Amazon Store Perform Better?",
-                            "href": "#perform-card"
+                            "text": "Best In Class Eccomerce Website Development Services",
+                            "href": "#feature-comparison"
                         },
                         {
-                            "text": "Amazon Marketing Pricing",
-                            "href": "#packages"
+                            "text": "Eccomerce Website Development Features",
+                            "href": "#goals"
                         },
                         {
-                            "text": "Amazon Marketing Services Comparison",
-                            "href": "#benifits"
+                            "text": "Eccomerce Website Development Testimonials",
+                            "href": "#why-business"
                         },
                         {
-                            "text": "Amazon Marketing Services Packages & Deliverables",
+                            "text": "Eccomerce Website Development Services Deliverables",
                             "href": "#ser-table"
                         },
                         {
-                            "text": "Amazon Marketing FAQs",
-                            "href": "#faq"
+                            "text": "Eccomerce Website Development FAQs",
+                            "href": "#ser-faq"
                         }
-                    ]
+                    ],
+                    "button": {
+                        "text": "LEARN MORE",
+                        "href": "/get-a-free-quote"
+                    }
                 }
             }
         },
@@ -1238,7 +1087,7 @@
                 "title": "E-Commerce Website Development Services with BridgeWay Digital!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/get-a-free-quote-now"
+                    "href": "/get-a-free-quote"
                 },
                 "image": {
                     "src": "/images/service/cta-three-img.webp",
@@ -1247,8 +1096,8 @@
                     "alt": "Dynamic Web"
                 },
                 "stats": {
-                    "value": "105%",
-                    "label": "LEAD INCREASE"
+                    "value": "+270%",
+                    "label": "ENGAGEMENT INCREASE"
                 }
             }
         },
@@ -1259,16 +1108,16 @@
             "data": {
                 "uploadLabel": "Upload Reference/Sample (can send later as well)",
                 "uploadAccessibleLabel": "Upload reference or sample file",
-                "heading": "Get E-Commerce Web Solutions in the shortest possible time across the globe!",
-                "eyebrow": "Engage with us on your terms.",
+                "heading": "Get E-Commerce Website Development Services in the fastest turnaround time worldwide!",
+                "eyebrow": "Work with Us on Your Own Terms.",
                 "steps": [
-                    "Fill in our quick form",
-                    "Our consultant will contact you to discuss your needs",
-                    "Receive your website delivered securely before the deadline"
+                    "Complete our simple form.",
+                    "Our project manager will reach out for further details.",
+                    "Receive your custom website via a secure link before the deadline."
                 ],
-                "formTitle": "Book a Consultation",
-                "formNotice": "No Payment or Credit Card Required. Initially",
-                "formDescription": "Complete the form below and we'll contact you with further instructions and details about your project.",
+                "formTitle": "Schedule a Consultation",
+                "formNotice": "No Payment or Credit Card Required. Initially.",
+                "formDescription": "Complete the form below and we’ll contact you with further instructions and details about your project.",
                 "fields": {
                     "name": {
                         "label": "Name",

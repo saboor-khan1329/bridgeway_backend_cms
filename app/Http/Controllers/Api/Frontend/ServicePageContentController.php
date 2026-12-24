@@ -14,7 +14,7 @@ use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Http\JsonResponse;
 
 /**
- * The frontend's section-driven service pages — /service/{slug}.
+ * The frontend's section-driven service pages — /{slug}.
  *
  * Distinct from ServicePageController, which serves the older
  * /services/{category}/{service} contract built from a Service's fixed
@@ -29,7 +29,7 @@ class ServicePageContentController extends BaseFrontendController
     /** The page template the frontend renders these with. */
     private const TEMPLATE = 'inner-service';
 
-    /** Matches the frontend's /service/{slug} route segment. */
+    /** Matches the frontend's /{slug} route segment. */
     private const SLUG_PATTERN = '/^[a-z0-9]+(?:-[a-z0-9]+)*$/';
 
     /**
@@ -166,7 +166,7 @@ class ServicePageContentController extends BaseFrontendController
             return null;
         }
 
-        $path = "/service/{$slug}";
+        $path = "/{$slug}";
         $image = $this->formatFirstImage($service, ['banner_desktop', 'banner', 'thumbnail', 'default']);
 
         $isAmazon = $service->relationLoaded('categories')

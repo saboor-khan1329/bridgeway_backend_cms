@@ -84,7 +84,7 @@ class ServiceFinderController extends BaseFrontendController
             'results_count' => (int) ($validated['results_count'] ?? 0),
             // Hashed with the app key so repeat-visitor analysis stays
             // possible without storing an identifiable address.
-            'ip_hash' => hash('sha256', ($request->header('CF-Connecting-IP') ?: $request->ip()).config('app.key')),
+            'ip_hash' => hash('sha256', $request->ip().config('app.key')),
             'user_agent' => mb_substr((string) $request->userAgent(), 0, 255),
         ]);
 

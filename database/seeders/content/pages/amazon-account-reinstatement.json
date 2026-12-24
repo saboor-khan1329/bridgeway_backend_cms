@@ -1,0 +1,797 @@
+{
+    "attributes": {
+        "slug": "amazon-account-reinstatement",
+        "title": "Amazon Account Reinstatement Services | Bridgeway Digital",
+        "template": "amazon-service",
+        "is_cms_managed": true,
+        "status": true,
+        "sort_order": 0
+    },
+    "seo": {
+        "meta_title": "Amazon Account Reinstatement Services | Bridgeway Digital",
+        "meta_description": "Amazon seller account suspended? Get a case-specific assessment, documentation review and evidence-based appeal preparation from Bridgeway Digital.",
+        "seo_content": null,
+        "schema": null,
+        "microdata": null,
+        "enable_schema": true,
+        "enable_microdata": false,
+        "robots_index": "index",
+        "robots_follow": "follow",
+        "og_tags": null,
+        "canonical_url": "/amazon-account-reinstatement",
+        "keywords": "Amazon Account Reinstatement Services",
+        "og_title": "Amazon Account Reinstatement Services | Bridgeway Digital",
+        "og_description": "Amazon seller account suspended? Get a case-specific assessment, documentation review and evidence-based appeal preparation from Bridgeway Digital.",
+        "og_type": "website",
+        "og_url": "https://bridgewaydigital.com/amazon-account-reinstatement",
+        "og_image": "/images/og/bridgeway-digital.png",
+        "twitter_card": "summary_large_image",
+        "twitter_title": "Amazon Account Reinstatement Services | Bridgeway Digital",
+        "twitter_description": "Amazon seller account suspended? Get a case-specific assessment, documentation review and evidence-based appeal preparation from Bridgeway Digital.",
+        "twitter_image": "/images/og/bridgeway-digital.png"
+    },
+    "images": [],
+    "sections": [
+        {
+            "id": "hero",
+            "type": "amzHero",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Account Reinstatement",
+                "description": "Bridgeway Digital helps Amazon sellers respond to account suspensions through case-specific assessments, documentation reviews, and tailored appeal preparation. We identify potential causes of deactivation and help you address Amazon's requirements to restore your selling privileges.",
+                "highlight": "Get professional support focused on resolving your suspension, not submitting generic appeals.",
+                "points": [
+                    "Personalized suspension assessment",
+                    "Evidence-based appeal preparation",
+                    "Policy-focused recovery support"
+                ],
+                "primaryButton": {
+                    "text": "Get My Account Reviewed",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "View Pricing",
+                    "href": "#pricing"
+                },
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon store results shown as sales and growth charts"
+                }
+            }
+        },
+        {
+            "id": "stats",
+            "type": "amzStats",
+            "enabled": true,
+            "data": {
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
+                "logos": [
+                    {
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
+                    }
+                ]
+            }
+        },
+        {
+            "id": "gaps",
+            "type": "amzGaps",
+            "enabled": true,
+            "data": {
+                "title": "Why Amazon Suspends Seller Accounts",
+                "description": "An Amazon seller suspension can result from policy concerns, verification requirements, or unresolved performance issues. We review Amazon's suspension notice to identify the appropriate recovery options for your account.",
+                "columns": [
+                    "What You See",
+                    "Why It Happens",
+                    "How We Help"
+                ],
+                "rows": [
+                    {
+                        "cells": [
+                            "Your account is deactivated following a policy notice",
+                            "Amazon identifies potential policy violations or unresolved compliance issues",
+                            "We assess the suspension reason and recommend appropriate corrective actions"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your account is restricted pending verification",
+                            "Identity, business, or product sourcing documents require further validation",
+                            "We review documentation requirements and help organize genuine supporting evidence"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Amazon rejects your reinstatement appeal",
+                            "Previous submissions may contain incomplete evidence or fail to address Amazon's concerns",
+                            "We review rejection notices and refine your appeal around the stated requirements"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "services",
+            "type": "amzServices",
+            "enabled": true,
+            "data": {
+                "title": "What Our Amazon Seller Account Reinstatement Services Include",
+                "description": "Our Amazon reinstatement services help sellers respond to account deactivation through structured case reviews, evidence-based recommendations, and appeals aligned with Amazon's stated requirements.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
+                },
+                "cards": [
+                    {
+                        "title": "Suspension Notice Review",
+                        "description": "We review suspension notifications and Account Health alerts to understand the restriction, outstanding requirements, and available appeal options.",
+                        "linkText": "Review My Suspension",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Root Cause Analysis",
+                        "description": "We examine account records, performance history, and business practices to identify the underlying issues contributing to account deactivation.",
+                        "linkText": "Identify My Suspension Cause",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Supporting Documentation Review",
+                        "description": "We assess existing invoices, business records, and verification documents against Amazon's requests, identifying missing or inconsistent information.",
+                        "linkText": "Review My Documents",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon Suspension Appeal Service",
+                        "description": "We prepare case-specific appeal responses or Plans of Action, where required, supported by verified evidence and completed corrective measures.",
+                        "linkText": "Prepare My Appeal",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Corrective Action Guidance",
+                        "description": "We recommend practical changes to address identified policy concerns and establish preventive measures that reduce the risk of recurrence.",
+                        "linkText": "Resolve My Account Issues",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Rejected Appeal Review",
+                        "description": "We assess previous submissions and Amazon's responses to identify unanswered concerns and prepare relevant, evidence-backed appeal revisions.",
+                        "linkText": "Review My Rejected Appeal",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Case Management and Follow-Ups",
+                        "description": "We coordinate follow-up responses through authorized Amazon channels and address additional documentation requests within the agreed service scope.",
+                        "linkText": "Get Case Support",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Post-Reinstatement Compliance Support",
+                        "description": "We identify account health priorities and practical compliance measures to help sellers reduce the likelihood of recurring suspensions.",
+                        "linkText": "Protect My Account",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "benefits",
+            "type": "amzBenefits",
+            "enabled": true,
+            "data": {
+                "title": "Types of Amazon Seller Suspension We Address",
+                "description": "Different suspensions require different evidence and corrective measures. We assess the specific issue and help sellers prepare appropriate responses based on Amazon's stated requirements.",
+                "cards": [
+                    {
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Section 3 Deactivation",
+                        "description": "We review deactivation notices issued under Amazon's Business Solutions Agreement and identify the applicable response requirements."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Product Authenticity and IP Complaints",
+                        "description": "We assess authenticity and intellectual property complaints, identifying relevant sourcing records, authorization documents, and supporting evidence."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "Account Verification Issues",
+                        "description": "We review unresolved identity and business verification requests to identify missing or inconsistent information requiring clarification."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Related Account Suspensions",
+                        "description": "We examine related-account notifications and legitimate account history to help sellers address Amazon's stated association concerns."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Seller Performance Violations",
+                        "description": "We assess order defects, late shipments, cancellations, and customer complaints to identify appropriate operational corrective measures."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Restricted Products and Seller Conduct Violations",
+                        "description": "We review relevant violation notices to identify applicable policy requirements and recommend necessary corrective actions."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
+                    }
+                ],
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
+                }
+            }
+        },
+        {
+            "id": "proof",
+            "type": "amzProof",
+            "enabled": true,
+            "data": {
+                "title": "We don’t promise performance — we prove it.",
+                "slides": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
+                    }
+                ],
+                "button": {
+                    "text": "Discuss My Suspension Appeal",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "type": "amzSteps",
+            "enabled": true,
+            "data": {
+                "title": "What Makes an Amazon Suspension Appeal Strong?",
+                "paragraphs": [
+                    "Generic appeals can overlook the specific concerns raised in a suspension notice.",
+                    "We focus on explaining the underlying issue, documenting completed corrective actions, and preparing responses that directly address Amazon's requirements, including a Plan of Action when requested."
+                ],
+                "steps": [
+                    {
+                        "title": "Clear Root Cause Identification",
+                        "description": "We identify the underlying operational or compliance issue rather than addressing its symptoms alone."
+                    },
+                    {
+                        "title": "Appropriate Corrective Actions",
+                        "description": "We outline completed measures that directly address the concerns identified in Amazon's notification."
+                    },
+                    {
+                        "title": "Verifiable Supporting Documentation",
+                        "description": "We organize genuine, relevant evidence that substantiates your response and completed corrective actions."
+                    },
+                    {
+                        "title": "Practical Preventive Measures",
+                        "description": "We recommend operational controls designed to reduce the likelihood of similar policy violations."
+                    },
+                    {
+                        "title": "Case-Specific Appeal Preparation",
+                        "description": "We tailor each response to Amazon's stated requirements, suspension reason, and available evidence."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pricing",
+            "type": "amzPricing",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Account Reinstatement Service Pricing",
+                "pointsTitle": "Find Your Recovery Package",
+                "points": [
+                    "Suspension assessment",
+                    "Documentation review",
+                    "Appeal preparation",
+                    "Appeal revisions",
+                    "Case follow-up support"
+                ],
+                "plans": [
+                    {
+                        "title": "Initial Case Assessment",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Sellers seeking clarity about their account suspension and recovery options.",
+                        "features": [
+                            "Suspension assessment",
+                            "Initial documentation review",
+                            "Recommendations only",
+                            "Appeal revisions: not included",
+                            "Case follow-up support: not included"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Standard Reinstatement Support",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Sellers requiring professional assistance with an initial suspension appeal.",
+                        "features": [
+                            "Suspension assessment",
+                            "Detailed documentation review",
+                            "Case-specific appeal",
+                            "Appeal revisions: based on scope",
+                            "Case follow-up support: based on scope"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Complex Suspension Support",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Sellers facing complex policy violations or previously rejected appeals.",
+                        "features": [
+                            "Suspension assessment",
+                            "Comprehensive documentation review",
+                            "Complex case-specific appeal",
+                            "Previous appeal review and revisions",
+                            "Case follow-up support: based on scope"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Work With Our Amazon Suspension Consultants?",
+                "highlight": "Amazon Suspension Consultants",
+                "labelHeading": "What You Get",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Team",
+                    "Freelancer or VA"
+                ],
+                "rows": [
+                    {
+                        "label": "Suspension diagnosis",
+                        "ours": "Case-specific root cause analysis",
+                        "others": [
+                            "Depends on internal expertise",
+                            "Varies by individual experience"
+                        ]
+                    },
+                    {
+                        "label": "Amazon policy knowledge",
+                        "ours": "Policy-focused reinstatement guidance",
+                        "others": [
+                            "Requires ongoing policy knowledge",
+                            "Depends on specialization"
+                        ]
+                    },
+                    {
+                        "label": "Documentation review",
+                        "ours": "Structured review of supporting evidence",
+                        "others": [
+                            "Managed internally",
+                            "Varies by service scope"
+                        ]
+                    },
+                    {
+                        "label": "Appeal preparation",
+                        "ours": "Customized appeals and follow-up support",
+                        "others": [
+                            "Requires dedicated internal resources",
+                            "Depends on agreed deliverables"
+                        ]
+                    },
+                    {
+                        "label": "Preventive compliance",
+                        "ours": "Recommendations to reduce recurring violations",
+                        "others": [
+                            "Requires ongoing monitoring",
+                            "May require additional support"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "team",
+            "type": "amzTeam",
+            "enabled": true,
+            "data": {
+                "title": "Expert Amazon Seller Account Reinstatement",
+                "description": "Every suspension requires careful attention to evidence, policy requirements, and account history. We prioritize accuracy, consistency, and completeness throughout the account recovery process.",
+                "points": [
+                    "Case-specific policy assessment",
+                    "Evidence-backed appeal preparation",
+                    "Preventive compliance guidance"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
+                },
+                "cards": [
+                    {
+                        "title": "Suspension Notice and Deadline Checks",
+                        "description": "We review Amazon's notifications, submission instructions, and applicable deadlines to identify outstanding requirements and avoid unnecessary delays."
+                    },
+                    {
+                        "title": "Policy-Specific Case Assessment",
+                        "description": "We assess the suspension against relevant Amazon policies to ensure the proposed response addresses the specific compliance concern."
+                    },
+                    {
+                        "title": "Account History Review",
+                        "description": "We examine previous notifications, performance records, and appeal responses to identify unresolved issues that may affect reinstatement."
+                    },
+                    {
+                        "title": "Documentation Accuracy Checks",
+                        "description": "We check supporting documents for consistency, relevance, and completeness, identifying discrepancies that require clarification before submission."
+                    },
+                    {
+                        "title": "Corrective Action Verification",
+                        "description": "We review completed corrective measures and supporting evidence to ensure appeal statements accurately reflect actions taken by your business."
+                    },
+                    {
+                        "title": "Appeal Quality Review",
+                        "description": "We check appeal content for clarity, factual accuracy, and alignment with Amazon's stated concerns before finalizing the response."
+                    },
+                    {
+                        "title": "Secure Information Handling",
+                        "description": "We recommend secure document-sharing methods and authorized account access instead of sharing passwords or one-time verification codes."
+                    },
+                    {
+                        "title": "Post-Recovery Risk Assessment",
+                        "description": "We identify remaining compliance gaps and operational risks to help sellers maintain account health after selling privileges are restored."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audience",
+            "type": "amzAudience",
+            "enabled": true,
+            "data": {
+                "title": "Who We Work With",
+                "description": "We support Amazon sellers across different business and fulfillment models, tailoring recovery recommendations to the suspension reason, operational requirements, and available supporting evidence.",
+                "cards": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
+                        },
+                        "title": "Private Label Brands",
+                        "description": "We assist private label brands facing product compliance, intellectual property, authenticity, or account verification-related restrictions.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "Wholesale Sellers",
+                        "description": "We help wholesale sellers assess supplier documentation, sourcing records, and product authenticity concerns raised in suspension notices.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "Amazon FBA Sellers",
+                        "description": "We support FBA sellers facing inventory-related compliance concerns, product authenticity complaints, and account-level deactivation issues.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "Amazon FBM Sellers",
+                        "description": "We help merchant-fulfilled sellers address performance issues involving order defects, shipping delays, cancellations, and customer complaints.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audit",
+            "type": "amzAudit",
+            "enabled": true,
+            "data": {
+                "title": "Get Your Account Reviewed by Our Specialists",
+                "description": "Unsure how to respond to your suspension? Our Amazon reinstatement services begin with a case assessment to identify the appropriate next steps.",
+                "groups": [
+                    {
+                        "title": "What We Review",
+                        "description": "We examine your suspension details to understand the issues that remain unresolved.",
+                        "redCrosses": false,
+                        "items": [
+                            "Amazon suspension notifications",
+                            "Account Health concerns",
+                            "Previous appeal submissions and rejections",
+                            "Supporting business and product documentation",
+                            "Outstanding policy or verification issues"
+                        ]
+                    },
+                    {
+                        "title": "What We Recommend After Your Review",
+                        "description": "Based on our findings, we outline the evidence and actions your case requires.",
+                        "redCrosses": false,
+                        "items": [
+                            "Suspension-specific recommendations",
+                            "Necessary corrective actions",
+                            "Supporting documentation requirements",
+                            "Appropriate appeal strategy",
+                            "Preventive compliance measures"
+                        ]
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
+                "button": {
+                    "text": "",
+                    "href": ""
+                }
+            }
+        },
+        {
+            "id": "faq",
+            "type": "amzFaq",
+            "enabled": true,
+            "data": {
+                "title": "Frequently Asked Questions",
+                "description": "Find answers to common questions about seller account suspensions, appeals, documentation, reinstatement costs, and recovery options to help you understand your next steps.",
+                "items": [
+                    {
+                        "question": "What is Amazon account reinstatement?",
+                        "answer": "For sellers, account reinstatement is the process of requesting the restoration of selling privileges after suspension or deactivation. Sellers must address Amazon's stated concerns, follow applicable appeal instructions, and provide supporting evidence when requested."
+                    },
+                    {
+                        "question": "How do I submit an Amazon suspension appeal?",
+                        "answer": "Review your suspension notice and navigate to Account Health in Seller Central. Follow the available appeal instructions, submit the requested response and genuine supporting documents, and monitor Amazon's notifications for decisions or additional requirements."
+                    },
+                    {
+                        "question": "What documents are needed for an Amazon appeal?",
+                        "answer": "Documentation requirements vary by suspension type and may include supplier invoices, business records, identity verification documents, authorization letters, or evidence of corrective actions. All submitted documents should be genuine, accurate, and relevant to your case."
+                    },
+                    {
+                        "question": "How much do Amazon reinstatement services cost?",
+                        "answer": "Reinstatement costs depend on suspension complexity, documentation requirements, previous appeal history, and the level of support required. Bridgeway Digital provides customized quotes after assessing your case and determining the appropriate scope of assistance."
+                    },
+                    {
+                        "question": "How long does Amazon account reinstatement take?",
+                        "answer": "Reinstatement timelines vary depending on the suspension reason, evidence quality, case complexity, and Amazon's review process. Some cases require additional documentation or multiple responses, making it impossible to guarantee a specific recovery timeframe."
+                    },
+                    {
+                        "question": "Can you help if Amazon rejects my appeal?",
+                        "answer": "Yes. We review Amazon's response and previous submissions to identify missing evidence or unresolved concerns. If another appeal is available, we help prepare a revised response addressing Amazon's specific documentation and corrective action requirements."
+                    },
+                    {
+                        "question": "Do I need a Plan of Action for every suspension?",
+                        "answer": "No. Amazon may request a Plan of Action explaining the root cause, completed corrective actions, and preventive measures. However, some suspensions require identity verification, supporting documentation, or other responses instead of a formal POA."
+                    },
+                    {
+                        "question": "What happens to my funds during a suspension?",
+                        "answer": "Amazon may withhold funds following account deactivation under its disbursement eligibility policy. Fund release depends on account review, verification requirements, and outstanding liabilities. A separate funds disbursement appeal may be available depending on your circumstances."
+                    },
+                    {
+                        "question": "Can you guarantee Amazon account reinstatement?",
+                        "answer": "No. Amazon retains full authority over suspension reviews and reinstatement decisions. Our role is to help sellers prepare accurate, evidence-based, policy-compliant responses that address Amazon's concerns without making unsupported recovery promises."
+                    },
+                    {
+                        "question": "Can a permanently deactivated seller account be reinstated?",
+                        "answer": "It depends on the deactivation reason and available appeal options. Some cases may qualify for further review, while others may remain permanently deactivated. We assess Amazon's notifications to determine whether legitimate recovery options remain available."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "contact",
+            "type": "amzContact",
+            "enabled": true,
+            "data": {
+                "title": "Contact Us",
+                "description": "Tell us about your account suspension and previous appeals. Our team will assess your situation and help you determine appropriate next steps.",
+                "service": "Amazon Account Reinstatement Services",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
+                    },
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
+                    },
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
+                    },
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
+                    },
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
+                    },
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
+                    }
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
+                }
+            }
+        }
+    ]
+}

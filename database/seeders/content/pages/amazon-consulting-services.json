@@ -1,0 +1,798 @@
+{
+    "attributes": {
+        "slug": "amazon-consulting-services",
+        "title": "Amazon Consulting Services | Bridgeway Digital",
+        "template": "amazon-service",
+        "is_cms_managed": true,
+        "status": true,
+        "sort_order": 0
+    },
+    "seo": {
+        "meta_title": "Amazon Consulting Services | Bridgeway Digital",
+        "meta_description": "Work with an Amazon consultant who reviews your account, ads, listings and margins, then builds a clear growth roadmap. Book a free consultation.",
+        "seo_content": null,
+        "schema": null,
+        "microdata": null,
+        "enable_schema": true,
+        "enable_microdata": false,
+        "robots_index": "index",
+        "robots_follow": "follow",
+        "og_tags": null,
+        "canonical_url": "/amazon-consulting-services",
+        "keywords": "Amazon Consulting Services",
+        "og_title": "Amazon Consulting Services | Bridgeway Digital",
+        "og_description": "Work with an Amazon consultant who reviews your account, ads, listings and margins, then builds a clear growth roadmap. Book a free consultation.",
+        "og_type": "website",
+        "og_url": "https://bridgewaydigital.com/amazon-consulting-services",
+        "og_image": "/images/og/bridgeway-digital.png",
+        "twitter_card": "summary_large_image",
+        "twitter_title": "Amazon Consulting Services | Bridgeway Digital",
+        "twitter_description": "Work with an Amazon consultant who reviews your account, ads, listings and margins, then builds a clear growth roadmap. Book a free consultation.",
+        "twitter_image": "/images/og/bridgeway-digital.png"
+    },
+    "images": [],
+    "sections": [
+        {
+            "id": "hero",
+            "type": "amzHero",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Consulting Services",
+                "description": "Bridgeway Digital’s Amazon consulting services help sellers identify growth barriers and improve profitability. Our Amazon consultants assess account performance, advertising, product listings, and competitive positioning to develop a strategy aligned with your business goals.",
+                "highlight": "Work with an Amazon consultant who turns performance insights into actionable decisions.",
+                "points": [
+                    "Free Amazon store audit",
+                    "Account-specific growth recommendations",
+                    "Specialized SEO and PPC expertise"
+                ],
+                "primaryButton": {
+                    "text": "Book My Free Consultation",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "View Pricing",
+                    "href": "#pricing"
+                },
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon store results shown as sales and growth charts"
+                }
+            }
+        },
+        {
+            "id": "stats",
+            "type": "amzStats",
+            "enabled": true,
+            "data": {
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
+                "logos": [
+                    {
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
+                    }
+                ]
+            }
+        },
+        {
+            "id": "gaps",
+            "type": "amzGaps",
+            "enabled": true,
+            "data": {
+                "title": "What's Holding Your Amazon Business Back?",
+                "description": "Stagnant sales and shrinking margins often reflect weak positioning, inefficient spending, or unclear priorities. An Amazon seller consultant at Bridgeway identifies these underlying problems and recommends targeted improvements.",
+                "columns": [
+                    "What You See",
+                    "Why It Happens",
+                    "How We Help"
+                ],
+                "rows": [
+                    {
+                        "cells": [
+                            "Your sales have plateaued despite ongoing marketing efforts.",
+                            "Weak product positioning, poor targeting, or low listing conversion rates.",
+                            "Our Amazon sales consultant assesses performance gaps and identifies opportunities to increase sales."
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your revenue grows, but profit margins continue to shrink.",
+                            "Rising advertising costs, marketplace fees, or ineffective pricing decisions.",
+                            "We evaluate cost drivers and recommend strategies to improve profitability."
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "You're unsure which products or strategies to prioritize.",
+                            "Business decisions lack reliable market, competitor, and performance insights.",
+                            "We develop an actionable growth roadmap based on market data and business objectives."
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "services",
+            "type": "amzServices",
+            "enabled": true,
+            "data": {
+                "title": "What Our Amazon Seller Consulting Services Include",
+                "description": "Our Amazon consultants assess your business across eight key areas, combining account data, market research, and competitive insights to develop targeted recommendations for growth.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
+                },
+                "cards": [
+                    {
+                        "title": "Amazon Account Audits",
+                        "description": "We assess account performance, identify underlying growth barriers, and prioritize opportunities based on their potential impact on sales and profitability.",
+                        "linkText": "Audit My Account",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon Seller Central Consulting",
+                        "description": "We review Seller Central reports, catalog health, and account performance to identify operational gaps and recommend corrective actions.",
+                        "linkText": "Improve My Account",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon FBA Consulting",
+                        "description": "Our Amazon FBA consulting services evaluate fulfillment costs, inventory requirements, and product margins to guide more efficient fulfillment decisions.",
+                        "linkText": "Optimize My FBA Strategy",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon Advertising Strategy",
+                        "description": "An Amazon advertising consultant evaluates campaign structure, targeting, ACoS, and ROAS to recommend more efficient budget allocation.",
+                        "linkText": "Review My Ad Strategy",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Listing Performance Analysis",
+                        "description": "Our Amazon optimization consultant assesses listing content, keyword relevance, and conversion data to prioritize improvements that support product sales.",
+                        "linkText": "Assess My Listings",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Product Launch Strategy",
+                        "description": "Work with an Amazon marketing consultant to evaluate product demand, pricing, competitive positioning, and advertising requirements before launching new products.",
+                        "linkText": "Plan My Product Launch",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Market and Competitor Analysis",
+                        "description": "We analyze competitor positioning, pricing, search demand, and category trends to identify growth opportunities for your product portfolio.",
+                        "linkText": "Find My Market Opportunities",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon Brand Consulting",
+                        "description": "We evaluate brand positioning, product presentation, and customer expectations to develop consistent messaging that differentiates your brand on Amazon.",
+                        "linkText": "Strengthen My Brand",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "benefits",
+            "type": "amzBenefits",
+            "enabled": true,
+            "data": {
+                "title": "Make Better Business Decisions With Our Amazon Consultants",
+                "description": "Our Amazon consulting approach connects marketplace performance with your business objectives, helping you allocate resources effectively, evaluate growth opportunities, and make informed decisions.",
+                "cards": [
+                    {
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Identify Revenue Opportunities",
+                        "description": "Uncover unmet customer demand, overlooked product opportunities, and competitive gaps to identify new sources of revenue."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Improve Advertising Efficiency",
+                        "description": "Our Amazon marketing consultants identify inefficient campaigns and recommend where to redirect your existing advertising budget."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "Protect Product Margins",
+                        "description": "Understand how marketplace fees, fulfillment costs, and pricing decisions affect profitability before committing additional resources."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Strengthen Conversion Performance",
+                        "description": "Identify listing elements that create buying friction and prioritize improvements that help convert more visitors into customers."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Reduce Operational Risks",
+                        "description": "Recognize inventory risks, catalog inconsistencies, and account health concerns that could disrupt your Amazon business."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Prioritize Growth Opportunities",
+                        "description": "Focus your resources on opportunities with the greatest potential business impact rather than spreading efforts across competing priorities."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
+                    }
+                ],
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
+                }
+            }
+        },
+        {
+            "id": "proof",
+            "type": "amzProof",
+            "enabled": true,
+            "data": {
+                "title": "We don’t promise performance — we prove it.",
+                "slides": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
+                    }
+                ],
+                "button": {
+                    "text": "Discuss My Amazon Strategy",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "type": "amzSteps",
+            "enabled": true,
+            "data": {
+                "title": "When Should You Hire an Amazon Consultant?",
+                "paragraphs": [
+                    "**Expert Guidance at Critical Business Stages**",
+                    "Hire an Amazon expert when launching products, scaling sales, or resolving persistent performance issues requires specialized marketplace knowledge.",
+                    "Our Amazon seller consulting helps you evaluate critical business decisions, assess potential risks, and establish priorities before committing additional resources."
+                ],
+                "steps": [
+                    {
+                        "title": "Entering the Amazon Marketplace",
+                        "description": "An Amazon marketplace consultant evaluates product demand, competition, and launch readiness before you enter the market."
+                    },
+                    {
+                        "title": "Overcoming Stagnant Sales",
+                        "description": "Identify why sales have stalled and which strategic adjustments could restore growth."
+                    },
+                    {
+                        "title": "Scaling an Established Catalog",
+                        "description": "Assess expansion opportunities, product priorities, and operational capacity before committing additional resources."
+                    },
+                    {
+                        "title": "Improving an Existing Marketing Strategy",
+                        "description": "Get expert recommendations on advertising efficiency, organic visibility, and listing conversion performance."
+                    },
+                    {
+                        "title": "Evaluating Your Current Agency",
+                        "description": "Assess existing agency performance and identify strategic gaps before renewing or switching providers."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pricing",
+            "type": "amzPricing",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Consulting Services Pricing",
+                "pointsTitle": "Find Your Consulting Plan",
+                "points": [
+                    "Consulting scope",
+                    "Account assessment",
+                    "Strategic recommendations",
+                    "Deliverables",
+                    "Expert support"
+                ],
+                "plans": [
+                    {
+                        "title": "Focused Consultation",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "A focused Amazon consulting service for a specific business challenge.",
+                        "features": [
+                            "Single business challenge",
+                            "Targeted performance review",
+                            "Issue-specific recommendations",
+                            "Actionable next steps",
+                            "Specialist consultation"
+                        ],
+                        "button": {
+                            "text": "Book a Consultation",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Strategic Audit & Roadmap",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Ideal for brands seeking comprehensive account assessments and growth strategies.",
+                        "features": [
+                            "Comprehensive account review",
+                            "Detailed account audit",
+                            "Prioritized growth strategy",
+                            "Strategic growth roadmap",
+                            "Dedicated strategic guidance"
+                        ],
+                        "button": {
+                            "text": "Get My Growth Plan",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Ongoing Advisory",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Ongoing Amazon consultant services for brands needing regular strategic guidance.",
+                        "features": [
+                            "Ongoing strategic assessment",
+                            "Continuous performance review",
+                            "Evolving growth recommendations",
+                            "Updated action plans",
+                            "Ongoing expert support"
+                        ],
+                        "button": {
+                            "text": "Get Ongoing Support",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Choose Bridgeway as Your Amazon Consulting Agency?",
+                "highlight": "Bridgeway",
+                "labelHeading": "What You Get",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Team",
+                    "Independent Amazon Consultant"
+                ],
+                "rows": [
+                    {
+                        "label": "Marketplace expertise",
+                        "ours": "Specialists across SEO, PPC, and listing optimization",
+                        "others": [
+                            "Depends on team experience",
+                            "Individual specialization"
+                        ]
+                    },
+                    {
+                        "label": "Strategic approach",
+                        "ours": "Account-specific Amazon consultancy",
+                        "others": [
+                            "Internal business priorities",
+                            "Agreed consulting scope"
+                        ]
+                    },
+                    {
+                        "label": "Research and analysis",
+                        "ours": "Account, market, and competitor analysis",
+                        "others": [
+                            "Depends on available resources",
+                            "Varies by engagement"
+                        ]
+                    },
+                    {
+                        "label": "Implementation support",
+                        "ours": "Access to specialist Amazon services",
+                        "others": [
+                            "Managed internally",
+                            "Based on availability and scope"
+                        ]
+                    },
+                    {
+                        "label": "Accountability",
+                        "ours": "Defined recommendations and growth priorities",
+                        "others": [
+                            "Internal oversight",
+                            "Individual accountability"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "team",
+            "type": "amzTeam",
+            "enabled": true,
+            "data": {
+                "title": "Work With Our Amazon Consulting Experts",
+                "description": "Our Amazon seller consultants turn account data into structured recommendations your team can implement, supported by clear priorities, measurable goals, and practical strategic guidance.",
+                "points": [
+                    "Access to dedicated Amazon experts",
+                    "Data-backed recommendations",
+                    "Account-specific growth strategies"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
+                },
+                "cards": [
+                    {
+                        "title": "Detailed Performance Assessments",
+                        "description": "Our Amazon Seller Central consultants document performance gaps across your account, highlighting issues that require the most immediate attention."
+                    },
+                    {
+                        "title": "Competitive Benchmarking",
+                        "description": "Receive competitor benchmarks covering product positioning, search visibility, and pricing to understand where your brand stands within its category."
+                    },
+                    {
+                        "title": "Profitability Analysis",
+                        "description": "We assess product-level revenue, advertising costs, and marketplace fees to identify opportunities for improving margins and reducing unnecessary expenditure."
+                    },
+                    {
+                        "title": "Strategic Growth Roadmaps",
+                        "description": "Receive a structured growth roadmap that connects strategic recommendations with your business objectives, available resources, and marketplace growth stage."
+                    },
+                    {
+                        "title": "Prioritized Action Plans",
+                        "description": "We rank recommendations by potential impact and implementation effort, helping your team focus on the changes that matter most."
+                    },
+                    {
+                        "title": "Measurable Performance Targets",
+                        "description": "We establish relevant KPIs, including conversion rates, ACoS, and total sales, to measure progress against your business objectives."
+                    },
+                    {
+                        "title": "Implementation Guidance",
+                        "description": "Get practical direction on implementing recommendations internally or identifying activities that would benefit from specialized Amazon support."
+                    },
+                    {
+                        "title": "Ongoing Strategy Reviews",
+                        "description": "For ongoing engagements, we evaluate progress against agreed objectives and refine recommendations as account performance and market conditions change."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audience",
+            "type": "amzAudience",
+            "enabled": true,
+            "data": {
+                "title": "Who Our Amazon Seller Consulting Services Support",
+                "description": "Our Amazon consultancy services adapt to your business stage, selling model, and internal capabilities, providing strategic guidance aligned with your specific growth objectives.",
+                "cards": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
+                        },
+                        "title": "New Amazon Sellers",
+                        "description": "An Amazon seller consultant helps you validate product opportunities, understand marketplace requirements, and develop a strategy for your first launch.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "Established Brands",
+                        "description": "We identify opportunities to scale your catalog, strengthen profit margins, and improve the performance of existing product lines.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "FBA and FBM Sellers",
+                        "description": "Our Amazon FBA consultant evaluates fulfillment costs, inventory requirements, and product margins to guide more efficient fulfillment decisions.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "In-House Amazon Teams",
+                        "description": "We provide independent performance assessments, actionable recommendations, and strategic direction while your internal team retains control of execution.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audit",
+            "type": "amzAudit",
+            "enabled": true,
+            "data": {
+                "title": "Book a Free Consultation With Our Amazon Experts",
+                "description": "Our free consultation helps you understand what is limiting your Amazon business and determine where strategic guidance can make the greatest difference.",
+                "groups": [
+                    {
+                        "title": "Identify Your Biggest Growth Barriers",
+                        "description": "Our Amazon consultant reviews your business objectives and discusses the challenges affecting your performance.",
+                        "redCrosses": false,
+                        "items": [
+                            "Assess your current business performance",
+                            "Discuss advertising, listing, and profitability concerns",
+                            "Identify gaps in your existing strategy",
+                            "Explore competitive and operational challenges",
+                            "Determine areas requiring specialist expertise"
+                        ]
+                    },
+                    {
+                        "title": "Get a Clear Direction for Your Amazon Business",
+                        "description": "Based on our initial discussion, we recommend an Amazon consulting approach aligned with your business needs.",
+                        "redCrosses": false,
+                        "items": [
+                            "Establish priorities for further assessment",
+                            "Define achievable business objectives",
+                            "Identify suitable consulting engagement options",
+                            "Discuss implementation and specialist support",
+                            "Clarify deliverables, costs, and next steps"
+                        ]
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
+                "button": {
+                    "text": "",
+                    "href": ""
+                }
+            }
+        },
+        {
+            "id": "faq",
+            "type": "amzFaq",
+            "enabled": true,
+            "data": {
+                "title": "Frequently Asked Questions About Amazon Consulting Services",
+                "description": "Get clear answers about our consulting approach, engagement options, and marketplace expertise to determine what level of strategic support suits your business.",
+                "items": [
+                    {
+                        "question": "What Does an Amazon Consultant Do?",
+                        "answer": "An Amazon consultant evaluates marketplace performance, identifies business challenges, and recommends strategies to improve sales, profitability, and operations. At Bridgeway, we assess your account, advertising, listings, and competitive positioning to establish actionable growth priorities."
+                    },
+                    {
+                        "question": "How Much Do Amazon Consulting Services Cost?",
+                        "answer": "Our consulting fees depend on the project scope, business complexity, and level of support required. During your free consultation, we discuss your objectives and recommend an appropriate engagement based on your requirements."
+                    },
+                    {
+                        "question": "What Is the Difference Between Amazon Consulting and Account Management?",
+                        "answer": "Amazon consulting focuses on strategic assessments, recommendations, and business planning, while account management involves day-to-day operations and implementation. Bridgeway helps you determine the right level of support based on your internal resources and business goals."
+                    },
+                    {
+                        "question": "How Can an Amazon Marketing Consultant Improve My Business?",
+                        "answer": "An Amazon marketing consultant assesses search visibility, advertising efficiency, and listing conversion rates to identify performance gaps. Our recommendations help you prioritize marketing improvements that attract relevant shoppers, strengthen conversions, and support profitable growth."
+                    },
+                    {
+                        "question": "Do You Offer Amazon FBA Consulting Services?",
+                        "answer": "Yes. We assess FBA fulfillment costs, inventory requirements, and product profitability to identify operational improvement opportunities. Our recommendations consider your catalog, sales patterns, and business objectives to support more efficient fulfillment decisions."
+                    },
+                    {
+                        "question": "What Does Amazon Seller Central Consulting Cover?",
+                        "answer": "We review Seller Central performance reports, catalog structure, product listings, advertising, and account health. Our consultants identify operational and marketing gaps, then recommend which issues to address first based on your business priorities."
+                    },
+                    {
+                        "question": "How Does Amazon Vendor Consulting Differ From Seller Consulting?",
+                        "answer": "Seller Central consulting supports third-party sellers selling directly to customers. An Amazon Vendor Central consultant advises first-party suppliers selling wholesale to Amazon, while Amazon Vendor Central management involves ongoing vendor account operations."
+                    },
+                    {
+                        "question": "Can I Hire an Amazon Expert for a Specific Business Challenge?",
+                        "answer": "Yes. You can discuss a specific challenge, such as declining sales, an upcoming product launch, or inefficient advertising. We assess the issue and define a focused consulting scope based on the support you require."
+                    },
+                    {
+                        "question": "Do I Need to Provide Access to My Seller Central Account?",
+                        "answer": "Not for an initial consultation. For detailed account assessments, we may require performance reports or authorized Seller Central access. We discuss the necessary permissions and project scope before requesting access to your account."
+                    },
+                    {
+                        "question": "Can Your Amazon Seller Consultants Help My In-House Team?",
+                        "answer": "Yes. We support in-house teams through independent performance assessments, strategic recommendations, and prioritized action plans. Your team retains control of implementation, with additional specialist support available according to the agreed engagement scope."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "contact",
+            "type": "amzContact",
+            "enabled": true,
+            "data": {
+                "title": "Speak With an Amazon Consultant Today",
+                "description": "Share your business goals and marketplace challenges with our Amazon consulting agency. We'll help you determine the right next steps.",
+                "service": "Amazon Consulting Services",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
+                    },
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
+                    },
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
+                    },
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
+                    },
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
+                    },
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
+                    }
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
+                }
+            }
+        }
+    ]
+}

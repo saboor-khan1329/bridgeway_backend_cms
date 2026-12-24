@@ -2,6 +2,7 @@
 
 namespace Tests\Feature\Admin;
 
+use App\Services\AdminFileManagerService;
 use App\Models\Page;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
@@ -11,6 +12,24 @@ use Tests\TestCase;
 class FileManagerTest extends TestCase
 {
     use RefreshDatabase;
+
+    public function test_usage_snapshot_refreshes_after_upload_and_delete(): void
+    {
+        Storage::fake('public');
+        $manager = new AdminFileManagerService();
+        $this->assertSame(0, $manager->usedBytes());
+
+        $metadata = $manager->storeUploadedFile(
+            UploadedFile::fake()->createWithContent('banner.png', str_repeat('a', 64)),
+            'managed/tmp',
+            true
+        );
+        $this->assertGreaterThan(0, $manager->usedBytes());
+        $this->assertSame($manager->usedBytes(), $manager->usedBytes());
+
+        $manager->delete($metadata['path']);
+        $this->assertSame(0, $manager->usedBytes());
+    }
 
     public function test_file_manager_lists_files_and_usage(): void
     {
@@ -52,6 +71,25 @@ class FileManagerTest extends TestCase
 
         $response->assertStatus(422);
         $response->assertJsonValidationErrors('files');
+    }
+
+    public function test_multi_file_upload_does_not_leave_a_partial_batch_when_quota_fails(): void
+    {
+        Storage::fake('public');
+        $this->actingAsAdmin();
+        config(['admin_file_manager.quota_bytes' => 100]);
+
+        $this->withHeader('Accept', 'application/json')
+            ->post(route('admin.file-manager.upload'), [
+                'path' => 'managed/tmp',
+                'images_only' => 1,
+                'files' => [
+                    UploadedFile::fake()->createWithContent('first.png', str_repeat('a', 64)),
+                    UploadedFile::fake()->createWithContent('second.png', str_repeat('b', 64)),
+                ],
+            ])->assertStatus(422)->assertJsonValidationErrors('files');
+
+        $this->assertSame([], Storage::disk('public')->allFiles('managed/tmp'));
     }
 
     public function test_file_manager_cannot_delete_a_referenced_asset(): void

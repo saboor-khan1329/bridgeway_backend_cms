@@ -6,12 +6,60 @@ use App\Models\Service;
 use App\Support\FrontendCache;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Storage;
 use Tests\TestCase;
 
 class FrontendCacheInvalidationTest extends TestCase
 {
     use RefreshDatabase;
+
+    public function test_many_block_edits_in_one_transaction_send_one_revalidation_request(): void
+    {
+        config([
+            'frontend.cache.enabled' => true,
+            'frontend.cache.store' => 'array',
+            'frontend.revalidation.url' => 'https://frontend.test/api/revalidate',
+            'frontend.revalidation.secret' => 'test-secret',
+        ]);
+        Http::fake(['https://frontend.test/api/revalidate' => Http::response(['revalidated' => true])]);
+
+        DB::transaction(function (): void {
+            $service = Service::create(['title' => 'Development', 'status' => true]);
+            foreach (range(1, 5) as $index) {
+                $service->contentBlocks()->create([
+                    'section_key' => "section-{$index}",
+                    'type' => 'serviceHero',
+                    'data' => ['heading' => "Section {$index}"],
+                    'is_active' => true,
+                ]);
+            }
+        });
+
+        Http::assertSentCount(1);
+    }
+
+    public function test_separate_commits_each_invalidate_after_a_rollback(): void
+    {
+        config([
+            'frontend.cache.enabled' => true,
+            'frontend.cache.store' => 'array',
+            'frontend.revalidation.url' => 'https://frontend.test/api/revalidate',
+            'frontend.revalidation.secret' => 'test-secret',
+        ]);
+        Http::fake(['https://frontend.test/api/revalidate' => Http::response(['revalidated' => true])]);
+
+        $service = DB::transaction(fn () => Service::create(['title' => 'First', 'status' => true]));
+        Http::assertSentCount(1);
+
+        DB::beginTransaction();
+        $service->update(['title' => 'Rolled back']);
+        DB::rollBack();
+        Http::assertSentCount(1);
+
+        DB::transaction(fn () => $service->update(['title' => 'Second']));
+        Http::assertSentCount(2);
+    }
 
     public function test_cache_invalidation_waits_for_commit_and_ignores_rolled_back_edits(): void
     {

@@ -117,6 +117,7 @@ class SiteSettingController extends Controller
         $validated = $request->validate($rules);
         $existing = SiteSetting::allCached();
         $cleanupPaths = [];
+        $groupBags = [];
 
         foreach (self::FIELDS as $group => $fields) {
             $bag = [];
@@ -152,9 +153,17 @@ class SiteSettingController extends Controller
             }
 
             if ($bag !== []) {
-                SiteSetting::bulkPut($bag, $group);
+                $groupBags[$group] = $bag;
             }
         }
+
+        $emails = $validated['contact_email_addresses'] ?? [];
+        $phones = $validated['contact_phone_numbers'] ?? [];
+        $groupBags['contact'] = array_merge($groupBags['contact'] ?? [], [
+            'contact_email' => $emails[0] ?? null,
+            'contact_phone' => $phones[0] ?? null,
+        ]);
+        SiteSetting::bulkPutGroups($groupBags);
 
         foreach (array_unique(array_filter($cleanupPaths)) as $cleanupPath) {
             if (str_starts_with((string) $cleanupPath, 'managed/site-settings/')) {
@@ -165,13 +174,6 @@ class SiteSettingController extends Controller
                 );
             }
         }
-
-        $emails = $validated['contact_email_addresses'] ?? [];
-        $phones = $validated['contact_phone_numbers'] ?? [];
-        SiteSetting::bulkPut([
-            'contact_email' => $emails[0] ?? null,
-            'contact_phone' => $phones[0] ?? null,
-        ], 'contact');
 
         return back()->with('success', 'Settings updated.');
     }

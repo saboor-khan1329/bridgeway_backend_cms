@@ -11,6 +11,9 @@ use Illuminate\Validation\ValidationException;
 
 class AdminFileManagerService
 {
+    /** A directory tree scan is expensive; reuse it during one service request. */
+    private ?int $cachedUsedBytes = null;
+
     public function diskName(): string
     {
         return (string) config('admin_file_manager.disk', 'public');
@@ -28,9 +31,13 @@ class AdminFileManagerService
 
     public function usedBytes(): int
     {
+        if ($this->cachedUsedBytes !== null) {
+            return $this->cachedUsedBytes;
+        }
+
         $disk = Storage::disk($this->diskName());
 
-        return collect($disk->allFiles())
+        return $this->cachedUsedBytes = collect($disk->allFiles())
             ->sum(fn (string $path) => (int) $disk->size($path));
     }
 
@@ -250,11 +257,13 @@ class AdminFileManagerService
 
         if ($disk->directoryExists($path)) {
             $disk->deleteDirectory($path);
+            $this->cachedUsedBytes = null;
             return;
         }
 
         if ($disk->exists($path)) {
             $disk->delete($path);
+            $this->cachedUsedBytes = null;
             return;
         }
 
@@ -282,8 +291,18 @@ class AdminFileManagerService
         }
 
         $path = $file->storeAs($directory, $filename, $this->diskName());
+        if ($path === false) {
+            throw new \RuntimeException('Unable to store uploaded file.');
+        }
+        $this->cachedUsedBytes = null;
 
-        return $this->metadata($path);
+        try {
+            return $this->metadata($path);
+        } catch (\Throwable $exception) {
+            $disk->delete($path);
+            $this->cachedUsedBytes = null;
+            throw $exception;
+        }
     }
 
     public function assertManagedImagePath(string $path): array
@@ -350,6 +369,7 @@ class AdminFileManagerService
 
         if ($disk->exists($path)) {
             $disk->delete($path);
+            $this->cachedUsedBytes = null;
         }
     }
 

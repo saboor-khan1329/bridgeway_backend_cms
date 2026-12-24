@@ -130,6 +130,314 @@ class FrontendSectionSchema
                 ],
             ],
         ],
+        'amzAudience' => [
+            'title' => '',
+            'description' => '',
+            'cards' => [
+                [
+                    'image' => [
+                        'src' => '',
+                        'alt' => '',
+                    ],
+                    'title' => '',
+                    'description' => '',
+                    'linkText' => '',
+                    'linkHref' => '',
+                ],
+            ],
+        ],
+        'amzAudit' => [
+            'title' => '',
+            'description' => '',
+            'groups' => [
+                [
+                    'title' => '',
+                    'description' => '',
+                    'redCrosses' => false,
+                    'items' => [
+                        '',
+                    ],
+                ],
+            ],
+            'button' => [
+                'text' => '',
+                'href' => '',
+            ],
+            'image' => [
+                'src' => '',
+                'alt' => '',
+            ],
+        ],
+        'amzBenefits' => [
+            'title' => '',
+            'description' => '',
+            'cards' => [
+                [
+                    'icon' => '',
+                    'title' => '',
+                    'description' => '',
+                ],
+            ],
+        ],
+        'amzBrands' => [
+            'title' => '',
+            'logos' => [
+                [
+                    'src' => '',
+                    'alt' => '',
+                    'width' => 0,
+                    'height' => 0,
+                ],
+            ],
+        ],
+        'amzCompare' => [
+            'title' => '',
+            'highlight' => '',
+            'labelHeading' => '',
+            'logo' => [
+                'src' => '',
+                'alt' => '',
+            ],
+            'others' => [
+                '',
+            ],
+            'rows' => [
+                [
+                    'label' => '',
+                    'ours' => '',
+                    'others' => [
+                        '',
+                    ],
+                ],
+            ],
+        ],
+        'amzContact' => [
+            'title' => '',
+            'description' => '',
+            'service' => '',
+            'submitText' => '',
+            'fields' => [
+                'name' => [
+                    'label' => '',
+                    'placeholder' => '',
+                ],
+                'email' => [
+                    'label' => '',
+                    'placeholder' => '',
+                ],
+                'phone' => [
+                    'label' => '',
+                    'placeholder' => '',
+                ],
+                'budget' => [
+                    'label' => '',
+                    'placeholder' => '',
+                    'options' => [
+                        '',
+                    ],
+                ],
+                'deadline' => [
+                    'label' => '',
+                    'placeholder' => '',
+                    'options' => [
+                        '',
+                    ],
+                ],
+                'country' => [
+                    'label' => '',
+                    'placeholder' => '',
+                ],
+                'message' => [
+                    'label' => '',
+                    'placeholder' => '',
+                ],
+            ],
+            'image' => [
+                'src' => '',
+                'alt' => '',
+            ],
+        ],
+        'amzFaq' => [
+            'title' => '',
+            'description' => '',
+            'items' => [
+                [
+                    'question' => '',
+                    'answer' => '',
+                ],
+            ],
+        ],
+        'amzGaps' => [
+            'title' => '',
+            'description' => '',
+            'columns' => [
+                '',
+            ],
+            'rows' => [
+                [
+                    'cells' => [
+                        '',
+                    ],
+                ],
+            ],
+        ],
+        'amzHero' => [
+            'title' => '',
+            'description' => '',
+            'highlight' => '',
+            'points' => [
+                '',
+            ],
+            'primaryButton' => [
+                'text' => '',
+                'href' => '',
+            ],
+            'secondaryButton' => [
+                'text' => '',
+                'href' => '',
+            ],
+            'ratings' => [
+                [
+                    'logo' => [
+                        'src' => '',
+                        'alt' => '',
+                    ],
+                    'score' => '',
+                    'text' => '',
+                ],
+            ],
+            'image' => [
+                'src' => '',
+                'alt' => '',
+            ],
+        ],
+        'amzPricing' => [
+            'title' => '',
+            'pointsTitle' => '',
+            'points' => [
+                '',
+            ],
+            'plans' => [
+                [
+                    'title' => '',
+                    'price' => '',
+                    'duration' => '',
+                    'oldPrice' => '',
+                    'description' => '',
+                    'features' => [
+                        '',
+                    ],
+                    'button' => [
+                        'text' => '',
+                        'href' => '',
+                    ],
+                ],
+            ],
+            'note' => '',
+        ],
+        'amzProof' => [
+            'title' => '',
+            'slides' => [
+                [
+                    'image' => [
+                        'src' => '',
+                        'alt' => '',
+                    ],
+                    'value' => '',
+                    'label' => '',
+                ],
+            ],
+            'button' => [
+                'text' => '',
+                'href' => '',
+            ],
+        ],
+        'amzResults' => [
+            'title' => '',
+            'description' => '',
+            'stats' => [
+                [
+                    'value' => '',
+                    'label' => '',
+                ],
+            ],
+            'ratings' => [
+                [
+                    'logo' => [
+                        'src' => '',
+                        'alt' => '',
+                    ],
+                    'score' => '',
+                    'text' => '',
+                ],
+            ],
+            'cases' => [
+                [
+                    'image' => [
+                        'src' => '',
+                        'alt' => '',
+                    ],
+                    'brand' => '',
+                    'result' => '',
+                    'description' => '',
+                ],
+            ],
+            'closing' => '',
+            'button' => [
+                'text' => '',
+                'href' => '',
+            ],
+        ],
+        'amzServices' => [
+            'title' => '',
+            'description' => '',
+            'image' => [
+                'src' => '',
+                'alt' => '',
+            ],
+            'cards' => [
+                [
+                    'title' => '',
+                    'description' => '',
+                    'linkText' => '',
+                    'linkHref' => '',
+                ],
+            ],
+        ],
+        'amzStats' => [
+            'badge' => '',
+            'text' => '',
+            'stat' => '',
+        ],
+        'amzSteps' => [
+            'title' => '',
+            'paragraphs' => [
+                '',
+            ],
+            'steps' => [
+                [
+                    'title' => '',
+                    'description' => '',
+                ],
+            ],
+        ],
+        'amzTeam' => [
+            'title' => '',
+            'description' => '',
+            'points' => [
+                '',
+            ],
+            'image' => [
+                'src' => '',
+                'alt' => '',
+            ],
+            'cards' => [
+                [
+                    'title' => '',
+                    'description' => '',
+                ],
+            ],
+        ],
         'award' => [
             'groups' => [
                 [
@@ -929,6 +1237,20 @@ class FrontendSectionSchema
                         'placeholder' => '',
                     ],
                     'products' => [
+                        'label' => '',
+                        'placeholder' => '',
+                        'options' => [
+                            [
+                                'value' => '',
+                                'label' => '',
+                            ],
+                        ],
+                    ],
+                    'brand' => [
+                        'label' => '',
+                        'placeholder' => '',
+                    ],
+                    'service' => [
                         'label' => '',
                         'placeholder' => '',
                         'options' => [

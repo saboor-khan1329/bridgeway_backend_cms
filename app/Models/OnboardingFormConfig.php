@@ -2,11 +2,18 @@
 
 namespace App\Models;
 
+use App\Support\FrontendCache;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class OnboardingFormConfig extends Model
 {
+    protected static function booted(): void
+    {
+        static::saved(fn () => FrontendCache::bump());
+        static::deleted(fn () => FrontendCache::bump());
+    }
+
     protected $fillable = [
         'name',
         'description',

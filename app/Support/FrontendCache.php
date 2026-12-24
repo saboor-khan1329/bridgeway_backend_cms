@@ -3,6 +3,7 @@
 namespace App\Support;
 
 use Closure;
+use Illuminate\Contracts\Cache\LockTimeoutException;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
@@ -11,6 +12,9 @@ use Throwable;
 
 class FrontendCache
 {
+    /** One webhook/version rotation per committed database transaction. */
+    private static array $committedBumps = [];
+
     /**
      * Per-type TTL constants (seconds).
      * Override any with FRONTEND_CACHE_TTL_* environment variables.
@@ -46,13 +50,42 @@ class FrontendCache
             return $callback();
         }
 
-        $value = $callback();
+        $callbackStarted = false;
+        $fill = function () use ($store, $cacheKey, $callback, $ttlSeconds, &$callbackStarted): mixed {
+            // Another worker may have filled this key while we waited for the lock.
+            $cached = $store->get($cacheKey);
+            if ($cached !== null) return $cached;
+
+            $callbackStarted = true;
+            $value = $callback();
+            try {
+                $store->put($cacheKey, $value, max(1, $ttlSeconds ?? self::defaultTtl()));
+            } catch (Throwable $exception) {
+                report($exception);
+            }
+
+            return $value;
+        };
+
         try {
-            $store->put($cacheKey, $value, max(1, $ttlSeconds ?? self::defaultTtl()));
+            return $store->lock($cacheKey.':fill', 30)->block(2, $fill);
+        } catch (LockTimeoutException $exception) {
+            if ($callbackStarted) throw $exception;
+            // Cache availability must not become page availability. On a slow
+            // fill, retry the read and allow a second query if still missing.
+            try {
+                return $fill();
+            } catch (Throwable $exception) {
+                if ($callbackStarted) throw $exception;
+                report($exception);
+                return $callback();
+            }
         } catch (Throwable $exception) {
+            // If the application callback failed, propagate it exactly once.
+            if ($callbackStarted) throw $exception;
             report($exception);
+            return $callback();
         }
-        return $value;
     }
 
     /**
@@ -86,7 +119,12 @@ class FrontendCache
             $connection = DB::connection();
 
             if ($connection->transactionLevel() > 0) {
-                $connection->afterCommit(fn () => self::bumpNow());
+                $connectionId = spl_object_id($connection);
+                $connection->afterCommit(static function () use ($connectionId): void {
+                    if (isset(self::$committedBumps[$connectionId])) return;
+                    self::$committedBumps[$connectionId] = true;
+                    self::bumpNow();
+                });
 
                 return;
             }
@@ -95,6 +133,12 @@ class FrontendCache
         }
 
         self::bumpNow();
+    }
+
+    /** Laravel fires this event after all callbacks for that commit finish. */
+    public static function transactionCommitted(\Illuminate\Database\Connection $connection): void
+    {
+        unset(self::$committedBumps[spl_object_id($connection)]);
     }
 
     protected static function bumpNow(): void

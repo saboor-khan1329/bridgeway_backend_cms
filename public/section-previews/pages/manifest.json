@@ -1,0 +1,1390 @@
+{
+  "content/amazon-marketing-services/hero": {
+    "url": "/amazon-marketing-services",
+    "type": "sertHero"
+  },
+  "content/amazon-marketing-services/sert-slider": {
+    "url": "/amazon-marketing-services",
+    "type": "sertSlider"
+  },
+  "content/amazon-marketing-services/ppc-accordion": {
+    "url": "/amazon-marketing-services",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-marketing-services/ser-call": {
+    "url": "/amazon-marketing-services",
+    "type": "serCall"
+  },
+  "content/amazon-marketing-services/revenue-calculate": {
+    "url": "/amazon-marketing-services",
+    "type": "revenueCalculate"
+  },
+  "content/amazon-marketing-services/sert-card": {
+    "url": "/amazon-marketing-services",
+    "type": "sertCard"
+  },
+  "content/amazon-marketing-services/packages": {
+    "url": "/amazon-marketing-services",
+    "type": "sertPackages"
+  },
+  "content/amazon-marketing-services/sert-cta": {
+    "url": "/amazon-marketing-services",
+    "type": "sertCta"
+  },
+  "content/amazon-marketing-services/perform-card": {
+    "url": "/amazon-marketing-services",
+    "type": "performCard"
+  },
+  "content/amazon-marketing-services/sert-cta-two": {
+    "url": "/amazon-marketing-services",
+    "type": "sertCtaTwo"
+  },
+  "content/amazon-marketing-services/sert-content": {
+    "url": "/amazon-marketing-services",
+    "type": "sertContent"
+  },
+  "content/amazon-marketing-services/sert-ticker": {
+    "url": "/amazon-marketing-services",
+    "type": "sertTicker"
+  },
+  "content/amazon-marketing-services/made-the-choice": {
+    "url": "/amazon-marketing-services",
+    "type": "madeTheChoice"
+  },
+  "content/amazon-marketing-services/sert-ppc-accordion": {
+    "url": "/amazon-marketing-services",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-marketing-services/benifits": {
+    "url": "/amazon-marketing-services",
+    "type": "benefits"
+  },
+  "content/amazon-marketing-services/ser-table": {
+    "url": "/amazon-marketing-services",
+    "type": "serTable"
+  },
+  "content/amazon-marketing-services/sert-cta-three": {
+    "url": "/amazon-marketing-services",
+    "type": "sertCtaThree"
+  },
+  "content/amazon-marketing-services/development-cost": {
+    "url": "/amazon-marketing-services",
+    "type": "developmentCost"
+  },
+  "content/amazon-marketing-services/faq": {
+    "url": "/amazon-marketing-services",
+    "type": "serFaq"
+  },
+  "content/amazon-marketing-services/table-of-content": {
+    "url": "/amazon-marketing-services",
+    "type": "tableOfContent"
+  },
+  "content/amazon-ppc-management-services/hero": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertHero"
+  },
+  "content/amazon-ppc-management-services/sert-slider": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertSlider"
+  },
+  "content/amazon-ppc-management-services/ppc-accordion": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-ppc-management-services/ser-call": {
+    "url": "/amazon-ppc-management-services",
+    "type": "serCall"
+  },
+  "content/amazon-ppc-management-services/revenue-calculate": {
+    "url": "/amazon-ppc-management-services",
+    "type": "revenueCalculate"
+  },
+  "content/amazon-ppc-management-services/sert-card": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertCard"
+  },
+  "content/amazon-ppc-management-services/packages": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertPackages"
+  },
+  "content/amazon-ppc-management-services/sert-cta": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertCta"
+  },
+  "content/amazon-ppc-management-services/perform-card": {
+    "url": "/amazon-ppc-management-services",
+    "type": "performCard"
+  },
+  "content/amazon-ppc-management-services/sert-cta-two": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertCtaTwo"
+  },
+  "content/amazon-ppc-management-services/sert-content": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertContent"
+  },
+  "content/amazon-ppc-management-services/sert-ticker": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertTicker"
+  },
+  "content/amazon-ppc-management-services/made-the-choice": {
+    "url": "/amazon-ppc-management-services",
+    "type": "madeTheChoice"
+  },
+  "content/amazon-ppc-management-services/sert-ppc-accordion-2": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-ppc-management-services/benefits": {
+    "url": "/amazon-ppc-management-services",
+    "type": "benefits"
+  },
+  "content/amazon-ppc-management-services/table": {
+    "url": "/amazon-ppc-management-services",
+    "type": "serTable"
+  },
+  "content/amazon-ppc-management-services/sert-cta-three": {
+    "url": "/amazon-ppc-management-services",
+    "type": "sertCtaThree"
+  },
+  "content/amazon-ppc-management-services/development-cost": {
+    "url": "/amazon-ppc-management-services",
+    "type": "developmentCost"
+  },
+  "content/amazon-ppc-management-services/faq": {
+    "url": "/amazon-ppc-management-services",
+    "type": "serFaq"
+  },
+  "content/amazon-ppc-management-services/table-of-content": {
+    "url": "/amazon-ppc-management-services",
+    "type": "tableOfContent"
+  },
+  "content/amazon-product-listing-services/hero": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertHero"
+  },
+  "content/amazon-product-listing-services/sert-slider": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertSlider"
+  },
+  "content/amazon-product-listing-services/ppc-accordion": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-product-listing-services/ser-call": {
+    "url": "/amazon-product-listing-services",
+    "type": "serCall"
+  },
+  "content/amazon-product-listing-services/revenue-calculate": {
+    "url": "/amazon-product-listing-services",
+    "type": "revenueCalculate"
+  },
+  "content/amazon-product-listing-services/sert-card": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertCard"
+  },
+  "content/amazon-product-listing-services/packages": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertPackages"
+  },
+  "content/amazon-product-listing-services/sert-cta": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertCta"
+  },
+  "content/amazon-product-listing-services/perform-card": {
+    "url": "/amazon-product-listing-services",
+    "type": "performCard"
+  },
+  "content/amazon-product-listing-services/sert-cta-two": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertCtaTwo"
+  },
+  "content/amazon-product-listing-services/sert-content": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertContent"
+  },
+  "content/amazon-product-listing-services/sert-ticker": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertTicker"
+  },
+  "content/amazon-product-listing-services/made-the-choice": {
+    "url": "/amazon-product-listing-services",
+    "type": "madeTheChoice"
+  },
+  "content/amazon-product-listing-services/ppc-accordion-two": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-product-listing-services/benefits": {
+    "url": "/amazon-product-listing-services",
+    "type": "benefits"
+  },
+  "content/amazon-product-listing-services/table": {
+    "url": "/amazon-product-listing-services",
+    "type": "serTable"
+  },
+  "content/amazon-product-listing-services/sert-cta-three": {
+    "url": "/amazon-product-listing-services",
+    "type": "sertCtaThree"
+  },
+  "content/amazon-product-listing-services/development-cost": {
+    "url": "/amazon-product-listing-services",
+    "type": "developmentCost"
+  },
+  "content/amazon-product-listing-services/faq": {
+    "url": "/amazon-product-listing-services",
+    "type": "serFaq"
+  },
+  "content/amazon-product-listing-services/table-of-content": {
+    "url": "/amazon-product-listing-services",
+    "type": "tableOfContent"
+  },
+  "content/amazon-photography-service/hero": {
+    "url": "/amazon-photography-service",
+    "type": "sertHero"
+  },
+  "content/amazon-photography-service/sert-slider": {
+    "url": "/amazon-photography-service",
+    "type": "sertSlider"
+  },
+  "content/amazon-photography-service/two-col": {
+    "url": "/amazon-photography-service",
+    "type": "sertTwoColumn"
+  },
+  "content/amazon-photography-service/sert-two-column": {
+    "url": "/amazon-photography-service",
+    "type": "sertTwoColumn"
+  },
+  "content/amazon-photography-service/sert-two-column-2": {
+    "url": "/amazon-photography-service",
+    "type": "sertTwoColumn"
+  },
+  "content/amazon-photography-service/sert-two-column-3": {
+    "url": "/amazon-photography-service",
+    "type": "sertTwoColumn"
+  },
+  "content/amazon-photography-service/sert-two-column-4": {
+    "url": "/amazon-photography-service",
+    "type": "sertTwoColumn"
+  },
+  "content/amazon-photography-service/port-tabs": {
+    "url": "/amazon-photography-service",
+    "type": "portTabs"
+  },
+  "content/amazon-photography-service/ser-call": {
+    "url": "/amazon-photography-service",
+    "type": "serCall"
+  },
+  "content/amazon-photography-service/revenue-calculate": {
+    "url": "/amazon-photography-service",
+    "type": "revenueCalculate"
+  },
+  "content/amazon-photography-service/sert-card": {
+    "url": "/amazon-photography-service",
+    "type": "sertCard"
+  },
+  "content/amazon-photography-service/packages": {
+    "url": "/amazon-photography-service",
+    "type": "sertPackages"
+  },
+  "content/amazon-photography-service/sert-cta": {
+    "url": "/amazon-photography-service",
+    "type": "sertCta"
+  },
+  "content/amazon-photography-service/perform-card": {
+    "url": "/amazon-photography-service",
+    "type": "performCard"
+  },
+  "content/amazon-photography-service/sert-cta-two": {
+    "url": "/amazon-photography-service",
+    "type": "sertCtaTwo"
+  },
+  "content/amazon-photography-service/sert-content": {
+    "url": "/amazon-photography-service",
+    "type": "sertContent"
+  },
+  "content/amazon-photography-service/sert-ticker": {
+    "url": "/amazon-photography-service",
+    "type": "sertTicker"
+  },
+  "content/amazon-photography-service/made-the-choice": {
+    "url": "/amazon-photography-service",
+    "type": "madeTheChoice"
+  },
+  "content/amazon-photography-service/sert-ppc-accordion": {
+    "url": "/amazon-photography-service",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-photography-service/benefits": {
+    "url": "/amazon-photography-service",
+    "type": "benefits"
+  },
+  "content/amazon-photography-service/sert-cta-three": {
+    "url": "/amazon-photography-service",
+    "type": "sertCtaThree"
+  },
+  "content/amazon-photography-service/development-cost": {
+    "url": "/amazon-photography-service",
+    "type": "developmentCost"
+  },
+  "content/amazon-photography-service/faq": {
+    "url": "/amazon-photography-service",
+    "type": "serFaq"
+  },
+  "content/amazon-photography-service/table-of-content": {
+    "url": "/amazon-photography-service",
+    "type": "tableOfContent"
+  },
+  "content/amazon-product-research-services/hero": {
+    "url": "/amazon-product-research-services",
+    "type": "sertHero"
+  },
+  "content/amazon-product-research-services/sert-slider": {
+    "url": "/amazon-product-research-services",
+    "type": "sertSlider"
+  },
+  "content/amazon-product-research-services/ppc-accordion": {
+    "url": "/amazon-product-research-services",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-product-research-services/ser-call": {
+    "url": "/amazon-product-research-services",
+    "type": "serCall"
+  },
+  "content/amazon-product-research-services/sert-cta-two": {
+    "url": "/amazon-product-research-services",
+    "type": "sertCtaTwo"
+  },
+  "content/amazon-product-research-services/sert-card": {
+    "url": "/amazon-product-research-services",
+    "type": "sertCard"
+  },
+  "content/amazon-product-research-services/packages": {
+    "url": "/amazon-product-research-services",
+    "type": "sertPackages"
+  },
+  "content/amazon-product-research-services/sert-cta": {
+    "url": "/amazon-product-research-services",
+    "type": "sertCta"
+  },
+  "content/amazon-product-research-services/perform-card": {
+    "url": "/amazon-product-research-services",
+    "type": "performCard"
+  },
+  "content/amazon-product-research-services/sert-cta-two-2": {
+    "url": "/amazon-product-research-services",
+    "type": "sertCtaTwo"
+  },
+  "content/amazon-product-research-services/sert-content": {
+    "url": "/amazon-product-research-services",
+    "type": "sertContent"
+  },
+  "content/amazon-product-research-services/sert-ticker": {
+    "url": "/amazon-product-research-services",
+    "type": "sertTicker"
+  },
+  "content/amazon-product-research-services/made-the-choice": {
+    "url": "/amazon-product-research-services",
+    "type": "madeTheChoice"
+  },
+  "content/amazon-product-research-services/sert-ppc-accordion": {
+    "url": "/amazon-product-research-services",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-product-research-services/benefits": {
+    "url": "/amazon-product-research-services",
+    "type": "benefits"
+  },
+  "content/amazon-product-research-services/sert-cta-three": {
+    "url": "/amazon-product-research-services",
+    "type": "sertCtaThree"
+  },
+  "content/amazon-product-research-services/development-cost": {
+    "url": "/amazon-product-research-services",
+    "type": "developmentCost"
+  },
+  "content/amazon-product-research-services/faq": {
+    "url": "/amazon-product-research-services",
+    "type": "serFaq"
+  },
+  "content/amazon-product-research-services/table-of-content": {
+    "url": "/amazon-product-research-services",
+    "type": "tableOfContent"
+  },
+  "content/amazon-seo-services/hero": {
+    "url": "/amazon-seo-services",
+    "type": "sertHero"
+  },
+  "content/amazon-seo-services/sert-slider": {
+    "url": "/amazon-seo-services",
+    "type": "sertSlider"
+  },
+  "content/amazon-seo-services/ppc-accordion": {
+    "url": "/amazon-seo-services",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-seo-services/ser-call": {
+    "url": "/amazon-seo-services",
+    "type": "serCall"
+  },
+  "content/amazon-seo-services/revenue-calculate": {
+    "url": "/amazon-seo-services",
+    "type": "revenueCalculate"
+  },
+  "content/amazon-seo-services/sert-card": {
+    "url": "/amazon-seo-services",
+    "type": "sertCard"
+  },
+  "content/amazon-seo-services/packages": {
+    "url": "/amazon-seo-services",
+    "type": "sertPackages"
+  },
+  "content/amazon-seo-services/sert-cta": {
+    "url": "/amazon-seo-services",
+    "type": "sertCta"
+  },
+  "content/amazon-seo-services/perform-card": {
+    "url": "/amazon-seo-services",
+    "type": "performCard"
+  },
+  "content/amazon-seo-services/sert-cta-two": {
+    "url": "/amazon-seo-services",
+    "type": "sertCtaTwo"
+  },
+  "content/amazon-seo-services/sert-content": {
+    "url": "/amazon-seo-services",
+    "type": "sertContent"
+  },
+  "content/amazon-seo-services/sert-ticker": {
+    "url": "/amazon-seo-services",
+    "type": "sertTicker"
+  },
+  "content/amazon-seo-services/made-the-choice": {
+    "url": "/amazon-seo-services",
+    "type": "madeTheChoice"
+  },
+  "content/amazon-seo-services/sert-ppc-accordion": {
+    "url": "/amazon-seo-services",
+    "type": "sertPpcAccordion"
+  },
+  "content/amazon-seo-services/benifits": {
+    "url": "/amazon-seo-services",
+    "type": "benefits"
+  },
+  "content/amazon-seo-services/table": {
+    "url": "/amazon-seo-services",
+    "type": "serTable"
+  },
+  "content/amazon-seo-services/sert-cta-three": {
+    "url": "/amazon-seo-services",
+    "type": "sertCtaThree"
+  },
+  "content/amazon-seo-services/development-cost": {
+    "url": "/amazon-seo-services",
+    "type": "developmentCost"
+  },
+  "content/amazon-seo-services/faq": {
+    "url": "/amazon-seo-services",
+    "type": "serFaq"
+  },
+  "content/amazon-seo-services/table-of-content": {
+    "url": "/amazon-seo-services",
+    "type": "tableOfContent"
+  },
+  "content/angular-development-company/hero": {
+    "url": "/angular-development-company",
+    "type": "serviceHero"
+  },
+  "content/angular-development-company/ser-logo": {
+    "url": "/angular-development-company",
+    "type": "serLogo"
+  },
+  "content/angular-development-company/angular-development-services": {
+    "url": "/angular-development-company",
+    "type": "subService"
+  },
+  "content/angular-development-company/cta-one": {
+    "url": "/angular-development-company",
+    "type": "ctaOne"
+  },
+  "content/angular-development-company/ser-price": {
+    "url": "/angular-development-company",
+    "type": "serPrice"
+  },
+  "content/angular-development-company/expert-team": {
+    "url": "/angular-development-company",
+    "type": "expertTeam"
+  },
+  "content/angular-development-company/benefits": {
+    "url": "/angular-development-company",
+    "type": "featureComparison"
+  },
+  "content/angular-development-company/sub-service-2": {
+    "url": "/angular-development-company",
+    "type": "subService"
+  },
+  "content/angular-development-company/ser-why-business": {
+    "url": "/angular-development-company",
+    "type": "serWhyBusiness"
+  },
+  "content/angular-development-company/goals": {
+    "url": "/angular-development-company",
+    "type": "goals"
+  },
+  "content/angular-development-company/why-us": {
+    "url": "/angular-development-company",
+    "type": "whyTrust"
+  },
+  "content/angular-development-company/real-world-ticker": {
+    "url": "/angular-development-company",
+    "type": "realWorldTicker"
+  },
+  "content/angular-development-company/packages": {
+    "url": "/angular-development-company",
+    "type": "serTable"
+  },
+  "content/angular-development-company/ser-cta": {
+    "url": "/angular-development-company",
+    "type": "serCta"
+  },
+  "content/angular-development-company/faq": {
+    "url": "/angular-development-company",
+    "type": "serFaq"
+  },
+  "content/angular-development-company/ser-cta-two": {
+    "url": "/angular-development-company",
+    "type": "serCtaTwo"
+  },
+  "content/angular-development-company/development-cost": {
+    "url": "/angular-development-company",
+    "type": "developmentCost"
+  },
+  "content/angular-development-company/table-of-content": {
+    "url": "/angular-development-company",
+    "type": "tableOfContent"
+  },
+  "content/angular-development-company/ser-cta-three": {
+    "url": "/angular-development-company",
+    "type": "serCtaThree"
+  },
+  "content/angular-development-company/ser-contact-form": {
+    "url": "/angular-development-company",
+    "type": "serContactForm"
+  },
+  "content/get-a-free-quote/contact-hero": {
+    "url": "/get-a-free-quote",
+    "type": "contactHero"
+  },
+  "content/get-a-free-quote/made-the-choice": {
+    "url": "/get-a-free-quote",
+    "type": "madeTheChoice"
+  },
+  "content/blogs/blogs-hero": {
+    "url": "/blogs",
+    "type": "blogsHero"
+  },
+  "content/web-development-company/hero": {
+    "url": "/web-development-company",
+    "type": "sertHero"
+  },
+  "content/web-development-company/sert-slider": {
+    "url": "/web-development-company",
+    "type": "sertSlider"
+  },
+  "content/web-development-company/ppc-accordion": {
+    "url": "/web-development-company",
+    "type": "sertPpcAccordion"
+  },
+  "content/web-development-company/revenue-calculate": {
+    "url": "/web-development-company",
+    "type": "revenueCalculate"
+  },
+  "content/web-development-company/technologies": {
+    "url": "/web-development-company",
+    "type": "technologies"
+  },
+  "content/web-development-company/sert-card": {
+    "url": "/web-development-company",
+    "type": "sertCard"
+  },
+  "content/web-development-company/packages": {
+    "url": "/web-development-company",
+    "type": "sertPackages"
+  },
+  "content/web-development-company/sert-cta": {
+    "url": "/web-development-company",
+    "type": "sertCta"
+  },
+  "content/web-development-company/perform-card": {
+    "url": "/web-development-company",
+    "type": "performCard"
+  },
+  "content/web-development-company/sert-cta-two": {
+    "url": "/web-development-company",
+    "type": "sertCtaTwo"
+  },
+  "content/web-development-company/sert-content": {
+    "url": "/web-development-company",
+    "type": "sertContent"
+  },
+  "content/web-development-company/sert-ticker": {
+    "url": "/web-development-company",
+    "type": "sertTicker"
+  },
+  "content/web-development-company/made-the-choice": {
+    "url": "/web-development-company",
+    "type": "madeTheChoice"
+  },
+  "content/web-development-company/sert-solutions": {
+    "url": "/web-development-company",
+    "type": "sertSolutions"
+  },
+  "content/web-development-company/sert-ppc-accordion": {
+    "url": "/web-development-company",
+    "type": "sertPpcAccordion"
+  },
+  "content/web-development-company/benefits": {
+    "url": "/web-development-company",
+    "type": "benefits"
+  },
+  "content/web-development-company/table": {
+    "url": "/web-development-company",
+    "type": "serTable"
+  },
+  "content/web-development-company/sert-cta-three": {
+    "url": "/web-development-company",
+    "type": "sertCtaThree"
+  },
+  "content/web-development-company/development-cost": {
+    "url": "/web-development-company",
+    "type": "developmentCost"
+  },
+  "content/web-development-company/faq": {
+    "url": "/web-development-company",
+    "type": "serFaq"
+  },
+  "content/web-development-company/table-of-content": {
+    "url": "/web-development-company",
+    "type": "tableOfContent"
+  },
+  "service/angular-development-company-company/hero": {
+    "url": "/service/angular-development-company-company",
+    "type": "serviceHero"
+  },
+  "service/angular-development-company-company/logos": {
+    "url": "/service/angular-development-company-company",
+    "type": "serLogo"
+  },
+  "service/angular-development-company-company/sub-service": {
+    "url": "/service/angular-development-company-company",
+    "type": "subService"
+  },
+  "service/angular-development-company-company/cta-one": {
+    "url": "/service/angular-development-company-company",
+    "type": "ctaOne"
+  },
+  "service/angular-development-company-company/pricing": {
+    "url": "/service/angular-development-company-company",
+    "type": "serPrice"
+  },
+  "service/angular-development-company-company/expert-team": {
+    "url": "/service/angular-development-company-company",
+    "type": "expertTeam"
+  },
+  "service/angular-development-company-company/feature-comparison": {
+    "url": "/service/angular-development-company-company",
+    "type": "featureComparison"
+  },
+  "service/angular-development-company-company/sub-service-2": {
+    "url": "/service/angular-development-company-company",
+    "type": "subService"
+  },
+  "service/angular-development-company-company/why-business": {
+    "url": "/service/angular-development-company-company",
+    "type": "serWhyBusiness"
+  },
+  "service/angular-development-company-company/goals": {
+    "url": "/service/angular-development-company-company",
+    "type": "goals"
+  },
+  "service/angular-development-company-company/why-trust": {
+    "url": "/service/angular-development-company-company",
+    "type": "whyTrust"
+  },
+  "service/angular-development-company-company/real-world-ticker": {
+    "url": "/service/angular-development-company-company",
+    "type": "realWorldTicker"
+  },
+  "service/angular-development-company-company/ser-table": {
+    "url": "/service/angular-development-company-company",
+    "type": "serTable"
+  },
+  "service/angular-development-company-company/ser-cta": {
+    "url": "/service/angular-development-company-company",
+    "type": "serCta"
+  },
+  "service/angular-development-company-company/ser-faq": {
+    "url": "/service/angular-development-company-company",
+    "type": "serFaq"
+  },
+  "service/angular-development-company-company/ser-cta-two": {
+    "url": "/service/angular-development-company-company",
+    "type": "serCtaTwo"
+  },
+  "service/angular-development-company-company/development-cost": {
+    "url": "/service/angular-development-company-company",
+    "type": "developmentCost"
+  },
+  "service/angular-development-company-company/table-of-content": {
+    "url": "/service/angular-development-company-company",
+    "type": "tableOfContent"
+  },
+  "service/angular-development-company-company/ser-cta-three": {
+    "url": "/service/angular-development-company-company",
+    "type": "serCtaThree"
+  },
+  "service/angular-development-company-company/ser-contact-form": {
+    "url": "/service/angular-development-company-company",
+    "type": "serContactForm"
+  },
+  "service/e-commerce-website-development/hero": {
+    "url": "/service/e-commerce-website-development",
+    "type": "serviceHero"
+  },
+  "service/e-commerce-website-development/logos": {
+    "url": "/service/e-commerce-website-development",
+    "type": "serLogo"
+  },
+  "service/e-commerce-website-development/sub-service": {
+    "url": "/service/e-commerce-website-development",
+    "type": "subService"
+  },
+  "service/e-commerce-website-development/cta-one": {
+    "url": "/service/e-commerce-website-development",
+    "type": "ctaOne"
+  },
+  "service/e-commerce-website-development/pricing": {
+    "url": "/service/e-commerce-website-development",
+    "type": "serPrice"
+  },
+  "service/e-commerce-website-development/expert-team": {
+    "url": "/service/e-commerce-website-development",
+    "type": "expertTeam"
+  },
+  "service/e-commerce-website-development/feature-comparison": {
+    "url": "/service/e-commerce-website-development",
+    "type": "featureComparison"
+  },
+  "service/e-commerce-website-development/sub-service-2": {
+    "url": "/service/e-commerce-website-development",
+    "type": "subService"
+  },
+  "service/e-commerce-website-development/why-business": {
+    "url": "/service/e-commerce-website-development",
+    "type": "serWhyBusiness"
+  },
+  "service/e-commerce-website-development/goals": {
+    "url": "/service/e-commerce-website-development",
+    "type": "goals"
+  },
+  "service/e-commerce-website-development/why-trust": {
+    "url": "/service/e-commerce-website-development",
+    "type": "whyTrust"
+  },
+  "service/e-commerce-website-development/real-world-ticker": {
+    "url": "/service/e-commerce-website-development",
+    "type": "realWorldTicker"
+  },
+  "service/e-commerce-website-development/ser-table": {
+    "url": "/service/e-commerce-website-development",
+    "type": "serTable"
+  },
+  "service/e-commerce-website-development/ser-cta": {
+    "url": "/service/e-commerce-website-development",
+    "type": "serCta"
+  },
+  "service/e-commerce-website-development/ser-faq": {
+    "url": "/service/e-commerce-website-development",
+    "type": "serFaq"
+  },
+  "service/e-commerce-website-development/ser-cta-two": {
+    "url": "/service/e-commerce-website-development",
+    "type": "serCtaTwo"
+  },
+  "service/e-commerce-website-development/development-cost": {
+    "url": "/service/e-commerce-website-development",
+    "type": "developmentCost"
+  },
+  "service/e-commerce-website-development/table-of-content": {
+    "url": "/service/e-commerce-website-development",
+    "type": "tableOfContent"
+  },
+  "service/e-commerce-website-development/ser-cta-three": {
+    "url": "/service/e-commerce-website-development",
+    "type": "serCtaThree"
+  },
+  "service/e-commerce-website-development/ser-contact-form": {
+    "url": "/service/e-commerce-website-development",
+    "type": "serContactForm"
+  },
+  "service/laravel-development-company/hero": {
+    "url": "/service/laravel-development-company",
+    "type": "serviceHero"
+  },
+  "service/laravel-development-company/logos": {
+    "url": "/service/laravel-development-company",
+    "type": "serLogo"
+  },
+  "service/laravel-development-company/sub-service": {
+    "url": "/service/laravel-development-company",
+    "type": "subService"
+  },
+  "service/laravel-development-company/cta-one": {
+    "url": "/service/laravel-development-company",
+    "type": "ctaOne"
+  },
+  "service/laravel-development-company/pricing": {
+    "url": "/service/laravel-development-company",
+    "type": "serPrice"
+  },
+  "service/laravel-development-company/expert-team": {
+    "url": "/service/laravel-development-company",
+    "type": "expertTeam"
+  },
+  "service/laravel-development-company/feature-comparison": {
+    "url": "/service/laravel-development-company",
+    "type": "featureComparison"
+  },
+  "service/laravel-development-company/sub-service-2": {
+    "url": "/service/laravel-development-company",
+    "type": "subService"
+  },
+  "service/laravel-development-company/why-business": {
+    "url": "/service/laravel-development-company",
+    "type": "serWhyBusiness"
+  },
+  "service/laravel-development-company/goals": {
+    "url": "/service/laravel-development-company",
+    "type": "goals"
+  },
+  "service/laravel-development-company/why-trust": {
+    "url": "/service/laravel-development-company",
+    "type": "whyTrust"
+  },
+  "service/laravel-development-company/real-world-ticker": {
+    "url": "/service/laravel-development-company",
+    "type": "realWorldTicker"
+  },
+  "service/laravel-development-company/ser-table": {
+    "url": "/service/laravel-development-company",
+    "type": "serTable"
+  },
+  "service/laravel-development-company/ser-cta": {
+    "url": "/service/laravel-development-company",
+    "type": "serCta"
+  },
+  "service/laravel-development-company/ser-faq": {
+    "url": "/service/laravel-development-company",
+    "type": "serFaq"
+  },
+  "service/laravel-development-company/ser-cta-two": {
+    "url": "/service/laravel-development-company",
+    "type": "serCtaTwo"
+  },
+  "service/laravel-development-company/development-cost": {
+    "url": "/service/laravel-development-company",
+    "type": "developmentCost"
+  },
+  "service/laravel-development-company/table-of-content": {
+    "url": "/service/laravel-development-company",
+    "type": "tableOfContent"
+  },
+  "service/laravel-development-company/ser-cta-three": {
+    "url": "/service/laravel-development-company",
+    "type": "serCtaThree"
+  },
+  "service/laravel-development-company/ser-contact-form": {
+    "url": "/service/laravel-development-company",
+    "type": "serContactForm"
+  },
+  "service/magento-development-company/hero": {
+    "url": "/service/magento-development-company",
+    "type": "serviceHero"
+  },
+  "service/magento-development-company/logos": {
+    "url": "/service/magento-development-company",
+    "type": "serLogo"
+  },
+  "service/magento-development-company/sub-service": {
+    "url": "/service/magento-development-company",
+    "type": "subService"
+  },
+  "service/magento-development-company/cta-one": {
+    "url": "/service/magento-development-company",
+    "type": "ctaOne"
+  },
+  "service/magento-development-company/pricing": {
+    "url": "/service/magento-development-company",
+    "type": "serPrice"
+  },
+  "service/magento-development-company/expert-team": {
+    "url": "/service/magento-development-company",
+    "type": "expertTeam"
+  },
+  "service/magento-development-company/feature-comparison": {
+    "url": "/service/magento-development-company",
+    "type": "featureComparison"
+  },
+  "service/magento-development-company/sub-service-2": {
+    "url": "/service/magento-development-company",
+    "type": "subService"
+  },
+  "service/magento-development-company/why-business": {
+    "url": "/service/magento-development-company",
+    "type": "serWhyBusiness"
+  },
+  "service/magento-development-company/goals": {
+    "url": "/service/magento-development-company",
+    "type": "goals"
+  },
+  "service/magento-development-company/why-trust": {
+    "url": "/service/magento-development-company",
+    "type": "whyTrust"
+  },
+  "service/magento-development-company/real-world-ticker": {
+    "url": "/service/magento-development-company",
+    "type": "realWorldTicker"
+  },
+  "service/magento-development-company/ser-table": {
+    "url": "/service/magento-development-company",
+    "type": "serTable"
+  },
+  "service/magento-development-company/ser-cta": {
+    "url": "/service/magento-development-company",
+    "type": "serCta"
+  },
+  "service/magento-development-company/ser-faq": {
+    "url": "/service/magento-development-company",
+    "type": "serFaq"
+  },
+  "service/magento-development-company/ser-cta-two": {
+    "url": "/service/magento-development-company",
+    "type": "serCtaTwo"
+  },
+  "service/magento-development-company/development-cost": {
+    "url": "/service/magento-development-company",
+    "type": "developmentCost"
+  },
+  "service/magento-development-company/table-of-content": {
+    "url": "/service/magento-development-company",
+    "type": "tableOfContent"
+  },
+  "service/magento-development-company/ser-cta-three": {
+    "url": "/service/magento-development-company",
+    "type": "serCtaThree"
+  },
+  "service/magento-development-company/ser-contact-form": {
+    "url": "/service/magento-development-company",
+    "type": "serContactForm"
+  },
+  "service/php-development-company/hero": {
+    "url": "/service/php-development-company",
+    "type": "serviceHero"
+  },
+  "service/php-development-company/logos": {
+    "url": "/service/php-development-company",
+    "type": "serLogo"
+  },
+  "service/php-development-company/sub-service": {
+    "url": "/service/php-development-company",
+    "type": "subService"
+  },
+  "service/php-development-company/cta-one": {
+    "url": "/service/php-development-company",
+    "type": "ctaOne"
+  },
+  "service/php-development-company/pricing": {
+    "url": "/service/php-development-company",
+    "type": "serPrice"
+  },
+  "service/php-development-company/expert-team": {
+    "url": "/service/php-development-company",
+    "type": "expertTeam"
+  },
+  "service/php-development-company/feature-comparison": {
+    "url": "/service/php-development-company",
+    "type": "featureComparison"
+  },
+  "service/php-development-company/sub-service-2": {
+    "url": "/service/php-development-company",
+    "type": "subService"
+  },
+  "service/php-development-company/why-business": {
+    "url": "/service/php-development-company",
+    "type": "serWhyBusiness"
+  },
+  "service/php-development-company/goals": {
+    "url": "/service/php-development-company",
+    "type": "goals"
+  },
+  "service/php-development-company/why-trust": {
+    "url": "/service/php-development-company",
+    "type": "whyTrust"
+  },
+  "service/php-development-company/real-world-ticker": {
+    "url": "/service/php-development-company",
+    "type": "realWorldTicker"
+  },
+  "service/php-development-company/ser-table": {
+    "url": "/service/php-development-company",
+    "type": "serTable"
+  },
+  "service/php-development-company/ser-cta": {
+    "url": "/service/php-development-company",
+    "type": "serCta"
+  },
+  "service/php-development-company/ser-faq": {
+    "url": "/service/php-development-company",
+    "type": "serFaq"
+  },
+  "service/php-development-company/ser-cta-two": {
+    "url": "/service/php-development-company",
+    "type": "serCtaTwo"
+  },
+  "service/php-development-company/development-cost": {
+    "url": "/service/php-development-company",
+    "type": "developmentCost"
+  },
+  "service/php-development-company/table-of-content": {
+    "url": "/service/php-development-company",
+    "type": "tableOfContent"
+  },
+  "service/php-development-company/ser-cta-three": {
+    "url": "/service/php-development-company",
+    "type": "serCtaThree"
+  },
+  "service/php-development-company/ser-contact-form": {
+    "url": "/service/php-development-company",
+    "type": "serContactForm"
+  },
+  "service/python-development-services/hero": {
+    "url": "/service/python-development-services",
+    "type": "serviceHero"
+  },
+  "service/python-development-services/logos": {
+    "url": "/service/python-development-services",
+    "type": "serLogo"
+  },
+  "service/python-development-services/sub-service": {
+    "url": "/service/python-development-services",
+    "type": "subService"
+  },
+  "service/python-development-services/cta-one": {
+    "url": "/service/python-development-services",
+    "type": "ctaOne"
+  },
+  "service/python-development-services/pricing": {
+    "url": "/service/python-development-services",
+    "type": "serPrice"
+  },
+  "service/python-development-services/expert-team": {
+    "url": "/service/python-development-services",
+    "type": "expertTeam"
+  },
+  "service/python-development-services/feature-comparison": {
+    "url": "/service/python-development-services",
+    "type": "featureComparison"
+  },
+  "service/python-development-services/sub-service-2": {
+    "url": "/service/python-development-services",
+    "type": "subService"
+  },
+  "service/python-development-services/why-business": {
+    "url": "/service/python-development-services",
+    "type": "serWhyBusiness"
+  },
+  "service/python-development-services/goals": {
+    "url": "/service/python-development-services",
+    "type": "goals"
+  },
+  "service/python-development-services/why-trust": {
+    "url": "/service/python-development-services",
+    "type": "whyTrust"
+  },
+  "service/python-development-services/real-world-ticker": {
+    "url": "/service/python-development-services",
+    "type": "realWorldTicker"
+  },
+  "service/python-development-services/ser-table": {
+    "url": "/service/python-development-services",
+    "type": "serTable"
+  },
+  "service/python-development-services/ser-cta": {
+    "url": "/service/python-development-services",
+    "type": "serCta"
+  },
+  "service/python-development-services/ser-faq": {
+    "url": "/service/python-development-services",
+    "type": "serFaq"
+  },
+  "service/python-development-services/ser-cta-two": {
+    "url": "/service/python-development-services",
+    "type": "serCtaTwo"
+  },
+  "service/python-development-services/development-cost": {
+    "url": "/service/python-development-services",
+    "type": "developmentCost"
+  },
+  "service/python-development-services/table-of-content": {
+    "url": "/service/python-development-services",
+    "type": "tableOfContent"
+  },
+  "service/python-development-services/ser-cta-three": {
+    "url": "/service/python-development-services",
+    "type": "serCtaThree"
+  },
+  "service/python-development-services/ser-contact-form": {
+    "url": "/service/python-development-services",
+    "type": "serContactForm"
+  },
+  "service/react-js-development-company/hero": {
+    "url": "/service/react-js-development-company",
+    "type": "serviceHero"
+  },
+  "service/react-js-development-company/logos": {
+    "url": "/service/react-js-development-company",
+    "type": "serLogo"
+  },
+  "service/react-js-development-company/sub-service": {
+    "url": "/service/react-js-development-company",
+    "type": "subService"
+  },
+  "service/react-js-development-company/cta-one": {
+    "url": "/service/react-js-development-company",
+    "type": "ctaOne"
+  },
+  "service/react-js-development-company/pricing": {
+    "url": "/service/react-js-development-company",
+    "type": "serPrice"
+  },
+  "service/react-js-development-company/expert-team": {
+    "url": "/service/react-js-development-company",
+    "type": "expertTeam"
+  },
+  "service/react-js-development-company/feature-comparison": {
+    "url": "/service/react-js-development-company",
+    "type": "featureComparison"
+  },
+  "service/react-js-development-company/sub-service-2": {
+    "url": "/service/react-js-development-company",
+    "type": "subService"
+  },
+  "service/react-js-development-company/why-business": {
+    "url": "/service/react-js-development-company",
+    "type": "serWhyBusiness"
+  },
+  "service/react-js-development-company/goals": {
+    "url": "/service/react-js-development-company",
+    "type": "goals"
+  },
+  "service/react-js-development-company/why-trust": {
+    "url": "/service/react-js-development-company",
+    "type": "whyTrust"
+  },
+  "service/react-js-development-company/real-world-ticker": {
+    "url": "/service/react-js-development-company",
+    "type": "realWorldTicker"
+  },
+  "service/react-js-development-company/ser-table": {
+    "url": "/service/react-js-development-company",
+    "type": "serTable"
+  },
+  "service/react-js-development-company/ser-cta": {
+    "url": "/service/react-js-development-company",
+    "type": "serCta"
+  },
+  "service/react-js-development-company/ser-faq": {
+    "url": "/service/react-js-development-company",
+    "type": "serFaq"
+  },
+  "service/react-js-development-company/ser-cta-two": {
+    "url": "/service/react-js-development-company",
+    "type": "serCtaTwo"
+  },
+  "service/react-js-development-company/development-cost": {
+    "url": "/service/react-js-development-company",
+    "type": "developmentCost"
+  },
+  "service/react-js-development-company/table-of-content": {
+    "url": "/service/react-js-development-company",
+    "type": "tableOfContent"
+  },
+  "service/react-js-development-company/ser-cta-three": {
+    "url": "/service/react-js-development-company",
+    "type": "serCtaThree"
+  },
+  "service/react-js-development-company/ser-contact-form": {
+    "url": "/service/react-js-development-company",
+    "type": "serContactForm"
+  },
+  "service/shopify-development-services/hero": {
+    "url": "/service/shopify-development-services",
+    "type": "serviceHero"
+  },
+  "service/shopify-development-services/logos": {
+    "url": "/service/shopify-development-services",
+    "type": "serLogo"
+  },
+  "service/shopify-development-services/sub-service": {
+    "url": "/service/shopify-development-services",
+    "type": "subService"
+  },
+  "service/shopify-development-services/cta-one": {
+    "url": "/service/shopify-development-services",
+    "type": "ctaOne"
+  },
+  "service/shopify-development-services/pricing": {
+    "url": "/service/shopify-development-services",
+    "type": "serPrice"
+  },
+  "service/shopify-development-services/expert-team": {
+    "url": "/service/shopify-development-services",
+    "type": "expertTeam"
+  },
+  "service/shopify-development-services/feature-comparison": {
+    "url": "/service/shopify-development-services",
+    "type": "featureComparison"
+  },
+  "service/shopify-development-services/sub-service-2": {
+    "url": "/service/shopify-development-services",
+    "type": "subService"
+  },
+  "service/shopify-development-services/why-business": {
+    "url": "/service/shopify-development-services",
+    "type": "serWhyBusiness"
+  },
+  "service/shopify-development-services/goals": {
+    "url": "/service/shopify-development-services",
+    "type": "goals"
+  },
+  "service/shopify-development-services/why-trust": {
+    "url": "/service/shopify-development-services",
+    "type": "whyTrust"
+  },
+  "service/shopify-development-services/real-world-ticker": {
+    "url": "/service/shopify-development-services",
+    "type": "realWorldTicker"
+  },
+  "service/shopify-development-services/ser-table": {
+    "url": "/service/shopify-development-services",
+    "type": "serTable"
+  },
+  "service/shopify-development-services/ser-cta": {
+    "url": "/service/shopify-development-services",
+    "type": "serCta"
+  },
+  "service/shopify-development-services/ser-faq": {
+    "url": "/service/shopify-development-services",
+    "type": "serFaq"
+  },
+  "service/shopify-development-services/ser-cta-two": {
+    "url": "/service/shopify-development-services",
+    "type": "serCtaTwo"
+  },
+  "service/shopify-development-services/development-cost": {
+    "url": "/service/shopify-development-services",
+    "type": "developmentCost"
+  },
+  "service/shopify-development-services/table-of-content": {
+    "url": "/service/shopify-development-services",
+    "type": "tableOfContent"
+  },
+  "service/shopify-development-services/ser-cta-three": {
+    "url": "/service/shopify-development-services",
+    "type": "serCtaThree"
+  },
+  "service/shopify-development-services/ser-contact-form": {
+    "url": "/service/shopify-development-services",
+    "type": "serContactForm"
+  },
+  "service/white-label-web-development/hero": {
+    "url": "/service/white-label-web-development",
+    "type": "serviceHero"
+  },
+  "service/white-label-web-development/logos": {
+    "url": "/service/white-label-web-development",
+    "type": "serLogo"
+  },
+  "service/white-label-web-development/sub-service": {
+    "url": "/service/white-label-web-development",
+    "type": "subService"
+  },
+  "service/white-label-web-development/cta-one": {
+    "url": "/service/white-label-web-development",
+    "type": "ctaOne"
+  },
+  "service/white-label-web-development/pricing": {
+    "url": "/service/white-label-web-development",
+    "type": "serPrice"
+  },
+  "service/white-label-web-development/expert-team": {
+    "url": "/service/white-label-web-development",
+    "type": "expertTeam"
+  },
+  "service/white-label-web-development/feature-comparison": {
+    "url": "/service/white-label-web-development",
+    "type": "featureComparison"
+  },
+  "service/white-label-web-development/sub-service-2": {
+    "url": "/service/white-label-web-development",
+    "type": "subService"
+  },
+  "service/white-label-web-development/why-business": {
+    "url": "/service/white-label-web-development",
+    "type": "serWhyBusiness"
+  },
+  "service/white-label-web-development/goals": {
+    "url": "/service/white-label-web-development",
+    "type": "goals"
+  },
+  "service/white-label-web-development/why-trust": {
+    "url": "/service/white-label-web-development",
+    "type": "whyTrust"
+  },
+  "service/white-label-web-development/real-world-ticker": {
+    "url": "/service/white-label-web-development",
+    "type": "realWorldTicker"
+  },
+  "service/white-label-web-development/ser-table": {
+    "url": "/service/white-label-web-development",
+    "type": "serTable"
+  },
+  "service/white-label-web-development/ser-cta": {
+    "url": "/service/white-label-web-development",
+    "type": "serCta"
+  },
+  "service/white-label-web-development/ser-faq": {
+    "url": "/service/white-label-web-development",
+    "type": "serFaq"
+  },
+  "service/white-label-web-development/ser-cta-two": {
+    "url": "/service/white-label-web-development",
+    "type": "serCtaTwo"
+  },
+  "service/white-label-web-development/development-cost": {
+    "url": "/service/white-label-web-development",
+    "type": "developmentCost"
+  },
+  "service/white-label-web-development/table-of-content": {
+    "url": "/service/white-label-web-development",
+    "type": "tableOfContent"
+  },
+  "service/white-label-web-development/ser-cta-three": {
+    "url": "/service/white-label-web-development",
+    "type": "serCtaThree"
+  },
+  "service/white-label-web-development/ser-contact-form": {
+    "url": "/service/white-label-web-development",
+    "type": "serContactForm"
+  }
+}

@@ -38,7 +38,7 @@
             "enabled": true,
             "data": {
                 "heading": "Angular JS Web Development Company- Solutions for Superior Web Performance",
-                "description": "BridgeWayDigital offers scalable Angular development services. A trusted Angular development services company for fast, dynamic, and modern web apps.",
+                "description": "Boost your online presence with our Angular JS web development, delivering dynamic, high-performance applications for growth and sustainability.",
                 "btn": {
                     "text": "Get Your Free Quote"
                 },
@@ -60,7 +60,7 @@
                     }
                 ],
                 "form": {
-                    "label": "Tell us about your Angular project",
+                    "label": "Enter your details",
                     "placeholder": "Enter your details",
                     "submitText": "Get Your Free Quote"
                 },
@@ -107,28 +107,28 @@
                 "highlight": "500",
                 "logos": [
                     {
-                        "ImgSrc": "/images/service/ser-logo-1.svg",
-                        "alt": "Client logo 1"
+                        "ImgSrc": "/new_assets/images/havas-logo-for-digital-marketing-services.webp",
+                        "alt": "Havas logo for digital marketing services"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-2.webp",
-                        "alt": "Client logo 2"
+                        "ImgSrc": "/new_assets/images/decathlon-logo-for-sports-and-retail-brand.webp",
+                        "alt": "Decathlon logo for sports and retail brand"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-3.webp",
-                        "alt": "Client logo 3"
+                        "ImgSrc": "/new_assets/images/ogilvy-logo-for-marketing-and-advertising.webp",
+                        "alt": "Ogilvy logo for marketing and advertising"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-4.webp",
-                        "alt": "Client logo 4"
+                        "ImgSrc": "/new_assets/images/mccann-logo-for-advertising-solutions.webp",
+                        "alt": "McCann logo for advertising solutions"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-5.webp",
-                        "alt": "Client logo 5"
+                        "ImgSrc": "/new_assets/images/citadines-logo-for-hospitality-industry.webp",
+                        "alt": "Citadines logo for hospitality industry"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-6.webp",
-                        "alt": "Client logo 6"
+                        "ImgSrc": "/new_assets/images/isobar-logo-for-digital-transformation.webp",
+                        "alt": "Isobar logo for digital transformation"
                     }
                 ]
             }
@@ -140,39 +140,39 @@
             "data": {
                 "MainTitle": "Enhance Your Online Presence Via Robust Angular JS Development Services",
                 "desc": "Whether you’re looking to upgrade your current website or build a new, dynamic web application, our customizable AngularJS development services can help. Learn more about our tailored plans for creating responsive, scalable applications that engage users and drive business growth.",
-                "btnText": "SEND ME A PROPOSAL ➜",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.webp",
+                        "ImgSrc": "/website/images/web-development-services-icon-for-digital-strategy.webp",
                         "title": "AngularJS Template Development",
                         "desc": "Elevate your brand's online presence with our custom AngularJS theme and template development services. We create visually stunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-2.webp",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/website/images/digital-marketing-services-icon.webp",
+                        "title": "AngularJS Performance Monitoring",
+                        "desc": "Optimize your AngularJS application's speed and reliability with our comprehensive performance monitoring services. We analyze and fine-tune your app's performance to ensure fast load times, smooth navigation, and a superior user experience that keeps your audience engaged."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-3.webp",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/seo-services-icon-for-optimized-search-engine-performance.webp",
+                        "title": "AngularJS E-Commerce Solutions",
+                        "desc": "Transform your online store with our AngularJS e-commerce solutions. We build scalable, secure, and feature-rich e-commerce platforms that offer seamless shopping experiences, advanced payment integration, and robust inventory management, driving sales and customer satisfaction."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-4.webp",
+                        "ImgSrc": "/website/images/video-animation-services-icon-for-content-creation.webp",
                         "title": "AngularJS SEO Optimization",
                         "desc": "Our AngularJS web development company ensures your site ranks high on search engines. We optimize AngularJS applications with SEO-friendly practices, including proper meta tags, URLs, and content structure, to improve visibility and attract organic traffic."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-5.webp",
+                        "ImgSrc": "/website/images/image-showing-interactive-design-features-in-modern-web-layouts.webp",
                         "title": "AngularJS Mobile Optimization",
                         "desc": "Ensure your web application performs flawlessly across all devices with our AngularJS mobile optimization services. We adapt your AngularJS app for mobile users, ensuring fast load times, responsive design, and optimal performance on smartphones and tablets."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-6.webp",
+                        "ImgSrc": "/website/images/image-featuring-dynamic-user-interface-transitions-in-website-design.webp",
                         "title": "AngularJS Data Binding",
                         "desc": "Leverage the power of AngularJS data binding to create dynamic, real-time applications. Our expertise in data binding ensures seamless integration between the model and view components, enabling efficient data handling and enhancing user interactions across your application."
                     }
                 ],
+                "btnText": "SEND ME A PROPOSAL ➜",
                 "btnHref": "/get-a-free-quote"
             }
         },
@@ -201,8 +201,8 @@
                     "height": 200
                 },
                 "button": {
-                    "text": "GET STARTED ➜",
-                    "href": "/get-a-free-quote"
+                    "href": "/get-a-free-quote",
+                    "text": "GET STARTED ➜"
                 }
             }
         },
@@ -276,10 +276,10 @@
                     },
                     "startingAt": "Starting at",
                     "priceSuffix": "/ project",
-                    "includedTitle": "What’s Included:",
+                    "includedTitle": "How we determine pricing",
                     "button": {
-                        "text": "GET MY CUSTOM QUOTE ➜",
-                        "href": "/get-a-free-quote"
+                        "href": "/get-a-free-quote",
+                        "text": "GET MY CUSTOM QUOTE ➜"
                     },
                     "background": {
                         "src": "/images/service/SerPrice-bg.webp",
@@ -308,64 +308,64 @@
                 },
                 "sliderData": [
                     {
-                        "title": "Education Platform",
-                        "organization": "Online Learning Provider",
-                        "challenge": "Increase student interaction and make complex course journeys easier to navigate.",
-                        "initiativeTextOne": "Developed interactive Angular quizzes and learning modules.",
-                        "initiativeTextTwo": "Enhanced real-time chat and discussion workflows.",
-                        "initiativeTextThree": "Streamlined course navigation with route-level optimization.",
+                        "title": "E-commerce Client",
+                        "organization": "",
+                        "challenge": "Enhance user experience for a large-scale e-commerce platform.",
+                        "initiativeTextOne": "Integration of Angular JS-based dynamic product filtering.",
+                        "initiativeTextTwo": "Optimization of page load speeds with lazy loading techniques.",
+                        "initiativeTextThree": "Implementation of custom Angular JS components for seamless shopping experience.",
+                        "percentage": "50%",
+                        "increase": "INCREASE IN USER ENGAGEMENT"
+                    },
+                    {
+                        "title": "Healthcare Client",
+                        "organization": "",
+                        "challenge": "Improve patient portal access and data handling.",
+                        "initiativeTextOne": "Secure Angular JS-based patient data integration.",
+                        "initiativeTextTwo": "Implementation of real-time appointment booking features.",
+                        "initiativeTextThree": "Optimization of mobile access for patient portals.",
+                        "percentage": "40%",
+                        "increase": "INCREASE IN PATIENT SATISFACTION"
+                    },
+                    {
+                        "title": "Educational Client",
+                        "organization": "",
+                        "challenge": "Increase student interaction on an online learning platform.",
+                        "initiativeTextOne": "Development of interactive Angular JS quizzes and modules.",
+                        "initiativeTextTwo": "Enhancement of real-time chat and discussion features.",
+                        "initiativeTextThree": "Streamlining course navigation with Angular JS routing.",
                         "percentage": "65%",
                         "increase": "INCREASE IN STUDENT PARTICIPATION"
                     },
                     {
-                        "title": "Healthcare Portal",
-                        "organization": "U.S. Healthcare Company",
-                        "challenge": "Modernize a slow patient portal while protecting critical workflows.",
-                        "initiativeTextOne": "Rebuilt reusable interface components with typed data contracts.",
-                        "initiativeTextTwo": "Improved authentication, validation, and error handling.",
-                        "initiativeTextThree": "Reduced initial bundle weight with lazy-loaded routes.",
-                        "percentage": "48%",
-                        "increase": "FASTER CORE WORKFLOWS"
-                    },
-                    {
-                        "title": "Commerce Dashboard",
-                        "organization": "Multi-Store Retailer",
-                        "challenge": "Unify inventory, orders, and performance data in one responsive dashboard.",
-                        "initiativeTextOne": "Created reusable reporting and visualization components.",
-                        "initiativeTextTwo": "Integrated inventory and order-management APIs.",
-                        "initiativeTextThree": "Added role-based views for operations and leadership teams.",
-                        "percentage": "40%",
-                        "increase": "LESS MANUAL REPORTING"
-                    },
-                    {
-                        "title": "Logistics Application",
-                        "organization": "Regional Logistics Provider",
-                        "challenge": "Give dispatch teams reliable real-time visibility across active deliveries.",
-                        "initiativeTextOne": "Implemented live status updates and resilient loading states.",
-                        "initiativeTextTwo": "Optimized data refreshes to reduce unnecessary requests.",
-                        "initiativeTextThree": "Improved mobile layouts for teams working in the field.",
-                        "percentage": "2X",
-                        "increase": "FASTER STATUS UPDATES"
-                    },
-                    {
-                        "title": "SaaS Administration",
-                        "organization": "B2B Software Company",
-                        "challenge": "Scale an administration interface as products, roles, and customers grew.",
-                        "initiativeTextOne": "Introduced a reusable component and form architecture.",
-                        "initiativeTextTwo": "Standardized permissions and route guards.",
-                        "initiativeTextThree": "Expanded automated coverage for business-critical flows.",
+                        "title": "Retail Client",
+                        "organization": "",
+                        "challenge": "Streamline inventory management for multiple store locations.",
+                        "initiativeTextOne": "Development of a centralized inventory management system with Angular JS.",
+                        "initiativeTextTwo": "Integration of real-time data synchronization across stores.",
+                        "initiativeTextThree": "Optimization of the user interface for ease of use.",
                         "percentage": "55%",
-                        "increase": "FASTER FEATURE DELIVERY"
+                        "increase": "INCREASE IN INVENTORY ACCURACY"
                     },
                     {
-                        "title": "Financial Reporting",
-                        "organization": "Professional Services Firm",
-                        "challenge": "Turn complex reporting workflows into a clear, responsive application.",
-                        "initiativeTextOne": "Built accessible tables, filters, and export workflows.",
-                        "initiativeTextTwo": "Integrated secure reporting APIs and validation.",
-                        "initiativeTextThree": "Improved rendering performance for data-heavy views.",
-                        "percentage": "35%",
-                        "increase": "IMPROVEMENT IN TASK COMPLETION"
+                        "title": "Finance Client",
+                        "organization": "",
+                        "challenge": "Boost online banking application performance and security.",
+                        "initiativeTextOne": "Implementation of Angular JS for secure data transactions.",
+                        "initiativeTextTwo": "Enhancement of the user dashboard with real-time updates.",
+                        "initiativeTextThree": "Optimization of mobile application performance.",
+                        "percentage": "70%",
+                        "increase": "INCREASE IN USER RETENTION"
+                    },
+                    {
+                        "title": "Logistics Client",
+                        "organization": "",
+                        "challenge": "Improve tracking and management of shipments globally.",
+                        "initiativeTextOne": "Integration of Angular JS-based shipment tracking dashboard.",
+                        "initiativeTextTwo": "Real-time data updates for shipment statuses.",
+                        "initiativeTextThree": "Optimization of backend data handling with Angular JS.",
+                        "percentage": "60%",
+                        "increase": "IMPROVEMENT IN TRACKING ACCURACY"
                     }
                 ],
                 "imgWidth": 500,
@@ -377,10 +377,10 @@
             "type": "featureComparison",
             "enabled": true,
             "data": {
-                "heading": "Angular Development Built for Sustainable Digital Growth",
+                "heading": "Best in class Angular JS Web Development Company",
                 "icon": {
-                    "src": "/images/service/angular-icon.svg",
-                    "alt": "Angular"
+                    "src": "/new_assets/images/open-close-body-image-for-flexible-business-solutions.webp",
+                    "alt": ""
                 },
                 "comparisonTableData": {
                     "headings": {
@@ -389,38 +389,38 @@
                     },
                     "rows": [
                         {
-                            "left": "Scalable, component-based architecture designed for future growth",
-                            "right": "Tightly coupled code that becomes expensive to extend"
+                            "left": "Custom, responsive design tailored to your specific needs",
+                            "right": "Generic, one-size-fits-all design lacking flexibility"
                         },
                         {
-                            "left": "SEO-aware rendering and content structure for stronger discoverability",
-                            "right": "Client-only rendering that can limit crawlability and content visibility"
+                            "left": "Faster load times and performance enhancements",
+                            "right": "Slower, less efficient site performance"
                         },
                         {
-                            "left": "Performance budgets and Core Web Vitals optimization",
-                            "right": "Slow interactions, oversized bundles, and avoidable user drop-off"
+                            "left": "SEO-friendly architecture for better search engine ranking",
+                            "right": "Limited SEO features, reducing visibility"
                         },
                         {
-                            "left": "Tested API integrations with clear error and loading states",
-                            "right": "Fragile integrations that interrupt critical user journeys"
+                            "left": "Advanced security protocols ensuring data protection",
+                            "right": "Basic security measures with potential vulnerabilities"
                         },
                         {
-                            "left": "Planned upgrades, documentation, and maintainable coding standards",
-                            "right": "Technical debt and risky framework upgrades"
+                            "left": "User-centric design enhancing engagement and experience",
+                            "right": "Clunky, outdated design reducing user satisfaction"
                         }
                     ]
                 },
                 "rightData": {
-                    "comment": "Bridgeway Digital improved our Angular application’s speed, reliability, and maintainability while giving our team a clear foundation for future releases.",
-                    "customerName": "Alex P., Senior Executive",
+                    "comment": "\"Our project required a flexible front-end solution, and the team delivered beyond our expectations. The new Angular JS-based system is faster, more secure, and has dramatically improved our customer engagement.\"",
+                    "customerName": "Austin A, Director Marketing",
                     "achivements": [
                         {
-                            "value": "65%",
-                            "detail": "increase in student participation for a featured Angular learning platform."
+                            "value": "70%",
+                            "detail": "of clients saw improved site performance after implementing our Angular JS solution."
                         },
                         {
-                            "value": "98%",
-                            "detail": "client satisfaction across our Angular delivery engagements."
+                            "value": "75%",
+                            "detail": "of businesses reported higher user retention rates with our optimized Angular JS web development services."
                         }
                     ]
                 }
@@ -433,55 +433,53 @@
             "data": {
                 "MainTitle": "Your search for Angular JS web development services ends here",
                 "desc": "Learn more about why businesses choose us for their long-term Angular JS development needs:",
-                "btnText": "SEND ME A PROPOSAL ➜",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-two-1.webp",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and template development services. We create visually stunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/new_assets/images/client-satisfaction-badge-for-positive-client-feedback.webp",
+                        "title": "Client Satisfaction",
+                        "desc": "Our 93% client satisfaction rate surpasses industry standards with a recommendation score 450% higher. We integrate seamlessly, measuring success by your achievements, ensuring results that consistently exceed expectations and foster long-term partnerships, unlike other agencies."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-two-2.webp",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/new_assets/images/proven-expertise-illustration-for-business-credibility.webp",
+                        "title": "Extensive Expertise",
+                        "desc": "With over 16 years of Angular JS development experience, we offer full-service digital solutions. Our team’s adaptability to emerging technologies, including progressive web apps and framework updates, ensures your business remains competitive and benefits from cutting-edge advancements in web development."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-two-3.webp",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/new_assets/images/measurable-results-illustration-for-business-strategies.webp",
+                        "title": "Impactful Results",
+                        "desc": "We focus on your success, generating millions in client revenue. In the past four years, our data-driven, customized strategies have delivered over $6 million, showcasing our ability to achieve measurable results that drive profitability and support your business’s continued growth."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-two-4.webp",
-                        "title": "AngularJS SEO Optimization",
-                        "desc": "Our AngularJS web development company ensures your site ranks high on search engines. We optimize AngularJS applications with SEO-friendly practices, including proper meta tags, URLs, and content structure, to improve visibility and attract organic traffic."
+                        "ImgSrc": "/new_assets/images/brand-awareness-strategies-for-digital-success.webp",
+                        "title": "Tailored Solutions",
+                        "desc": "Our Angular JS services are fully customizable to meet your business’s unique needs. From simple websites to complex applications, our solutions are designed to align with your business goals, ensuring technical precision, flexibility, and adherence to your specific budgetary requirements."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-two-5.webp",
-                        "title": "AngularJS Mobile Optimization",
-                        "desc": "Ensure your web application performs flawlessly across all devices with our AngularJS mobile optimization services. We adapt your AngularJS app for mobile users, ensuring fast load times, responsive design, and optimal performance on smartphones and tablets."
+                        "ImgSrc": "/new_assets/images/tailored-strategies-image-for-business-solutions.webp",
+                        "title": "Agile Development",
+                        "desc": "Our development process is based on Agile methodology, ensuring on-time, within-scope delivery. Continuous feedback and improvements ensure that the final product meets your expectations while adapting to evolving market trends, providing a solution that ensures long-term relevance and success."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-two-6.webp",
-                        "title": "AngularJS Data Binding",
-                        "desc": "Leverage the power of AngularJS data binding to create dynamic, real-time applications. Our expertise in data binding ensures seamless integration between the model and view components, enabling efficient data handling and enhancing user interactions across your application."
+                        "ImgSrc": "/new_assets/images/continue-to-optimize-button-for-improved-user-experience.webp",
+                        "title": "Cutting-Edge Technologies",
+                        "desc": "We incorporate the latest Angular JS tools and features into your projects, ensuring high-performance and security. By integrating advanced technologies, we keep your web applications up-to-date, maintaining their competitive edge in the market and ensuring their continued success."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-two-7.webp",
-                        "title": "AngularJS SEO Optimization",
-                        "desc": "Our AngularJS web development company ensures your site ranks high on search engines. We optimize AngularJS applications with SEO-friendly practices, including proper meta tags, URLs, and content structure, to improve visibility and attract organic traffic."
+                        "ImgSrc": "/new_assets/images/comprehensive-services-offered-for-client-business-solutions.webp",
+                        "title": "Scalable Infrastructure",
+                        "desc": "Our Angular JS development services are designed for scalability, enabling your web applications to handle increased traffic and data load as your business grows. This ensures your website’s optimal performance and long-term viability, supporting your business’s expansion and future success."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-two-8.webp",
-                        "title": "AngularJS Mobile Optimization",
-                        "desc": "Ensure your web application performs flawlessly across all devices with our AngularJS mobile optimization services. We adapt your AngularJS app for mobile users, ensuring fast load times, responsive design, and optimal performance on smartphones and tablets."
+                        "ImgSrc": "/new_assets/images/dedicated-support-icon-for-client-assistance-services.webp",
+                        "title": "Transparent Communication",
+                        "desc": "We maintain open communication throughout the development process, providing regular updates and addressing your concerns. This transparency ensures your involvement at every stage, fostering collaboration and ensuring that the final product meets your expectations and vision."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-two-9.webp",
-                        "title": "AngularJS Data Binding",
-                        "desc": "Leverage the power of AngularJS data binding to create dynamic, real-time applications. Our expertise in data binding ensures seamless integration between the model and view components, enabling efficient data handling and enhancing user interactions across your application."
+                        "ImgSrc": "/new_assets/images/long-term-commitment-illustration-for-business-relationships.webp",
+                        "title": "Proven Track Record",
+                        "desc": "Our portfolio of successful Angular JS projects across various industries highlights our expertise. This proven track record demonstrates our ability to deliver high-quality, tailored solutions that meet clients’ diverse needs, establishing us as a leading provider in web development services."
                     }
-                ],
-                "btnHref": "/get-a-free-quote"
+                ]
             }
         },
         {
@@ -491,51 +489,51 @@
             "data": {
                 "tabs": [
                     {
-                        "id": "TechWave",
-                        "label": "Platform Performance"
+                        "id": "client-1",
+                        "label": "TechWave Solutions"
                     },
                     {
-                        "id": "GreenLine",
-                        "label": "Delivery Velocity"
+                        "id": "client-2",
+                        "label": "GreenLine Innovations"
                     },
                     {
-                        "id": "Pioneer",
-                        "label": "Application Quality"
+                        "id": "client-3",
+                        "label": "Pioneer Tech Labs"
                     },
                     {
-                        "id": "Quantum",
-                        "label": "Scalable Architecture"
+                        "id": "client-4",
+                        "label": "Quantum IT Solutions"
                     }
                 ],
                 "tabContent": {
-                    "TechWave": {
-                        "title": "A focused Angular performance program made core user journeys faster and easier to maintain.",
-                        "para": "Bridgeway Digital improved route loading, component reuse, and rendering performance without interrupting our release roadmap.",
+                    "client-1": {
+                        "title": "When TechWave Solutions needed to enhance their platform, they turned to BridgeWay Digital. Discover how our collaboration doubled their user engagement.",
+                        "para": "Our Angular JS implementation with BridgeWay Digital significantly enhanced our platform's performance. The user engagement has doubled within six months, thanks to their expertise.",
                         "asideValue": "2X",
-                        "asideText": "Faster Core Experiences"
+                        "asideText": "Increase in User Engagement"
                     },
-                    "GreenLine": {
-                        "title": "A reusable component architecture helped the product team ship consistent features more efficiently.",
-                        "para": "Clear patterns, shared components, and practical documentation reduced duplicated implementation work.",
-                        "asideValue": "+45%",
-                        "asideText": "Delivery Efficiency"
+                    "client-2": {
+                        "title": "When GreenLine Innovations revamped their e-commerce site, they turned to BridgeWay Digital. See how Angular JS doubled their sales in the first quarter.",
+                        "para": "BridgeWay Digital transformed our e-commerce site using Angular JS. Our sales have doubled in the first quarter, and customer satisfaction has skyrocketed.",
+                        "asideValue": "2X",
+                        "asideText": "Increase in Sales"
                     },
-                    "Pioneer": {
-                        "title": "Automated testing and stronger data contracts reduced regressions across business-critical workflows.",
-                        "para": "The application became easier to validate and safer to release as its feature set expanded.",
-                        "asideValue": "-38%",
-                        "asideText": "Release Regressions"
+                    "client-3": {
+                        "title": "When Pioneer Tech Labs needed a seamless web application, they chose BridgeWay Digital. Learn how their client satisfaction grew significantly.",
+                        "para": "Working with BridgeWay Digital on our Angular JS web application was seamless. Our clients are extremely satisfied, and their feedback has been overwhelmingly positive.",
+                        "asideValue": "2X",
+                        "asideText": "Increase in Client Satisfaction"
                     },
-                    "Quantum": {
-                        "title": "A modular Angular foundation gave a growing SaaS platform room to add products, roles, and integrations.",
-                        "para": "The new architecture supports incremental growth without forcing teams to rebuild established workflows.",
-                        "asideValue": "3X",
-                        "asideText": "Feature Scalability"
+                    "client-4": {
+                        "title": "When Quantum IT Solutions needed faster site performance, they turned to BridgeWay Digital. Discover how Angular JS integration boosted their conversion rates.",
+                        "para": "The Angular JS integration by BridgeWay Digital improved our site’s speed and performance, leading to a significant boost in our conversion rates.",
+                        "asideValue": "2X",
+                        "asideText": "Increase in Conversion Rates"
                     }
                 },
                 "heading": {
-                    "beforeIcon": "Here’s why businesses",
-                    "afterIcon": "Bridgeway Digital",
+                    "beforeIcon": "Here’s why Businesses",
+                    "afterIcon": "BridgeWay Digital",
                     "icon": {
                         "src": "/images/home/headt-img.webp",
                         "alt": "choose",
@@ -548,8 +546,7 @@
                         "width": 180,
                         "height": 24
                     }
-                },
-                "initialTab": "TechWave"
+                }
             }
         },
         {
@@ -560,87 +557,23 @@
                 "MainTitle": "Yes. We cover your Angular JS development needs.",
                 "desc": "Our expert team of Angular JS developers have every possible contingency covered for you!",
                 "cards": [
-                    "Component Architecture",
-                    "Responsive Interfaces",
-                    "API Integration",
-                    "SEO-Friendly Rendering",
-                    "Performance Optimization",
-                    "Automated Testing",
-                    "Accessible UX",
-                    "Component Architecture",
-                    "Responsive Interfaces",
-                    "API Integration",
-                    "SEO-Friendly Rendering",
-                    "Performance Optimization",
-                    "Automated Testing",
-                    "Accessible UX"
+                    "Customizable Components",
+                    "Two-Way Data Binding",
+                    "Dependency Injection",
+                    "Modular Architecture",
+                    "Directives",
+                    "Reactive Programming",
+                    "Routing and Navigation"
                 ],
                 "bottomCards": [
+                    "Form Validation",
+                    "Testing Capabilities",
+                    "Reusable Services",
+                    "Performance Optimization",
+                    "Security Best Practices",
+                    "API Integration",
                     "State Management",
-                    "Route Optimization",
-                    "Secure Authentication",
-                    "Real-Time Data",
-                    "Cross-Browser Support",
-                    "Analytics Integration",
-                    "Ongoing Maintenance",
-                    "Version Upgrades",
-                    "State Management",
-                    "Route Optimization",
-                    "Secure Authentication",
-                    "Real-Time Data",
-                    "Cross-Browser Support",
-                    "Analytics Integration",
-                    "Ongoing Maintenance",
-                    "Version Upgrades"
-                ],
-                "heading": "Yes. We cover your Angular JS development needs.",
-                "description": "Our expert team of Angular JS developers have every possible contingency covered for you!",
-                "goalsList": [
-                    {
-                        "text": "Customizable Components"
-                    },
-                    {
-                        "text": "Two-Way Data Binding"
-                    },
-                    {
-                        "text": "Dependency Injection"
-                    },
-                    {
-                        "text": "Modular Architecture"
-                    },
-                    {
-                        "text": "Directives"
-                    },
-                    {
-                        "text": "Reactive Programming"
-                    },
-                    {
-                        "text": "Routing and Navigation"
-                    },
-                    {
-                        "text": "Form Validation"
-                    },
-                    {
-                        "text": "Testing Capabilities"
-                    },
-                    {
-                        "text": "Reusable Services"
-                    },
-                    {
-                        "text": "Performance Optimization"
-                    },
-                    {
-                        "text": "Security Best Practices"
-                    },
-                    {
-                        "text": "API Integration"
-                    },
-                    {
-                        "text": "State Management"
-                    },
-                    {
-                        "text": "Cross-Platform Compatibility"
-                    }
+                    "Cross-Platform Compatibility"
                 ]
             }
         },
@@ -650,70 +583,38 @@
             "enabled": true,
             "data": {
                 "tag": "Why Companies Trust",
-                "heading": "Why Companies Trust BridgeWay Digital As the Best",
+                "heading": "BridgeWay Digital As the Best Angular JS Web Development Company",
                 "description": "BridgeWay Digital excels in harnessing the power of Angular JS to deliver dynamic web applications. We prioritize the client experience by focusing on seamless, scalable solutions that drive business growth and enhance user engagement.",
                 "cardContent": [
                     {
-                        "imgSrc": "/images/service/WhyTrust-icon.svg",
+                        "imgSrc": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
                         "title": "Performance-Driven Development",
-                        "desc": "We optimize Angular applications for fast rendering, responsive interactions, efficient bundles, and a dependable user experience."
+                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
                     },
                     {
-                        "imgSrc": "/images/service/WhyTrust-icon-2.webp",
-                        "title": "Scalable Architecture",
-                        "desc": "Reusable components, clear module boundaries, and maintainable patterns keep your application ready for new users and features."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-3.webp",
-                        "title": "SEO-Aware Implementation",
-                        "desc": "Server rendering, semantic structure, metadata, and crawlable content help search engines understand your application."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-4.webp",
-                        "title": "Secure Integrations",
-                        "desc": "We connect APIs and third-party platforms with careful validation, error handling, and secure data practices."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-5.webp",
-                        "title": "Quality-Focused Delivery",
-                        "desc": "Testing, code review, and production checks reduce regressions and support confident releases."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-6.webp",
-                        "title": "Long-Term Support",
-                        "desc": "Documentation, upgrades, monitoring, and ongoing improvements protect your investment after launch."
-                    }
-                ],
-                "cards": [
-                    {
-                        "icon": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
-                        "title": "Performance-Driven Development",
-                        "description": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "icon": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
+                        "imgSrc": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
                         "title": "Scalable Solutions",
-                        "description": "We believe in building solutions that grow with your business. Our Angular JS development services are designed to be scalable, allowing your application to expand and evolve as your business needs change. With a focus on modular development and flexibility, we ensure your web application can adapt to future demands."
+                        "desc": "We believe in building solutions that grow with your business. Our Angular JS development services are designed to be scalable, allowing your application to expand and evolve as your business needs change. With a focus on modular development and flexibility, we ensure your web application can adapt to future demands."
                     },
                     {
-                        "icon": "/new_assets/images/vector-data-illustration-for-analytics.webp",
+                        "imgSrc": "/new_assets/images/vector-data-illustration-for-analytics.webp",
                         "title": "Data-Driven Insights",
-                        "description": "At BridgeWay Digital, data drives our decisions. We implement analytics and tracking features within your Angular JS application to provide real-time insights into user behavior. This data helps us fine-tune your application, ensuring it meets the needs of your target audience and contributes to your business goals."
+                        "desc": "At BridgeWay Digital, data drives our decisions. We implement analytics and tracking features within your Angular JS application to provide real-time insights into user behavior. This data helps us fine-tune your application, ensuring it meets the needs of your target audience and contributes to your business goals."
                     },
                     {
-                        "icon": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
+                        "imgSrc": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
                         "title": "User-Centric Design",
-                        "description": "Our approach to design revolves around the end user. We use Angular JS to create intuitive, engaging interfaces that are easy to navigate. By focusing on user experience, we help you retain visitors, reduce bounce rates, and improve overall satisfaction."
+                        "desc": "Our approach to design revolves around the end user. We use Angular JS to create intuitive, engaging interfaces that are easy to navigate. By focusing on user experience, we help you retain visitors, reduce bounce rates, and improve overall satisfaction."
                     },
                     {
-                        "icon": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
+                        "imgSrc": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
                         "title": "Secure Coding Practices",
-                        "description": "Security is a top priority at BridgeWay Digital. Our developers follow best practices to ensure your Angular JS application is protected against vulnerabilities. We implement robust security measures to safeguard your data and maintain the trust of your users."
+                        "desc": "Security is a top priority at BridgeWay Digital. Our developers follow best practices to ensure your Angular JS application is protected against vulnerabilities. We implement robust security measures to safeguard your data and maintain the trust of your users."
                     },
                     {
-                        "icon": "/new_assets/images/vector-shield-illustration-for-security.webp",
+                        "imgSrc": "/new_assets/images/vector-shield-illustration-for-security.webp",
                         "title": "Continuous Improvement",
-                        "description": "The digital landscape is always evolving, and so are we. Our team stays up-to-date with the latest Angular JS updates and trends, allowing us to continually enhance your web application. We provide ongoing support and updates to keep your application performing at its best."
+                        "desc": "The digital landscape is always evolving, and so are we. Our team stays up-to-date with the latest Angular JS updates and trends, allowing us to continually enhance your web application. We provide ongoing support and updates to keep your application performing at its best."
                     }
                 ]
             }
@@ -727,34 +628,16 @@
                 "items": [
                     {
                         "count": "500+",
-                        "title": "Websites Developed",
-                        "description": "Enhancing businesses with Angular JS expertise."
-                    },
-                    {
-                        "count": "98%",
-                        "title": "Client Satisfaction",
-                        "description": "Delivering reliable and scalable Angular solutions."
-                    },
-                    {
-                        "count": "15+",
-                        "title": "Years Experience",
-                        "description": "Building enterprise-grade web applications."
-                    }
-                ],
-                "heading": "Real World Success With Angular JS Development",
-                "tickerData": [
-                    {
-                        "value": "500+",
                         "title": "websites developed",
                         "description": "enhancing businesses with Angular JS expertise."
                     },
                     {
-                        "value": "15",
+                        "count": "15",
                         "title": "technology partnerships",
                         "description": "awarded for Angular JS development excellence."
                     },
                     {
-                        "value": "12%",
+                        "count": "12%",
                         "title": "average increase",
                         "description": "in startups utilizing Angular JS solutions effectively."
                     }
@@ -766,18 +649,18 @@
             "type": "serTable",
             "enabled": true,
             "data": {
-                "heading": "Angular Development Packages & Deliverables",
-                "description": "Compare scalable Angular development options designed for different application sizes, integration needs, and delivery goals.",
+                "heading": "Website Development Services Deliverables",
+                "description": "An in-depth overview of the deliverables for each web development service offered by BridgeWay Digital.",
                 "tableData": {
                     "title": "Features",
                     "columns": [
-                        "Starter Application",
-                        "Growth Application",
-                        "Enterprise Application"
+                        "Basic Package",
+                        "Advanced Package",
+                        "Premium Package"
                     ],
                     "features": [
                         {
-                            "title": "Discovery and technical planning",
+                            "title": "Custom Angular JS Development",
                             "values": [
                                 "tick",
                                 "tick",
@@ -785,7 +668,7 @@
                             ]
                         },
                         {
-                            "title": "Responsive Angular interface",
+                            "title": "Responsive Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -793,7 +676,7 @@
                             ]
                         },
                         {
-                            "title": "Reusable component system",
+                            "title": "Content Management System (CMS)",
                             "values": [
                                 "tick",
                                 "tick",
@@ -801,23 +684,7 @@
                             ]
                         },
                         {
-                            "title": "API integration",
-                            "values": [
-                                "text:Core APIs",
-                                "text:Multiple APIs",
-                                "text:Complex ecosystem"
-                            ]
-                        },
-                        {
-                            "title": "Authentication and roles",
-                            "values": [
-                                "text:Standard",
-                                "text:Advanced",
-                                "text:Enterprise"
-                            ]
-                        },
-                        {
-                            "title": "SEO-ready content structure",
+                            "title": "SEO-Optimized Setup",
                             "values": [
                                 "tick",
                                 "tick",
@@ -825,7 +692,23 @@
                             ]
                         },
                         {
-                            "title": "Performance optimization",
+                            "title": "E-commerce Integration",
+                            "values": [
+                                "text:Up to 3 Products",
+                                "text:Up to 10 Products",
+                                "text:Unlimited Products"
+                            ]
+                        },
+                        {
+                            "title": "Advanced Analytics Setup",
+                            "values": [
+                                "text:",
+                                "tick",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Social Media Integration",
                             "values": [
                                 "tick",
                                 "tick",
@@ -833,7 +716,15 @@
                             ]
                         },
                         {
-                            "title": "Accessibility review",
+                            "title": "Enhanced Security Features",
+                            "values": [
+                                "text:Standard Security",
+                                "text:Advanced Security",
+                                "text:Enterprise Security"
+                            ]
+                        },
+                        {
+                            "title": "Performance Monitoring & Optimization",
                             "values": [
                                 "tick",
                                 "tick",
@@ -841,38 +732,54 @@
                             ]
                         },
                         {
-                            "title": "Automated testing",
+                            "title": "Database Integration",
                             "values": [
-                                "text:Core flows",
-                                "text:Expanded suite",
-                                "text:Comprehensive suite"
+                                "text:Basic",
+                                "text:Advance",
+                                "text:Custom"
                             ]
                         },
                         {
-                            "title": "Deployment support",
+                            "title": "Custom API Development",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Documentation",
+                            "title": "Ongoing Support & Maintenance",
                             "values": [
-                                "tick",
+                                "text:3 Months",
+                                "text:6 Months",
+                                "text:12 Months"
+                            ]
+                        },
+                        {
+                            "title": "Custom Plugin Development",
+                            "values": [
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Post-launch support",
+                            "title": "Comprehensive Documentation",
                             "values": [
-                                "text:Standard",
-                                "text:Extended",
-                                "text:Custom SLA"
+                                "tick",
+                                "tick",
+                                "tick"
                             ]
                         }
                     ]
+                },
+                "staticRowData": {
+                    "title": "",
+                    "phone": {
+                        "text": "",
+                        "link": ""
+                    },
+                    "values": []
                 },
                 "scrollHint": "👉 Swipe to view more"
             }
@@ -884,8 +791,8 @@
             "data": {
                 "title": "Bridgeway Digital has earned hundreds of reviews praising our efficiency, expertise, and client-focused approach.",
                 "button": {
-                    "text": "Client Testimonials ➜",
-                    "href": "/portfolio"
+                    "href": "#ser-why-business",
+                    "text": "CLIENT TESTIMONIALS ➜"
                 },
                 "image": {
                     "src": "/images/service/ser-cta-img.webp",
@@ -986,11 +893,11 @@
                     "text": "GET STARTED NOW ➜",
                     "href": "/get-a-free-quote"
                 },
-                "description": "Get an Angular development plan tailored to your application, users, integrations, and growth goals.",
-                "highlightText": "Start your project with us today.",
+                "description": "BridgeWay Digital offers tailored Angular JS web development services that deliver high performance and superior user experiences.",
+                "highlightText": "",
                 "image": {
                     "src": "/images/service/SerCtaTwo-img.webp",
-                    "alt": "Angular JS Development",
+                    "alt": "",
                     "width": 600,
                     "height": 280
                 }
@@ -1005,77 +912,60 @@
                 "desc": "The cost of Angular JS website development can vary significantly depending on the scope and complexity of the project. Prices typically start at around $3,500 for basic applications and can go up to $60,000 for more advanced, feature-rich solutions. Each project is tailored to meet specific needs and budget requirements.",
                 "tabs": [
                     {
-                        "label": "01   Project Complexity"
+                        "label": "01 Project Complexity"
                     },
                     {
-                        "label": "02   Custom Features"
+                        "label": "02 Custom Features"
                     },
                     {
-                        "label": "03   Third-Party Integrations"
+                        "label": "03 Third-Party Integrations"
                     },
                     {
-                        "label": "04   Design Requirements"
+                        "label": "04 Design Requirements"
                     },
                     {
-                        "label": "05   Cross-Platform Support"
+                        "label": "05 Cross-Platform Support"
                     },
                     {
-                        "label": "06   Team Expertise"
+                        "label": "06 Team Expertise"
                     }
                 ],
                 "tabContent": [
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/optimized-listing-content-for-better-product-visibility-online.webp",
                         "title": "Project Complexity",
-                        "para": "Application scope, number of user journeys, and architectural complexity shape the engineering effort."
+                        "para": "The overall complexity of your Angular JS project significantly impacts the cost. For basic projects, with minimal features and simple functionality, the cost might range from $400 to $800. However, as the complexity increases with advanced features like dynamic data processing or multi-layered architecture, the cost can escalate, contributing significantly to the overall project budget."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
+                        "ImgSrc": "/website/images/cost-effective-ppc-campaign-strategy-visual.webp",
                         "title": "Custom Features",
-                        "para": "Authentication, dashboards, real-time updates, and other custom features influence design, development, and testing."
+                        "para": "Custom features are a key cost driver. At a basic level, implementing standard functionalities might add around $500 to $800 to the project. However, more sophisticated customizations, such as unique user interfaces or specialized workflows, require additional development time and resources, potentially increasing the overall project cost significantly."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
                         "title": "Third-Party Integrations",
-                        "para": "Payment providers, CRMs, analytics tools, and custom APIs add integration and validation work."
+                        "para": "The cost of third-party integrations can vary widely. Basic integrations, using pre-built solutions, typically cost between $400 and $700. However, if the project requires more complex integrations, such as custom API development or extensive third-party service integration, these can add up to $7,000 per integration, increasing the total project cost considerably."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/image-showing-fluid-layout-with-engaging-animated-key-design.webp",
                         "title": "Design Requirements",
-                        "para": "A custom design system and advanced interactions require additional UX and frontend implementation time."
+                        "para": "Design requirements also influence project costs. Basic design elements, like simple layouts and standard themes, may add around $400 to $600. However, custom design work, including advanced UI/UX design and responsive frameworks, demands more time and expertise, which can significantly increase the total project cost."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/integrated-marketing-solutions-representing-a-unified-marketing-approach.webp",
                         "title": "Cross-Platform Support",
-                        "para": "Responsive behavior and platform-specific requirements expand testing across devices and browsers."
+                        "para": "Supporting multiple platforms can impact development costs. Basic web support for a single platform may cost an additional $500 to $800. However, developing for multiple platforms, ensuring compatibility across different browsers and devices, requires extensive testing and optimization, which can raise the total cost substantially."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/image-illustrating-a-smooth-user-interface-layout-with-fluid-animations.webp",
                         "title": "Team Expertise",
-                        "para": "Senior Angular expertise can reduce technical debt, improve delivery quality, and simplify long-term maintenance."
+                        "para": "The level of expertise required can affect the project's budget. Hiring developers with basic Angular JS skills might cost around $500 to $800. However, if the project demands senior developers with specialized knowledge, this can increase the costs significantly, adding to the overall budget of the project."
                     }
                 ],
                 "button": {
-                    "text": "GET YOUR FREE QUOTE →",
-                    "href": "/get-a-free-quote"
-                },
-                "points": [
-                    {
-                        "number": "01",
-                        "title": "Project Complexity",
-                        "description": "The overall complexity of your Angular JS project significantly impacts the cost. For basic projects, with minimal features and simple functionality, the cost might range from $400 to $800. However, as the complexity increases with advanced features like dynamic data processing or multi-layered architecture, the cost can escalate, contributing significantly to the overall project budget."
-                    },
-                    {
-                        "number": "02",
-                        "title": "Custom Features",
-                        "description": "Custom features are a key cost driver. At a basic level, implementing standard functionalities might add around $500 to $800 to the project. However, more sophisticated customizations, such as unique user interfaces or specialized workflows, require additional development time and resources, potentially increasing the overall project cost significantly."
-                    },
-                    {
-                        "number": "03",
-                        "title": "Third-Party Integrations",
-                        "description": "The cost of third-party integrations can vary widely. Basic integrations, using pre-built solutions, typically cost between $400 and $700. However, if the project requires more complex integrations, such as custom API development or extensive third-party service integration, these can add up to $7,000 per integration, increasing the total project cost considerably."
-                    }
-                ]
+                    "href": "/get-a-free-quote",
+                    "text": "GET YOUR FREE AUDIT"
+                }
             }
         },
         {
@@ -1093,6 +983,14 @@
                         "text": "Elevate your website's performance with our specialized Angular JS development services, designed to create dynamic and scalable web applications that meet modern business needs. By implementing Angular JS, we enhance your site's responsiveness, ensure a seamless user experience, and boost your online engagement. Our development team employs the latest tools and techniques to create web solutions that not only look good but also perform efficiently under heavy user loads."
                     },
                     {
+                        "className": "box-text-3",
+                        "text": "Choose BridgeWay Digital as Your Strategic Angular JS Partner"
+                    },
+                    {
+                        "className": "box-text-2",
+                        "text": "At BridgeWay Digital, we go beyond basic web development; we transform your digital presence. Our approach integrates cutting-edge technology with a deep understanding of your business goals, ensuring that the solutions we provide are both innovative and effective. Whether you're building a new site or optimizing an existing one, our Angular JS experts are here to deliver exceptional results, ensuring that your investment drives significant returns."
+                    },
+                    {
                         "className": "box-text-5",
                         "beforePhone": "Call us at ",
                         "phone": "{{contact.phone.display}}",
@@ -1100,7 +998,7 @@
                         "betweenText": " or email us at ",
                         "email": "{{contact.email}}",
                         "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWayDigital advantage today!"
+                        "afterText": " to unlock the BridgeWayDigital advantage in Angular Js Developement today!"
                     }
                 ],
                 "toc": {
@@ -1108,23 +1006,35 @@
                     "arrowIcon": "/images/service/black-arrow.svg",
                     "links": [
                         {
-                            "text": "Angular Development Services",
+                            "text": "Types of Angular JS Web Development Services",
                             "href": "#angular-development-services"
                         },
                         {
-                            "text": "Benefits of Professional Angular Development",
+                            "text": "Angular JS Web Development Pricing",
+                            "href": "#ser-price"
+                        },
+                        {
+                            "text": "Team and Case Studies",
+                            "href": "#expert-team"
+                        },
+                        {
+                            "text": "Best In Class Angular JS Web Development",
                             "href": "#benefits"
                         },
                         {
-                            "text": "Why Choose Bridgeway Digital",
-                            "href": "#why-us"
+                            "text": "Angular JS Web Development Features",
+                            "href": "#goals"
                         },
                         {
-                            "text": "Angular Packages & Deliverables",
+                            "text": "Angular JS Web Development Testimonials",
+                            "href": "#ser-why-business"
+                        },
+                        {
+                            "text": "Angular JS Web Development Deliverables",
                             "href": "#packages"
                         },
                         {
-                            "text": "Frequently Asked Questions",
+                            "text": "Angular JS Web Development FAQs",
                             "href": "#faq"
                         }
                     ],
@@ -1152,8 +1062,8 @@
                     "alt": "Angular web development"
                 },
                 "stats": {
-                    "value": "98%",
-                    "label": "CLIENT SATISFACTION"
+                    "value": "+131%",
+                    "label": "LEAD INCREASE"
                 }
             }
         },
@@ -1169,11 +1079,11 @@
                 "steps": [
                     "Fill in our quick form",
                     "Our consultant will contact you to discuss your needs",
-                    "Receive a clear project plan, timeline, and next steps"
+                    "Receive your website delivered securely before the deadline"
                 ],
                 "formTitle": "Book a Consultation",
-                "formNotice": "No payment or credit card is required.",
-                "formDescription": "Complete the form below and we’ll contact you with next steps for your Angular project.",
+                "formNotice": "No Payment or Credit Card Required. Initially",
+                "formDescription": "Complete the form below and we’ll contact you with further instructions and details about your project.",
                 "fields": {
                     "name": {
                         "label": "Name",

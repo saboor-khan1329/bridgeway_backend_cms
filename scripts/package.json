@@ -1,0 +1,13 @@
+{
+  "name": "bridgeway-section-preview-tools",
+  "private": true,
+  "scripts": {
+    "capture:types": "node capture-section-previews.cjs",
+    "capture:pages": "node capture-page-section-previews.cjs",
+    "test:drafts": "node test-service-page-drafts.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.55.1",
+    "sharp": "0.34.4"
+  }
+}

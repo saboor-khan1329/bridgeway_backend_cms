@@ -34,1073 +34,762 @@
     "sections": [
         {
             "id": "hero",
-            "type": "sertHero",
+            "type": "amzHero",
             "enabled": true,
             "data": {
                 "title": "Amazon PPC Management Services",
-                "del": "Wasteful Spend, False Guarantees, Hidden Fees",
-                "detail": "Optimized Spend, Optimum Returns, Enhanced ROI",
-                "furtherDetail": "Maximize the efficiency of your Amazon advertising with our leading Amazon PPC management services. <span>Line up with an Amazon PPC specialist</span> or get a <span>free PPC audit of your Amazon store</span> to learn how we drive 3x returns for brands just like yours!",
+                "description": "Bridgeway Digital’s Amazon PPC management services help your products reach high-intent shoppers, reduce wasted ad spend, and drive sales. We manage Sponsored Products, Sponsored Brands, and display campaigns through keyword targeting, bid adjustments, and ongoing budget optimization.",
+                "highlight": "Partner with an Amazon PPC agency focused on profitable growth.",
+                "points": [
+                    "Free Amazon PPC audit",
+                    "Product-based plans from **$550**/month",
+                    "Dedicated Amazon PPC manager"
+                ],
+                "primaryButton": {
+                    "text": "Get My Free PPC Audit",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "View Pricing",
+                    "href": "#pricing"
+                },
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon PPC results shown as sales and growth charts"
+                }
+            }
+        },
+        {
+            "id": "stats",
+            "type": "amzStats",
+            "enabled": true,
+            "data": {
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
                 "logos": [
                     {
-                        "src": "/images/service/hero-logo-1.webp",
-                        "alt": "Amazon advertising partner logo",
-                        "width": 150,
-                        "height": 80
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
                     },
                     {
-                        "src": "/images/service/hero-logo-2.webp",
-                        "alt": "Amazon advertising partner logo",
-                        "width": 215,
-                        "height": 80
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
                     },
                     {
-                        "src": "/images/service/hero-logo-3.webp",
-                        "alt": "Amazon advertising partner logo",
-                        "width": 100,
-                        "height": 80
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
                     }
-                ],
-                "formContent": {
-                    "title": "Get a Free Amazon PPC Audit!",
-                    "fields": {
-                        "fullName": {
-                            "label": "Full Name",
-                            "placeholder": "Full Name"
-                        },
-                        "email": {
-                            "label": "Email Address",
-                            "placeholder": "Your Email"
-                        },
-                        "phone": {
-                            "label": "Phone Number",
-                            "placeholder": "(201) 555-0123"
-                        },
-                        "products": {
-                            "label": "Number of Products Listed",
-                            "placeholder": "Please Select",
-                            "options": [
-                                {
-                                    "value": "1-10",
-                                    "label": "1-10"
-                                },
-                                {
-                                    "value": "11-50",
-                                    "label": "11-50"
-                                },
-                                {
-                                    "value": "51-100",
-                                    "label": "51-100"
-                                },
-                                {
-                                    "value": "100+",
-                                    "label": "100+"
-                                }
-                            ]
-                        },
-                        "country": {
-                            "label": "Country"
-                        },
-                        "storeUrl": {
-                            "label": "Website URL/Amazon Store URL",
-                            "placeholder": "Website URL/Amazon Store URL"
-                        },
-                        "budget": {
-                            "label": "Estimated Budget",
-                            "placeholder": "Select Price",
-                            "options": [
-                                {
-                                    "value": "$0 - $500",
-                                    "label": "$0 - $500"
-                                },
-                                {
-                                    "value": "$500 - $1000",
-                                    "label": "$500 - $1000"
-                                },
-                                {
-                                    "value": "$1000 - $5000",
-                                    "label": "$1000 - $5000"
-                                },
-                                {
-                                    "value": "$5000+",
-                                    "label": "$5000+"
-                                }
-                            ]
-                        },
-                        "expectations": {
-                            "label": "What are your expectations from us?",
-                            "placeholder": "Let’s break the ice. Write in as much detail as you want."
-                        }
-                    },
-                    "complimentaryTitle": "Complimentary Audit Includes:",
-                    "complimentaryItems": [
-                        "Keyword Research",
-                        "Growth Potential",
-                        "Expert Recommendations"
-                    ],
-                    "ratings": [
-                        {
-                            "icon": "/images/service/clutch-review-icon.webp",
-                            "stars": "/images/service/clutch-review-star.webp",
-                            "label": "Rated 5/5 stars"
-                        },
-                        {
-                            "icon": "/images/service/clutch-review-icon.webp",
-                            "stars": "/images/service/clutch-review-star.webp",
-                            "label": "Rated 5/5 stars"
-                        }
-                    ],
-                    "submitText": "SUBMIT"
-                }
+                ]
             }
         },
         {
-            "id": "sert-slider",
-            "type": "sertSlider",
+            "id": "gaps",
+            "type": "amzGaps",
             "enabled": true,
             "data": {
-                "sliderSettings": {
-                    "delay": 2000
+                "title": "Wasting Ad Spend? Our Amazon PPC Services Can Help!",
+                "description": "Poor targeting, inefficient bids, and weak conversions can drain your advertising budget. Our Amazon PPC management team analyzes search terms, ad placements, and ASIN-level performance to identify wasted spend and prioritize campaign improvements.",
+                "columns": [
+                    "What You See",
+                    "Why It Happens",
+                    "How We Fix It"
+                ],
+                "rows": [
+                    {
+                        "cells": [
+                            "Your ads receive limited impressions and struggle to reach potential buyers.",
+                            "Low bids, restrictive targeting, or insufficient campaign budgets.",
+                            "We refine targeting, review ad eligibility, and adjust bids and budgets."
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your ads attract clicks but generate very few sales.",
+                            "Irrelevant search terms, weak product listings, or uncompetitive pricing.",
+                            "We exclude irrelevant targets and identify listing conversion barriers."
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your campaigns generate sales, but advertising costs remain too high.",
+                            "High costs per click, inefficient placements, or poor budget allocation.",
+                            "We optimize bids, refine ad placements, and redirect budgets toward better-performing campaigns."
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "services",
+            "type": "amzServices",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Ads Management Services: What's Included?",
+                "description": "Our Amazon advertising services cover campaign setup, sponsored ad management, keyword targeting, bid adjustments, budget allocation, and performance tracking to improve advertising efficiency and conversions.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
                 },
-                "slides": [
-                    {
-                        "alignCenter": false,
-                        "items": [
-                            {
-                                "type": "text",
-                                "value": "$5M+",
-                                "label": "Revenue Driven"
-                            },
-                            {
-                                "type": "text",
-                                "value": "75+",
-                                "label": "Brands Managed"
-                            },
-                            {
-                                "type": "text",
-                                "value": "3.5M",
-                                "label": "Sessions Generated"
-                            },
-                            {
-                                "type": "text",
-                                "value": "10+",
-                                "label": "Impressions Created"
-                            },
-                            {
-                                "type": "text",
-                                "value": "1M+",
-                                "label": "Product Sold"
-                            }
-                        ]
-                    },
-                    {
-                        "alignCenter": true,
-                        "items": [
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-1.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-2.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-3.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-4.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-5.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            }
-                        ]
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ppc-accordion",
-            "type": "sertPpcAccordion",
-            "enabled": true,
-            "data": {
-                "heading": "Full-Spectrum Amazon PPC Services To Maximize Clicks & Conversions",
-                "data": [
-                    {
-                        "id": 0,
-                        "title": "Sponsored Products",
-                        "icon": "/website/images/image-showcasing-vibrant-layout-design-with-animation-effects.webp",
-                        "contentTitle": "Optimized Visibility and ROI",
-                        "contentDesc": "Optimize your visibility and ROI with our precision-targeted Sponsored Products ads. By refining your ACoS (Advertising Cost of Sale) and enhancing keyword strategies, we boost your TACoS (Total Advertising Cost of Sales), driving measurable increases in both click-through and conversion rates.",
-                        "image": "/images/amazon-ppc-management-services/sponsored-products-for-digital-marketing-campaigns.webp"
-                    },
-                    {
-                        "id": 1,
-                        "title": "Amazon Sponsored Brands Management",
-                        "icon": "/website/images/image-demonstrating-user-focused-web-design-with-clean-animation-effects.webp",
-                        "contentTitle": "Elevated Brand Awareness",
-                        "contentDesc": "Enhance your brand’s impact with our Sponsored Brands management. Tailoring strategies to improve ROAS (Return on Ad Spend), we craft compelling ads that drive traffic directly to your brand store or selected product collections, cultivating stronger customer connections.",
-                        "image": "/images/amazon-ppc-management-services/Sponsored Brands Management.webp"
-                    },
-                    {
-                        "id": 2,
-                        "title": "Amazon Product Display Ads",
-                        "icon": "/website/images/image-showcasing-smooth-user-interaction-with-advanced-web-animation.webp",
-                        "contentTitle": "Precision Targeting For Maximum Impact",
-                        "contentDesc": "Capitalize on strategic placement with Amazon Product Display Ads. We utilize detailed demographic and behavioral data to target ads effectively, placing your products on competitor and related pages to maximize visibility and shopper engagement.",
-                        "image": "/images/amazon-ppc-management-services/Sponsored Display.webp"
-                    },
-                    {
-                        "id": 3,
-                        "title": "Amazon Video Ads",
-                        "icon": "/website/images/image-illustrating-creative-layout-and-interactive-web-features.webp",
-                        "contentTitle": "Visual Storytelling for Increased Recall",
-                        "contentDesc": "Engage and convert with our Amazon Video Ads. Our team specializes in producing compelling video content that showcases your products, enhancing brand recall and improving viewer retention rates, thereby positively impacting your bottom line.",
-                        "image": "/images/amazon-ppc-management-services/Sponsored Video Ads.webp"
-                    },
-                    {
-                        "id": 4,
-                        "title": "Amazon Promotion Management",
-                        "icon": "/website/images/enhanced-brand-content-layout-sample.webp",
-                        "contentTitle": "Deals & Coupons For Accelerated Sales",
-                        "contentDesc": "Leverage our expert Amazon Promotion Management to spike your sales and improve ROI. We strategically time coupons and deals to coincide with peak buying times, driving increased traffic and conversions during critical sales windows.",
-                        "image": "/images/amazon-ppc-management-services/Amazon Promotion managemnt.webp"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ser-call",
-            "type": "serCall",
-            "enabled": true,
-            "data": {
-                "heading": "Need an Amazon PPC manager ASAP? We’re waiting for your call!",
-                "description": "Whether you need your Amazon PPC campaigns built from scratch or want to improve existing results, our Amazon PPC experts are ready to prioritize your project.",
-                "contactOptions": [
-                    {
-                        "icon": "/images/service/SerCallbox-icon-1.svg",
-                        "iconAlt": "Phone",
-                        "eyebrow": "Toll Free",
-                        "label": "{{contact.phone.display}}",
-                        "href": "{{contact.phone.href}}"
-                    },
-                    {
-                        "icon": "/images/service/SerCallbox-icon-2.svg",
-                        "iconAlt": "Request a callback",
-                        "eyebrow": "Request",
-                        "label": "Call Back",
-                        "href": "/get-a-free-quote?amazon=1&service=ppc"
-                    },
-                    {
-                        "icon": "/images/service/SerCallbox-icon-3.svg",
-                        "iconAlt": "Live chat",
-                        "eyebrow": "Start a",
-                        "label": "Live Chat",
-                        "href": "{{contact.socialMedia.whatsapp}}"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "revenue-calculate",
-            "type": "revenueCalculate",
-            "enabled": true,
-            "data": {
-                "titleBefore": "Successful Amazon PPC Management Starting ",
-                "titleHighlight": "As Low As $550",
-                "description": "Unlock full potential of your Amazon PPC campaigns with cost-effective, conversion-optimized PPC strategies destined to churn those sales numbers.",
-                "descriptionHighlight": "Start today!",
-                "list": [
-                    "Guaranteed Reduction in ACOS",
-                    "Curated Deals & Coupons",
-                    "Minimal 3x Returns on Optimal Spend",
-                    "Multiple Ad Formats"
-                ],
-                "cardTitle": "Estimated Revenue",
-                "currency": "$",
-                "revenueMultiplier": 4,
-                "sliderIcon": "/images/service/revenue-slider-icon.svg",
-                "buttonText": "GET STARTED WITH",
-                "sliderOptions": [
-                    {
-                        "investment": 550,
-                        "revenue": 2200
-                    },
-                    {
-                        "investment": 1000,
-                        "revenue": 4000
-                    },
-                    {
-                        "investment": 1400,
-                        "revenue": 5600
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-card",
-            "type": "sertCard",
-            "enabled": true,
-            "data": {
-                "title": "Amazon PPC Challenges, now Abridged with ease",
                 "cards": [
                     {
-                        "image": {
-                            "src": "/website/images/expanding-ecommerce-to-global-markets.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Expanding ecommerce to global markets"
-                        },
-                        "title": "Maximize Ad Efficiency",
-                        "description": "Optimize your PPC campaigns for peak performance. Utilize cutting-edge targeting and bidding strategies to minimize ACoS (Advertising Cost of Sale) and maximize ROI."
+                        "title": "Sponsored Products Management",
+                        "description": "We manage product-level campaigns through relevant keyword and ASIN targeting to increase paid search visibility and attract high-intent shoppers.",
+                        "linkText": "Promote My Products",
+                        "linkHref": "#contact"
                     },
                     {
-                        "image": {
-                            "src": "/website/images/scale-when-required-for-business-growth-and-scalability.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Scale when required for business growth and scalability"
-                        },
-                        "title": "Enhance Product Visibility",
-                        "description": "Amplify your product's presence on Amazon with precision-targeted Sponsored Ads. Leverage our expertise in keyword optimization and ad placement to drive higher visibility and click-through rates."
+                        "title": "Sponsored Brands & Video Ads",
+                        "description": "We manage Sponsored Brands campaigns and eligible video ads to increase brand visibility, showcase product benefits, and attract potential customers.",
+                        "linkText": "Promote My Brand",
+                        "linkHref": "#contact"
                     },
                     {
-                        "image": {
-                            "src": "/website/images/navigating-amazon-with-ease-for-effective-seller-strategies.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Navigating Amazon with ease for effective seller strategies"
-                        },
-                        "title": "Refine Advertising Strategies",
-                        "description": "Streamline your advertising efforts with our data-driven insights. From detailed TACoS analysis to continuous campaign adjustments, our team ensures your PPC tactics align perfectly with market trends and consumer behavior."
-                    }
-                ]
-            }
-        },
-        {
-            "id": "packages",
-            "type": "sertPackages",
-            "enabled": true,
-            "data": {
-                "title": "Amazon PPC Packages Tailored To Your Needs",
-                "packages": [
-                    {
-                        "title": "Standard Package",
-                        "price": "$550",
-                        "priceDuration": "/Month",
-                        "oldPrice": "$1,600",
-                        "discountText": "(65% OFF)",
-                        "listTitle": "Up To 5 Products",
-                        "features": [
-                            "Keyword Research",
-                            "Bid Management",
-                            "Campaign Setup",
-                            "Performance Reporting"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Send Me A Proposal",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=550&package-type=standard&service=ppc"
-                            }
-                        ]
+                        "title": "Amazon Display Ads Management",
+                        "description": "We use contextual and audience targeting to reach relevant shoppers, re-engage interested audiences, and support product discovery and conversions.",
+                        "linkText": "Reach More Shoppers",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "Business Package",
-                        "price": "$1,000",
-                        "priceDuration": "/Month",
-                        "oldPrice": "$2,900",
-                        "discountText": "(65% OFF)",
-                        "listTitle": "Up To 10 Products",
-                        "features": [
-                            "Keyword Research",
-                            "Bid Management",
-                            "Campaign Setup",
-                            "Performance Reporting"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Send Me A Proposal",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=1000&package-type=bussiness&service=ppc"
-                            }
-                        ]
+                        "title": "Campaign Setup & Restructuring",
+                        "description": "We structure campaigns by product, targeting type, and advertising objective while resolving inefficiencies within your existing Amazon PPC campaigns.",
+                        "linkText": "Optimize My Campaigns",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "Enterprise Package",
-                        "price": "$1400",
-                        "priceDuration": "/Month",
-                        "oldPrice": "$4,000",
-                        "discountText": "(65% OFF)",
-                        "listTitle": "Up To 15 Products",
-                        "features": [
-                            "Keyword Research",
-                            "Bid Management",
-                            "Campaign Setup",
-                            "Performance Reporting"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Send Me A Proposal",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=1400&package-type=enterprise&service=ppc"
-                            }
-                        ]
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-cta",
-            "type": "sertCta",
-            "enabled": true,
-            "data": {
-                "beforeFirstTag": "With BridgeWay Digital, your Amazon PPC management gets ",
-                "firstTag": {
-                    "text": "Featured Pack",
-                    "href": "#hero"
-                },
-                "betweenFirstSecondTag": " giving you an unfair advantage of 3x returns in ",
-                "secondTag": {
-                    "text": "Comparison",
-                    "href": "#benefits"
-                },
-                "betweenSecondThirdTag": " to our counterparts, all whilst starting at just ",
-                "thirdTag": {
-                    "text": "$550",
-                    "href": "#packages"
-                },
-                "icons": {
-                    "arrowIcon": "/images/service/SertCta-arrow-icon.svg",
-                    "starIcon": "/images/service/ser-star-icon.svg",
-                    "diamondIcon": "/images/service/ser-dimond-icon.svg",
-                    "heartIcon": "/images/service/ser-heart-icon.svg"
-                }
-            }
-        },
-        {
-            "id": "perform-card",
-            "type": "performCard",
-            "enabled": true,
-            "data": {
-                "heading": "Can Your Amazon PPC Advertising Campaigns Perform Better?",
-                "detail": "We believe they can! Our proven PPC management process is designed to optimize your campaigns and achieve exceptional returns, significantly enhancing your Amazon ad performance.",
-                "cardContent": [
-                    {
-                        "icon": "/website/images/initial-consultation-icon-representing-the-start-of-a-project.webp",
-                        "title": "Initial PPC Consultation",
-                        "desc": "We begin by understanding your specific Amazon advertising goals and reviewing your current PPC campaigns to customize our approach effectively to your needs."
+                        "title": "Keyword & Product Targeting",
+                        "description": "We analyze search terms, purchase intent, and competing ASINs to identify valuable keyword opportunities and relevant product targets.",
+                        "linkText": "Find My Targeting Opportunities",
+                        "linkHref": "#contact"
                     },
                     {
-                        "icon": "/website/images/market-analysis-icon-showcasing-business-data-insights.webp",
-                        "title": "PPC Market Analysis",
-                        "desc": "Our PPC experts conduct a detailed analysis of market trends, competitor ad strategies, and consumer behavior, focusing specifically on how these factors influence PPC performance on Amazon."
+                        "title": "Bid & Budget Management",
+                        "description": "We adjust keyword bids, placement settings, and campaign budgets based on conversion performance, advertising efficiency, and your business objectives.",
+                        "linkText": "Optimize My Ad Spend",
+                        "linkHref": "#contact"
                     },
                     {
-                        "icon": "/website/images/strategic-planning-for-business-growth-and-development.webp",
-                        "title": "Strategic PPC Planning",
-                        "desc": "With the insights obtained, we craft a targeted PPC strategy that focuses on optimal keyword selection, cost-effective bidding, and impactful ad placements tailored to boost your ROI."
+                        "title": "Negative Keyword Optimization",
+                        "description": "We identify irrelevant search terms and underperforming product targets, applying negative targeting to reduce wasted spend and improve campaign efficiency.",
+                        "linkText": "Reduce My Wasted Spend",
+                        "linkHref": "#contact"
                     },
                     {
-                        "icon": "/website/images/brand-registry-representing-amazon-brand-protection.webp",
-                        "title": "PPC Implementation and Execution",
-                        "desc": "As your dedicated Amazon PPC agency, we carefully implement the strategies, from refining ad copy and testing different ad formats to managing bids and budgets for maximum ad performance."
-                    },
-                    {
-                        "icon": "/website/images/a-content-showcasing-enhanced-product-pages.webp",
-                        "title": "Ongoing PPC Monitoring and Adjustment",
-                        "desc": "Our services include continuous tracking and tweaking of your PPC campaigns based on performance data, ensuring that each ad dollar is spent effectively to maintain high performance."
-                    },
-                    {
-                        "icon": "/website/images/product-launch-symbolizing-product-introduction.webp",
-                        "title": "PPC Results Analysis and Reporting",
-                        "desc": "You will receive comprehensive reports detailing campaign performance, insights into click-through and conversion rates, and recommendations for future PPC strategies to continue driving improved results."
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-cta-two",
-            "type": "sertCtaTwo",
-            "enabled": true,
-            "data": {
-                "title": "Maximize Amazon PPC returns, starting at only $550",
-                "button": {
-                    "url": "/get-a-free-quote?amazon=1&service=ppc",
-                    "text": "Let’s Start"
-                },
-                "bgImg": {
-                    "src": "/images/service/SertCtaTwo-bg.webp",
-                    "alt": "sertCtaTwo-bg"
-                }
-            }
-        },
-        {
-            "id": "sert-content",
-            "type": "sertContent",
-            "enabled": true,
-            "data": {
-                "heading": "Feature-Packed Amazon PPC Services To Transform Business Potential Into Real Gains!",
-                "secContent": [
-                    {
-                        "title": "Precision Keyword Targeting",
-                        "textOne": "Pinpoint Your Audience",
-                        "color": "#F33B3E",
-                        "textTwo": "Maximize ad effectiveness with our Precision Keyword Targeting. Utilizing state-of-the-art keyword research tools and comprehensive data analytics, we identify high-impact keywords tailored to your products and market demand. This strategic approach ensures your ads reach highly interested audiences, significantly improving click-through rates and boosting conversions. We continuously refine your keyword strategy based on real-time performance metrics, adapting to market changes and consumer trends to keep your ads relevant and competitive. This ongoing optimization process not only reduces your Advertising Cost of Sale (ACoS) but also enhances your Return on Investment (ROI), helping you dominate competitive listings and achieve optimal results in your Amazon PPC campaigns.",
-                        "imgSrc": "/website/images/precision-keyword-targeting-for-seo-and-content-optimization.webp"
-                    },
-                    {
-                        "title": "Dynamic Bidding Strategies",
-                        "textOne": "Optimize Your Ad Spend",
-                        "color": "#FFB703",
-                        "textTwo": "Revolutionize your ad spend efficiency with our Dynamic Bidding Strategies. By leveraging cutting-edge algorithms and predictive analytics, we dynamically adjust your bids to maximize ad placements and enhance campaign performance. This proactive bidding method allows you to stay competitive on high-value keywords while reducing expenditure on less effective ones. Our approach is designed to balance your ad budget, ensuring you get the best return on investment possible. It also helps to increase ad visibility and drive more qualified traffic to your listings, boosting both sales and profitability. With our expert guidance, your campaigns will maintain high performance even in fluctuating market conditions, driving your ROAS higher than ever before.",
-                        "imgSrc": "/website/images/dynamic-bidding-strategy-illustration.webp"
-                    },
-                    {
-                        "title": "Ad Creative Optimization",
-                        "textOne": "Captivate and Convert",
-                        "color": "#FF763A",
-                        "textTwo": "Transform your ad campaigns with our Ad Creative Optimization service. Our team of creative experts develops visually appealing and compelling ad content that stands out in a crowded marketplace. By conducting thorough A/B testing and analyzing user engagement metrics, we identify the most effective ad elements that resonate with your target audience. This meticulous optimization process enhances the visual appeal and messaging of your ads, significantly increasing conversion rates. Additionally, our strategic content adjustments are designed to align with Amazon’s best practices, ensuring that your ads not only attract attention but also drive meaningful interactions. Let us help you turn your ads into conversion powerhouses and significantly uplift your sales figures.",
-                        "imgSrc": "/website/images/image-showcasing-animated-key-features-in-web-design.webp"
-                    },
-                    {
-                        "title": "Ad Performance Analytics",
-                        "textOne": "Insights That Drive Decisions",
-                        "color": "#626BFF",
-                        "textTwo": "Delve deeper into your advertising campaigns with our Comprehensive Ad Performance Analytics. Our detailed analyses cover a wide range of metrics, including impressions, clicks, conversion rates, and cost per acquisition, providing you with a granular view of your campaign's impact. We utilize these insights to craft highly effective advertising strategies that are precisely tailored to meet your business objectives. Our analytics service also includes continuous monitoring and adjustment of campaigns, ensuring that every element of your advertising is optimized for peak performance. By understanding and acting on these detailed insights, you can make informed decisions that significantly improve the efficiency and outcomes of your PPC efforts.",
-                        "imgSrc": "/website/images/image-displaying-advanced-user-interaction-with-animation-transitions.webp"
-                    },
-                    {
-                        "title": "Amazon Campaign Management",
-                        "textOne": "Leverage Peak Seasons",
-                        "color": "#00A6F6",
-                        "textTwo": "Optimize your ad impact during peak shopping periods with our Amazon campaign management. We strategically align your PPC campaigns with consumer buying trends during high-traffic seasons and major sales events, such as Black Friday and Prime Day. Our targeted approach ensures that your ads capture the attention of shoppers when they are most ready to purchase, maximizing both visibility and conversions. We carefully plan and execute these campaigns to take full advantage of seasonal demand spikes, significantly boosting your sales and competitive edge. With our expertise, you can expect to see a substantial increase in performance during these key times, securing a commanding presence in the marketplace.",
-                        "imgSrc": "/website/images/seasonal-campaign-management-for-marketing-strategies.webp"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-ticker",
-            "type": "sertTicker",
-            "enabled": true,
-            "data": {
-                "heading": "Accelerate Your Sales With Precision With The Best Amazon PPC Management Agency",
-                "description": "Accelerate Your Sales with Precision with BridgeWay Digital as your Amazon PPC Management agency. Experience unparalleled Year on year (YOY) and Month on Month (MOM) growth in your advertising performance. Optimize ad spend, increase revenue, and achieve higher conversion rates—your journey to PPC mastery starts here!",
-                "tabContent": [
-                    {
-                        "title": 220,
-                        "sign": "+",
-                        "unit": "%",
-                        "text": "Increase in Organic Visibility YoY"
-                    },
-                    {
-                        "title": 25,
-                        "sign": "+",
-                        "unit": "%",
-                        "text": "Boost in Top 10 Search Rankings MoM"
-                    },
-                    {
-                        "title": 100,
-                        "sign": "+",
-                        "unit": "%",
-                        "text": "Increase in Conversion Rates YoY"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "made-the-choice",
-            "type": "madeTheChoice",
-            "enabled": true,
-            "data": {
-                "MainTitle": "Leading Amazon Brands That Made The Choice You’re Still Thinking About",
-                "headingclass": "sub-heading-two sub-heading-two-width",
-                "MadeTheChoiceData": [
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-1.webp",
-                        "textone": ">1.3M",
-                        "texttwo": "Views"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-2.webp",
-                        "textone": "3X",
-                        "texttwo": "Faster Time to Launch"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-3.webp",
-                        "textone": "27%",
-                        "texttwo": "Traffic Increases"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-4.webp",
-                        "textone": "4X",
-                        "texttwo": "Faster Speed to Market"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-ppc-accordion-2",
-            "type": "sertPpcAccordion",
-            "enabled": true,
-            "data": {
-                "heading": "What YOU get with BridgeWay Digital’s Amazon PPC Services",
-                "data": [
-                    {
-                        "id": 0,
-                        "title": "Unfair Advantage",
-                        "icon": "/website/images/image-demonstrating-user-focused-web-design-with-clean-animation-effects.webp",
-                        "contentTitle": "Dominate with Data-Driven Ads",
-                        "contentDesc": "Leverage advanced PPC analytics and expert strategies to outpace the competition. Experience the power of data-driven decisions that position your ads to outperform and capture more market share.",
-                        "image": "/images/amazon-ppc-management-services/reduced-operational-stress-for-business-efficiency-solutions.webp"
-                    },
-                    {
-                        "id": 1,
-                        "title": "Personalized Support",
-                        "icon": "/website/images/image-illustrating-creative-layout-and-interactive-web-features.webp",
-                        "contentTitle": "Tailored PPC Campaigns",
-                        "contentDesc": "Each PPC campaign is meticulously crafted to align with your specific business goals. Enjoy custom strategies designed just for you, ensuring optimal performance and precise targeting.",
-                        "image": "/images/amazon-ppc-management-services/Unfair Adv.webp"
-                    },
-                    {
-                        "id": 2,
-                        "title": "Reduced Operational Stress",
-                        "icon": "/website/images/image-showcasing-smooth-user-interaction-with-advanced-web-animation.webp",
-                        "contentTitle": "Simplified Ad Management",
-                        "contentDesc": "Let us handle the complexities of PPC management. From keyword research to bid adjustments, we manage all aspects of your campaigns, allowing you to focus on your business without the stress.",
-                        "image": "/images/amazon-ppc-management-services/Personalized Support.webp"
-                    },
-                    {
-                        "id": 3,
-                        "title": "More On Hand Time",
-                        "icon": "/website/images/image-showcasing-vibrant-layout-design-with-animation-effects.webp",
-                        "contentTitle": "Reclaim Your Schedule",
-                        "contentDesc": "Regain valuable time as we optimize and manage your PPC campaigns. Use those extra hours to drive business growth, explore new opportunities, or simply enjoy more downtime.",
-                        "image": "/images/amazon-ppc-management-services/Mpre on Hand Time copy.webp"
-                    },
-                    {
-                        "id": 4,
-                        "title": "Expert Guidance",
-                        "icon": "/website/images/enhanced-brand-content-layout-sample.webp",
-                        "contentTitle": "Navigate PPC with Experts",
-                        "contentDesc": "With our expert team guiding your PPC strategies, navigate the ever-changing Amazon advertising landscape with confidence. We ensure every decision is informed, strategic, and designed to maximize your advertising ROI.",
-                        "image": "/images/amazon-ppc-management-services/Expert Guidance.webp"
+                        "title": "Campaign Tracking & Reporting",
+                        "description": "We monitor ACoS, ROAS, click costs, and conversions to identify performance gaps and guide ongoing Amazon PPC optimization.",
+                        "linkText": "Track My Ad Performance",
+                        "linkHref": "#contact"
                     }
                 ]
             }
         },
         {
             "id": "benefits",
-            "type": "benefits",
+            "type": "amzBenefits",
             "enabled": true,
             "data": {
-                "title": "Unlock The Unfair Advantage with 3x PPC Performance Compared To Other Options",
+                "title": "How Our Amazon PPC Management Agency Measures Success",
+                "description": "Our Amazon advertising management team tracks six key performance metrics to evaluate advertising costs, conversion efficiency, and overall sales, guiding campaign decisions toward profitable growth.",
                 "cards": [
                     {
-                        "image": {
-                            "src": "/website/images/bwd-logo-black-design-for-brand-identification.svg",
-                            "width": 180,
-                            "height": 29,
-                            "alt": "BWD logo black design for brand identification"
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Advertising Cost of Sales (ACoS)",
+                        "description": "We measure ad spend as a percentage of attributed sales to evaluate efficiency against your profitability targets."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Return on Ad Spend (ROAS)",
+                        "description": "We measure advertising revenue per dollar spent to identify campaigns delivering stronger returns on ad spend."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "Total Advertising Cost of Sales (TACoS)",
+                        "description": "We compare advertising spend with total Amazon sales to assess advertising efficiency across your business."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Cost Per Click (CPC)",
+                        "description": "We monitor average click costs and adjust bids to maintain cost-efficient traffic across your advertising campaigns."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Click-Through Rate (CTR)",
+                        "description": "We measure clicks relative to impressions to assess ad relevance, creative performance, and shopper engagement."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Conversion Rate (CVR)",
+                        "description": "We track purchases relative to ad clicks to identify targeting inefficiencies and product listing conversion barriers."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
+                    }
+                ],
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
                         },
-                        "list": [
-                            "Precision PPC Management Using Real-Time Data",
-                            "Cost-Efficient PPC Strategies Without Hidden Fees.",
-                            "Advanced Analytics for Proactive PPC Optimization",
-                            "Personalized Service with a Dedicated PPC Account Manager"
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
+                }
+            }
+        },
+        {
+            "id": "proof",
+            "type": "amzProof",
+            "enabled": true,
+            "data": {
+                "title": "We don’t promise performance — we prove it.",
+                "slides": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
+                    }
+                ],
+                "button": {
+                    "text": "Let's Grow on Amazon",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "type": "amzSteps",
+            "enabled": true,
+            "data": {
+                "title": "Our Five-Step Amazon PPC Optimization Process",
+                "paragraphs": [
+                    "Our Amazon PPC optimization process starts with an assessment of your current advertising performance.",
+                    "Using these insights, our Amazon PPC consultants develop a campaign strategy aligned with your advertising budget, product margins, and sales goals."
+                ],
+                "steps": [
+                    {
+                        "title": "Audit Your Amazon Advertising Campaigns",
+                        "description": "We review historical spend, campaign structure, targeting, and conversions to establish performance benchmarks."
+                    },
+                    {
+                        "title": "Develop Your PPC Campaign Strategy",
+                        "description": "We structure campaigns by product and purchase intent, setting performance targets and budgets."
+                    },
+                    {
+                        "title": "Launch and Validate Campaign Changes",
+                        "description": "We launch approved campaigns, verify ad eligibility, and check targeting and budget settings."
+                    },
+                    {
+                        "title": "Monitor Campaign Performance and Spending",
+                        "description": "We track spend, attributed sales, and conversion rates against established targets and budgets."
+                    },
+                    {
+                        "title": "Optimize and Scale Your Campaigns",
+                        "description": "We refine bids, remove inefficient targets, and allocate budgets to campaigns meeting performance goals."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pricing",
+            "type": "amzPricing",
+            "enabled": true,
+            "data": {
+                "title": "Amazon PPC Management Packages and Pricing",
+                "pointsTitle": "Find Your Growth Plan",
+                "points": [
+                    "Products Managed",
+                    "Keyword Research",
+                    "Campaign Setup",
+                    "Bid & Budget Management",
+                    "Reporting & Optimization"
+                ],
+                "plans": [
+                    {
+                        "title": "Standard",
+                        "price": "$550",
+                        "duration": "/month",
+                        "oldPrice": "$1,600",
+                        "description": "Ideal for sellers advertising a focused selection of priority products.",
+                        "features": [
+                            "Up to 5 products",
+                            "Keyword and competitor research",
+                            "Campaign setup and targeting",
+                            "Bid and budget optimization",
+                            "Performance reporting and continuous optimization"
+                        ],
+                        "button": {
+                            "text": "Get My Proposal",
+                            "href": "/get-a-free-quote?amazon=1&price=550&package-type=standard&service=ppc"
+                        }
+                    },
+                    {
+                        "title": "Business",
+                        "price": "$1,000",
+                        "duration": "/month",
+                        "oldPrice": "$2,900",
+                        "description": "Ideal for growing brands expanding advertising across their product range.",
+                        "features": [
+                            "Up to 10 products",
+                            "Keyword and competitor research",
+                            "Campaign setup and targeting",
+                            "Bid and budget optimization",
+                            "Performance reporting and continuous optimization"
+                        ],
+                        "button": {
+                            "text": "Get My Proposal",
+                            "href": "/get-a-free-quote?amazon=1&price=1000&package-type=bussiness&service=ppc"
+                        }
+                    },
+                    {
+                        "title": "Enterprise",
+                        "price": "$1,400",
+                        "duration": "/month",
+                        "oldPrice": "$4,000",
+                        "description": "Ideal for established brands managing campaigns across a larger catalog.",
+                        "features": [
+                            "Up to 15 products",
+                            "Keyword and competitor research",
+                            "Campaign setup and targeting",
+                            "Bid and budget optimization",
+                            "Performance reporting and continuous optimization"
+                        ],
+                        "button": {
+                            "text": "Get My Proposal",
+                            "href": "/get-a-free-quote?amazon=1&price=1400&package-type=enterprise&service=ppc"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Choose Bridgeway Digital as Your Amazon PPC Agency?",
+                "highlight": "Bridgeway Digital",
+                "labelHeading": "What You Get",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Hire",
+                    "Freelancer or VA"
+                ],
+                "rows": [
+                    {
+                        "label": "PPC Expertise",
+                        "ours": "Dedicated Amazon PPC manager and team",
+                        "others": [
+                            "Depends on hire",
+                            "Individual expertise"
                         ]
                     },
                     {
-                        "title": "In-House Marketing",
-                        "list": [
-                            "Limited access to real-time bidding tools and PPC optimization techniques.",
-                            "High costs related to hiring, training, and maintaining an expert team.",
-                            "Basic performance tracking, often missing out on crucial adjustments for improving ad spend ROI.",
-                            "Limited PPC expertise can lead to slow adaptation to platform changes and trend responses."
+                        "label": "Monthly Cost",
+                        "ours": "From $550/month",
+                        "others": [
+                            "Salary, benefits and tools",
+                            "Project or retainer fees"
                         ]
                     },
                     {
-                        "title": "Typical Marketing Agency",
-                        "list": [
-                            "Often uses one-size-fits-all PPC strategies that fail to capture unique market opportunities.",
-                            "Additional charges for campaign adjustments and ongoing optimization efforts.",
-                            "Generic reports with limited insights, not tailored to specific PPC campaign goals.",
-                            "Divided attention across multiple accounts, which can result in slower response times and generic service."
+                        "label": "Tools and Data",
+                        "ours": "Keyword, competitor and campaign analysis",
+                        "others": [
+                            "Self-managed tools",
+                            "Varies by provider"
+                        ]
+                    },
+                    {
+                        "label": "Performance Reporting",
+                        "ours": "Ad spend, ACoS, ROAS and sales",
+                        "others": [
+                            "Internally managed",
+                            "Depends on agreement"
+                        ]
+                    },
+                    {
+                        "label": "Engagement Model",
+                        "ours": "Monthly PPC management plans",
+                        "others": [
+                            "Employment contract",
+                            "Project-based or retainer"
                         ]
                     }
                 ]
             }
         },
         {
-            "id": "table",
-            "type": "serTable",
+            "id": "team",
+            "type": "amzTeam",
             "enabled": true,
             "data": {
-                "heading": "Amazon PPC Management Services Packages",
-                "description": "A detailed overview of all the deliverables in our amazon PPC Management packages. Pick the best price-to-service option based on your Amazon PPC needs.",
-                "tableData": {
-                    "columns": [
-                        "Basic Package",
-                        "Advanced Package",
-                        "Premium Package"
-                    ],
-                    "features": [
-                        {
-                            "title": "Products",
-                            "values": [
-                                "text:Up to 5",
-                                "text:Up to 10",
-                                "text:Up to 15"
-                            ]
-                        },
-                        {
-                            "title": "Keyword Research",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Campaign Setup",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Ad Copywriting",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Bid Management",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Negative Keyword Optimization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Ad Extensions",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "A/B Testing",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Campaign Monitoring",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Budget Management",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Search Term Analysis",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Competitor Analysis",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Conversion Tracking",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Geotargeting",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Performance Reporting",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Continuous Optimization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Progressive Monthly Management Fee",
-                            "values": [
-                                "text:$550/Month",
-                                "text:$1,000/Month",
-                                "text:$1,400/Month"
-                            ]
-                        }
-                    ],
-                    "title": "Features"
+                "title": "Work With Amazon PPC Experts",
+                "description": "Our Amazon PPC specialists turn campaign data into actionable decisions, helping you control advertising costs, prioritize high-performing products, and scale campaigns aligned with your sales goals.",
+                "points": [
+                    "Dedicated Amazon PPC manager",
+                    "Continuous campaign optimization",
+                    "Detailed performance reporting"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
                 },
-                "staticRowData": {
-                    "title": "Connect With an Amazon PPC Expert",
-                    "phone": {
-                        "text": "{{contact.phone.display}}",
-                        "link": "{{contact.phone.href}}"
+                "cards": [
+                    {
+                        "title": "Search Term Harvesting",
+                        "description": "We identify converting search terms and incorporate them into targeted campaigns while filtering irrelevant traffic that wastes ad spend."
                     },
-                    "values": [
-                        {
-                            "link": "/get-a-free-quote?amazon=1&price=550&package-type=standard&service=ppc",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote?amazon=1&price=1000&package-type=bussiness&service=ppc",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote?amazon=1&price=1400&package-type=enterprise&service=ppc",
-                            "text": "GET STARTED"
-                        }
-                    ]
-                },
-                "scrollHint": "👉 Swipe to view more"
+                    {
+                        "title": "Placement-Level Bid Optimization",
+                        "description": "We evaluate search result and product page placements to adjust bids according to conversion performance and advertising costs."
+                    },
+                    {
+                        "title": "ASIN-Level Performance Analysis",
+                        "description": "We assess individual product performance to identify advertising inefficiencies, growth opportunities, and products requiring strategic adjustments."
+                    },
+                    {
+                        "title": "Strategic Budget Allocation",
+                        "description": "We allocate advertising budgets based on campaign performance, product priorities, and sales objectives to improve spending efficiency."
+                    },
+                    {
+                        "title": "Ad Creative A/B Testing",
+                        "description": "We test eligible advertising creatives, messaging, and formats to identify variations that generate stronger engagement and conversions."
+                    },
+                    {
+                        "title": "Seasonal Campaign Planning",
+                        "description": "We align advertising strategies with seasonal demand, promotional events, and peak shopping periods to capture relevant purchase opportunities."
+                    },
+                    {
+                        "title": "Listing Conversion Analysis",
+                        "description": "We assess how product listing quality, pricing, and availability affect advertising conversions and identify barriers to campaign performance."
+                    },
+                    {
+                        "title": "Paid and Organic Sales Analysis",
+                        "description": "We evaluate advertising spend against total sales to understand PPC dependency and identify opportunities for more sustainable growth."
+                    }
+                ]
             }
         },
         {
-            "id": "sert-cta-three",
-            "type": "sertCtaThree",
+            "id": "audience",
+            "type": "amzAudience",
             "enabled": true,
             "data": {
-                "title": "Can’t Decide Where to Start?",
-                "textBefore": "Get Your ",
-                "textHighlight": "Free Amazon PPC Audit",
-                "textAfter": " and see immediate business potential",
-                "button": {
-                    "text": "GET YOUR FREE AUDIT",
-                    "href": "/get-a-free-quote?amazon=1&service=ppc"
-                }
+                "title": "Who Our Amazon Advertising Services Support",
+                "description": "Our Amazon PPC services support businesses at different stages of growth, with campaigns tailored to their selling models, target marketplaces, product categories, and advertising objectives.",
+                "cards": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
+                        },
+                        "title": "Amazon Sellers, Brands and Agencies",
+                        "description": "We support private label sellers, established brands, and agencies looking to improve advertising efficiency and grow product sales.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "Multi-Marketplace Sellers",
+                        "description": "We adapt campaign targeting, bids, and budgets to regional search behavior, marketplace competition, and local shopping patterns.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "Sellers Across Product Categories",
+                        "description": "We tailor advertising strategies to category-specific demand, competitive pricing, product attributes, and customer buying behavior.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "Seller Central Advertisers",
+                        "description": "We manage Amazon Ads campaigns using available account data, search term reports, and advertising performance insights.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    }
+                ]
             }
         },
         {
-            "id": "development-cost",
-            "type": "developmentCost",
+            "id": "audit",
+            "type": "amzAudit",
             "enabled": true,
             "data": {
-                "MainTitle": "Why Use Amazon PPC Services to Boost Your Ad Performance?",
-                "desc": "Amazon PPC services offer precise tools to increase visibility and drive sales through targeted advertising on the world's largest online marketplace. By leveraging these services, you can effectively reach a vast audience, enhance your ad placements, and drive meaningful engagement, leading to increased revenue and better control over advertising spend.",
-                "tabs": [
+                "title": "Get a Free Audit With Our Amazon PPC Consultant",
+                "description": "Bridgeway Digital’s Amazon PPC management process begins with a free audit to uncover wasted ad spend, missed targeting opportunities, and barriers to profitable growth.",
+                "groups": [
                     {
-                        "title": "   Maximize Advertising Efficiency",
-                        "eventKey": "tab1"
+                        "title": "Step 1: Discovery and Amazon PPC Audit",
+                        "description": "Our Amazon PPC consultants assess your account to identify performance gaps and opportunities for improvement.",
+                        "redCrosses": false,
+                        "items": [
+                            "Identify high-intent, underutilized keywords",
+                            "Evaluate bids, budgets, and advertising costs",
+                            "Review campaign structure and targeting accuracy",
+                            "Analyze ACoS, ROAS, and conversion performance",
+                            "Identify wasted spending across campaigns and products"
+                        ]
                     },
                     {
-                        "title": "   Enhanced Campaign Precision",
-                        "eventKey": "tab2"
-                    },
-                    {
-                        "title": "   Rapid Market Entry and Expansion",
-                        "eventKey": "tab3"
-                    },
-                    {
-                        "title": "   Comprehensive Analytics and Insights",
-                        "eventKey": "tab4"
-                    },
-                    {
-                        "title": "   Dedicated Expert Support",
-                        "eventKey": "tab5"
+                        "title": "Step 2: Building Your Amazon PPC Strategy",
+                        "description": "Using the audit findings, we develop an advertising strategy aligned with your business goals and agreed service scope.",
+                        "redCrosses": false,
+                        "items": [
+                            "Define advertising objectives and performance targets",
+                            "Prioritize keyword and product targeting opportunities",
+                            "Establish bid and budget allocation strategies",
+                            "Plan campaign restructuring and optimization",
+                            "Set performance benchmarks and reporting priorities"
+                        ]
                     }
                 ],
-                "tabContent": [
-                    {
-                        "title": "Maximize Advertising Efficiency",
-                        "para": "Optimize Every Ad Dollar",
-                        "ImgSrc": "/images/service/web-hosting-img.webp"
-                    },
-                    {
-                        "title": "Enhanced Campaign Precision",
-                        "para": "Target with Unmatched Accuracy",
-                        "ImgSrc": "/images/service/ui-ux-dev-img.webp"
-                    },
-                    {
-                        "title": "Rapid Market Entry and Expansion",
-                        "para": "Speed Your Market Penetration",
-                        "ImgSrc": "/images/service/cross-browser-img.webp"
-                    },
-                    {
-                        "title": "Comprehensive Analytics and Insights",
-                        "para": "Drive Decisions with Data",
-                        "ImgSrc": "/images/service/cms-integration-img.webp"
-                    },
-                    {
-                        "title": "Dedicated Expert Support",
-                        "para": "Expertise at Your Service",
-                        "ImgSrc": "/images/service/responsive-design-img.webp"
-                    }
-                ],
-                "btnLink": "/get-a-free-quote?amazon=1&service=ppc",
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
                 "button": {
-                    "text": "GET YOUR FREE PPC AUDIT →",
-                    "href": "/get-a-free-quote?amazon=1&service=ppc"
+                    "text": "",
+                    "href": ""
                 }
             }
         },
         {
             "id": "faq",
-            "type": "serFaq",
+            "type": "amzFaq",
             "enabled": true,
             "data": {
-                "MainTitle": "Frequently Asked Questions",
-                "faqData": [
+                "title": "Amazon PPC Management FAQs",
+                "description": "Find answers to common questions about Amazon PPC management, pricing, advertising budgets, campaign optimization, and account access to make informed decisions.",
+                "items": [
                     {
-                        "question": "What is Amazon PPC Management?",
-                        "answer": "Amazon PPC (Pay-Per-Click) Management involves overseeing and optimizing advertising campaigns within Amazon's marketplace. It includes selecting the right keywords, setting budget caps, and structuring campaigns to increase visibility and sales of products while controlling costs. Effective management helps maximize ROI by targeting ads to reach potential buyers when they are most likely to make a purchase."
+                        "question": "How much does Amazon PPC management cost?",
+                        "answer": "Bridgeway Digital’s Amazon PPC management cost starts at $550 per month for up to five products, $1,000 for up to ten products, and $1,400 for up to fifteen products. Your advertising budget depends on your campaign objectives."
                     },
                     {
-                        "question": "What is Amazon Advertising Cost?",
-                        "answer": "Amazon advertising cost refers to the expense incurred from running ads on the Amazon platform. Costs are typically based on a pay-per-click model, where sellers pay a fee each time a shopper clicks on their ads. Depending on the niche, brands pay between $0.05 to $10 or even more. The exact cost can vary widely depending on competition for keywords, product categories, and advertising strategy."
+                        "question": "How long does Amazon PPC optimization take?",
+                        "answer": "Initial performance improvements may appear within 30 days, while more substantial results typically require 60–90 days of optimization. Results depend on campaign history, advertising budget, product competitiveness, listing quality, and available conversion data."
                     },
                     {
-                        "question": "How much does Amazon Sponsored Products cost?",
-                        "answer": "The cost of Amazon Sponsored Products depends on the competitiveness of the keywords you bid on and your budget settings. Since it operates on a bidding system, the more competitive the keyword, the higher the cost per click. Average costs can vary between $0.5 to $10 or more for each click. You control spending by setting daily budgets and choosing how much to bid per click. For best results, we recommend spending $40-$120 per day on your amazon sponsored product ads."
+                        "question": "What do Amazon PPC management services include?",
+                        "answer": "Amazon PPC management services include campaign setup, keyword and product targeting, bid management, negative keyword optimization, budget allocation, and performance reporting. Bridgeway Digital continuously refines campaigns to improve advertising efficiency and support sales growth."
                     },
                     {
-                        "question": "Do I really need PPC Management for My Amazon Store?",
-                        "answer": "PPC Management can be crucial for maximizing the efficiency and effectiveness of your Amazon advertising efforts. If you're looking to optimize ad spend, improve product visibility, and increase sales conversions, professional PPC management can provide strategic guidance and detailed analytics to refine your advertising approach and achieve better results."
+                        "question": "What types of Amazon sponsored ads do you manage?",
+                        "answer": "Our Amazon advertising services cover Sponsored Products, Sponsored Brands, Sponsored Brands Video, and display ads, subject to account and product eligibility. We select advertising formats based on your campaign objectives, target audience, and budget."
                     },
                     {
-                        "question": "What is the average Amazon Advertisement budget?",
-                        "answer": "The average Amazon advertisement budget varies by the size of the business and its specific goals. Small to medium-sized businesses typically spend between $3,000 and $10,000 per month on Amazon ads. However, budget allocation should be based on your advertising strategy, desired reach, and competitive landscape of your product categories."
+                        "question": "What is a good ACoS for Amazon PPC?",
+                        "answer": "A good ACoS depends on your product margins, advertising objectives, and growth strategy. For profitability-focused campaigns, targeting an ACoS below your break-even threshold helps preserve margins. Product launches may justify a higher ACoS."
+                    },
+                    {
+                        "question": "Can you improve my existing Amazon PPC campaigns?",
+                        "answer": "Yes. Our Amazon PPC optimization service evaluates existing campaigns to identify inefficient bids, irrelevant search terms, underperforming placements, and budget allocation issues. We prioritize campaign improvements based on their potential impact on advertising performance."
+                    },
+                    {
+                        "question": "How much should I budget for Amazon PPC advertising?",
+                        "answer": "Your Amazon PPC budget depends on keyword competition, average cost per click, product margins, conversion rates, and sales objectives. We help establish an advertising budget that supports your campaign goals while maintaining spending efficiency."
+                    },
+                    {
+                        "question": "Should I run Amazon PPC and SEO together?",
+                        "answer": "Yes. Amazon PPC generates paid product visibility, while Amazon SEO improves organic search performance. PPC search term reports can identify converting keywords for listing optimization, while well-optimized listings can support advertising conversions."
+                    },
+                    {
+                        "question": "Will I retain control of my Amazon advertising account?",
+                        "answer": "Yes. You can grant Bridgeway Digital advertising permissions through your existing Amazon account while retaining administrative control. Amazon allows account administrators to manage and revoke user permissions without sharing their primary login credentials."
+                    },
+                    {
+                        "question": "Do you offer Amazon PPC services for new sellers?",
+                        "answer": "Yes. Our Amazon PPC services support new sellers through campaign setup, keyword research, initial budget planning, and performance monitoring. We refine advertising strategies as campaign data becomes available to improve targeting and spending efficiency."
                     }
                 ]
             }
         },
         {
-            "id": "table-of-content",
-            "type": "tableOfContent",
+            "id": "contact",
+            "type": "amzContact",
             "enabled": true,
             "data": {
-                "content": [
-                    {
-                        "className": "box-text-1",
-                        "text": "Increase Your Amazon Store Revenue With Targeted Amazon PPC Management"
+                "title": "Speak With an Amazon PPC Specialist",
+                "description": "Share your advertising goals with our Amazon PPC expert. We’ll assess your requirements and recommend the right strategy for your business.",
+                "service": "Amazon PPC Services",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
                     },
-                    {
-                        "className": "box-text-2",
-                        "text": "Harness the power of targeted PPC strategies by optimizing your ad campaigns with high-conversion keywords and precisely crafted content. We strategically manage your Amazon PPC campaigns to maximize visibility and click-through rates, consistently achieving an average ACoS reduction of 25% MoM and over 180% increase in revenues YoY. Our data-driven approach includes detailed analytics and real-time adjustments, enabling us to tailor PPC campaigns that connect directly with your target audience, boosting your sales volume and profitability on the world’s largest online retail platform."
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
                     },
-                    {
-                        "className": "box-text-3",
-                        "text": "Why Choose BridgeWay Digital As Your Amazon PPC Management Partner?"
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
                     },
-                    {
-                        "className": "box-text-2",
-                        "text": "By consistently outperforming industry benchmarks, we ensure our clients gain a competitive edge that translates into increased revenues, skyrocketing conversion rates, and robust ROI. When you trust BridgeWay Digital with your PPC management, we bring these outstanding results to your business, turning Amazon challenges into lucrative opportunities."
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
                     },
-                    {
-                        "className": "box-text-5",
-                        "beforePhone": "Call us at ",
-                        "phone": "{{contact.phone.display}}",
-                        "phoneHref": "{{contact.phone.href}}",
-                        "betweenText": " or email us at ",
-                        "email": "{{contact.email}}",
-                        "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWay Digital advantage in Amazon PPC management today!"
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
+                    },
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
                     }
-                ],
-                "toc": {
-                    "title": "Table of Contents",
-                    "arrowIcon": "/images/service/black-arrow.svg",
-                    "links": [
-                        {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
-                        },
-                        {
-                            "text": "Types of Amazon PPC Services",
-                            "href": "#ppc-accordion"
-                        },
-                        {
-                            "text": "Amazon PPC Challenges Abridged!",
-                            "href": "#sert-card"
-                        },
-                        {
-                            "text": "Can Your Amazon Store Perform Better?",
-                            "href": "#perform-card"
-                        },
-                        {
-                            "text": "Amazon PPC Pricing",
-                            "href": "#packages"
-                        },
-                        {
-                            "text": "Amazon PPC Services Comparison",
-                            "href": "#benefits"
-                        },
-                        {
-                            "text": "Amazon PPC Services Packages & Deliverables",
-                            "href": "#table"
-                        },
-                        {
-                            "text": "Amazon PPC FAQs",
-                            "href": "#faq"
-                        }
-                    ]
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
                 }
             }
         }

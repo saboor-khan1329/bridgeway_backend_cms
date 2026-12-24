@@ -7,6 +7,7 @@ use App\Http\Controllers\Controller;
 use App\Models\ContentPage;
 use App\Models\Service;
 use App\Support\FrontendSectionRegistry;
+use App\Support\PageTemplatePresets;
 use App\Support\SectionDocument;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -38,9 +39,10 @@ class DevelopmentServiceController extends Controller
         ]);
     }
 
-    public function create()
+    public function create(Request $request)
     {
-        return $this->form(new Service(['status' => true]));
+        return $this->form(new Service(['status' => true]),
+            $request->query('preset') === PageTemplatePresets::DEVELOPMENT ? PageTemplatePresets::DEVELOPMENT : null);
     }
 
     public function store(Request $request)
@@ -55,7 +57,9 @@ class DevelopmentServiceController extends Controller
             return $service;
         });
 
-        return redirect()->route('admin.development-services.edit', $service)->with('success', 'Development service page created.');
+        return redirect()->route('admin.development-services.edit', $service)
+            ->with('success', 'Development service page created.')
+            ->with('service_draft_commit', ['route' => 'admin.development-services', 'owner' => 'new', 'revision' => $request->input('draft_revision')]);
     }
 
     public function edit(Service $servicePage)
@@ -75,7 +79,8 @@ class DevelopmentServiceController extends Controller
             SectionDocument::sync($servicePage, $sections);
         });
 
-        return back()->with('success', 'Development service page updated.');
+        return back()->with('success', 'Development service page updated.')
+            ->with('service_draft_commit', ['route' => 'admin.development-services', 'owner' => (string) $servicePage->getKey(), 'revision' => $request->input('draft_revision')]);
     }
 
     public function destroy(Service $servicePage)
@@ -88,9 +93,12 @@ class DevelopmentServiceController extends Controller
         return redirect()->route('admin.development-services.index')->with('success', 'Development service page deleted.');
     }
 
-    private function form(Service $page)
+    private function form(Service $page, ?string $selectedPreset = null)
     {
         $sections = $page->exists ? SectionDocument::forEditor($page) : [];
+        if (! $page->exists && $selectedPreset === PageTemplatePresets::DEVELOPMENT) {
+            $sections = PageTemplatePresets::sections($selectedPreset);
+        }
         if ($sections === []) {
             $sections[] = SectionDocument::blankSection('serviceHero', $page);
         }
@@ -103,6 +111,8 @@ class DevelopmentServiceController extends Controller
             'sections' => old('sections', $sections),
             'sectionTypes' => FrontendSectionRegistry::types(),
             'seo' => $page->seo,
+            'selectedPreset' => $selectedPreset,
+            'savedRevision' => $page->exists ? hash('sha256', serialize([$page->getAttributes(), $page->slug?->getAttributes(), $page->seo?->getAttributes(), $sections])) : 'new',
         ]);
     }
 

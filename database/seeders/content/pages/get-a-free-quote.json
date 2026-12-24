@@ -8,8 +8,8 @@
     "sort_order": 0
   },
   "seo": {
-    "meta_title": "Bridgeway Digital",
-    "meta_description": "Bridgeway Digital",
+    "meta_title": "Get A Free Quote | Bridgeway Digital",
+    "meta_description": "Get your free quote from Bridgeway Digital: an in-depth audit, a tailored growth plan, and clear pricing, deliverables and timelines.",
     "seo_content": null,
     "schema": null,
     "microdata": null,
@@ -20,15 +20,15 @@
     "og_tags": null,
     "canonical_url": "/get-a-free-quote",
     "keywords": null,
-    "og_title": "Bridgeway Digital",
-    "og_description": "Bridgeway Digital",
+    "og_title": "Get A Free Quote | Bridgeway Digital",
+    "og_description": "Get your free quote from Bridgeway Digital: an in-depth audit, a tailored growth plan, and clear pricing, deliverables and timelines.",
     "og_type": "website",
     "og_url": "/get-a-free-quote",
-    "og_image": null,
+    "og_image": "/images/og/bridgeway-digital.png",
     "twitter_card": "summary_large_image",
-    "twitter_title": "Bridgeway Digital",
-    "twitter_description": "Bridgeway Digital",
-    "twitter_image": null
+    "twitter_title": "Get A Free Quote | Bridgeway Digital",
+    "twitter_description": "Get your free quote from Bridgeway Digital: an in-depth audit, a tailored growth plan, and clear pricing, deliverables and timelines.",
+    "twitter_image": "/images/og/bridgeway-digital.png"
   },
   "images": [],
   "sections": [
@@ -37,7 +37,7 @@
       "type": "contactHero",
       "enabled": true,
       "data": {
-        "title": "Ready For <span class=\"orange-c\">3x Industry Returns?</span>",
+        "title": "Ready For <span class=\"orange-c\">3x Industry Returns?</span> Here’s how to go about it.",
         "details": [
           {
             "heading": "In-depth Audit",
@@ -123,7 +123,7 @@
                 "label": "$"
               },
               {
-                "value": "Â£",
+                "value": "£",
                 "label": "£"
               },
               {
@@ -167,7 +167,7 @@
             "placeholder": "Let&apos;s break the ice. Write in as much detail as you want."
           }
         },
-        "subscriptionsNote": "Please select the email communications you wish to subscribe to:",
+        "subscriptionsNote": "Please select the email communications you wish to subscribe to from the list below:",
         "subscriptions": [
           {
             "id": "subscription-1",
@@ -195,7 +195,7 @@
             "label": "Partner Communications"
           }
         ],
-        "privacyNote": "By clicking Submit, I agree to the use of my personal information in accordance with BridgeWay Digital&apos;s privacy policy...",
+        "privacyNote": "By clicking Submit, I agree to the use of my personal information in accordance with BridgeWay Digital's privacy policy. I understand and acknowledge that my information may be used for electronic marketing activities and other purposes, and may be transferred for processing outside my country of residence, where standards of data protection may be different.",
         "submitText": "Submit"
       }
     },

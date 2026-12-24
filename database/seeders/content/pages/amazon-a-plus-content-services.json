@@ -1,0 +1,797 @@
+{
+    "attributes": {
+        "slug": "amazon-a-plus-content-services",
+        "title": "Amazon A+ Content Services | Bridgeway Digital",
+        "template": "amazon-service",
+        "is_cms_managed": true,
+        "status": true,
+        "sort_order": 0
+    },
+    "seo": {
+        "meta_title": "Amazon A+ Content Services | Bridgeway Digital",
+        "meta_description": "Custom Amazon A+ Content services from Bridgeway Digital: persuasive copy, branded design, comparison charts and Premium A+ modules. Get a free quote.",
+        "seo_content": null,
+        "schema": null,
+        "microdata": null,
+        "enable_schema": true,
+        "enable_microdata": false,
+        "robots_index": "index",
+        "robots_follow": "follow",
+        "og_tags": null,
+        "canonical_url": "/amazon-a-plus-content-services",
+        "keywords": "Amazon A+ Content Services",
+        "og_title": "Amazon A+ Content Services | Bridgeway Digital",
+        "og_description": "Custom Amazon A+ Content services from Bridgeway Digital: persuasive copy, branded design, comparison charts and Premium A+ modules. Get a free quote.",
+        "og_type": "website",
+        "og_url": "https://bridgewaydigital.com/amazon-a-plus-content-services",
+        "og_image": "/images/og/bridgeway-digital.png",
+        "twitter_card": "summary_large_image",
+        "twitter_title": "Amazon A+ Content Services | Bridgeway Digital",
+        "twitter_description": "Custom Amazon A+ Content services from Bridgeway Digital: persuasive copy, branded design, comparison charts and Premium A+ modules. Get a free quote.",
+        "twitter_image": "/images/og/bridgeway-digital.png"
+    },
+    "images": [],
+    "sections": [
+        {
+            "id": "hero",
+            "type": "amzHero",
+            "enabled": true,
+            "data": {
+                "title": "Amazon A+ Content Services",
+                "description": "Bridgeway Digital’s Amazon A+ Content design combines persuasive copy, branded visuals, and product comparison charts to help shoppers make confident purchase decisions. We create custom content that highlights your product benefits, strengthens brand identity, and supports higher conversions.",
+                "highlight": "Work with a creative team that turns product features into compelling reasons to buy.",
+                "points": [
+                    "Free project quote",
+                    "Custom branded designs",
+                    "Mobile-optimized layouts"
+                ],
+                "primaryButton": {
+                    "text": "Get My Free Quote",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "See Pricing",
+                    "href": "#pricing"
+                },
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon store results shown as sales and growth charts"
+                }
+            }
+        },
+        {
+            "id": "stats",
+            "type": "amzStats",
+            "enabled": true,
+            "data": {
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
+                "logos": [
+                    {
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
+                    }
+                ]
+            }
+        },
+        {
+            "id": "gaps",
+            "type": "amzGaps",
+            "enabled": true,
+            "data": {
+                "title": "Why Your Product Pages Fail to Convert",
+                "description": "When shoppers visit your product page but find unanswered questions, they hesitate to buy. Our Amazon A+ Content addresses these gaps through clear messaging and informative visuals.",
+                "columns": [
+                    "What You See",
+                    "Why It Happens",
+                    "How We Fix It"
+                ],
+                "rows": [
+                    {
+                        "cells": [
+                            "Your product attracts traffic but generates few sales",
+                            "Product benefits and usage details are poorly communicated",
+                            "We highlight practical benefits through informative graphics and lifestyle imagery"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your products look similar to competing alternatives",
+                            "Generic visuals fail to communicate unique selling points",
+                            "We create custom modules that showcase meaningful product differences"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Shoppers hesitate to purchase from your brand",
+                            "Inconsistent branding and limited product information weaken purchase confidence",
+                            "We combine cohesive brand storytelling with content that addresses buying concerns"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "services",
+            "type": "amzServices",
+            "enabled": true,
+            "data": {
+                "title": "What Our Amazon A+ Content Services Include",
+                "description": "We combine product research, persuasive copy, and custom visuals to create enhanced product detail pages that reflect your brand and support informed purchase decisions.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
+                },
+                "cards": [
+                    {
+                        "title": "Basic A+ Content Creation",
+                        "description": "We develop enhanced image and text modules that communicate essential product features, practical benefits, and reasons to purchase.",
+                        "linkText": "Create My A+ Content",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon Premium A+ Content",
+                        "description": "For eligible brands, we plan immersive layouts with larger visuals, interactive hotspots, carousels, and video modules based on project requirements.",
+                        "linkText": "Explore Premium A+",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon A+ Content Writing Services",
+                        "description": "We write benefit-driven copy that communicates product value, addresses customer concerns, and complements visual elements throughout your enhanced content.",
+                        "linkText": "Improve My A+ Copy",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Amazon A+ Content Design",
+                        "description": "We create custom layouts that combine branded graphics, product imagery, and clear visual hierarchy to deliver an engaging shopping experience.",
+                        "linkText": "Design My A+ Content",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Brand Story Creation",
+                        "description": "We communicate your brand's values, identity, and product philosophy through cohesive storytelling that builds stronger connections with potential customers.",
+                        "linkText": "Build My Brand Story",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Product Comparison Charts",
+                        "description": "We design clear comparison charts that help shoppers understand differences across your product range and choose the right option.",
+                        "linkText": "Create My Comparison Charts",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Custom Product Infographics",
+                        "description": "We transform complex specifications, product features, and usage instructions into informative graphics that shoppers can understand at a glance.",
+                        "linkText": "Design My Infographics",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Content Formatting and Submission Support",
+                        "description": "We prepare content according to selected Amazon module specifications and coordinate submission requirements to support a smoother review process.",
+                        "linkText": "Discuss My Content Setup",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "benefits",
+            "type": "amzBenefits",
+            "enabled": true,
+            "data": {
+                "title": "Turn Product Page Visitors Into Buyers",
+                "description": "According to Amazon, Basic A+ Content can increase sales by up to 8%, while well-implemented Premium A+ Content can increase sales by up to 20%.",
+                "cards": [
+                    {
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Stronger Product Understanding",
+                        "description": "Detailed product visuals and practical usage examples help shoppers understand exactly what they are purchasing."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Higher Conversion Potential",
+                        "description": "Well-structured Amazon A+ Content gives shoppers relevant product information and more reasons to complete their purchase."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "Greater Brand Trust",
+                        "description": "Consistent visuals and authentic brand messaging establish a recognizable identity that reinforces your credibility with shoppers."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Competitive Differentiation",
+                        "description": "Custom layouts distinguish your products by highlighting unique features that matter most to your target customers."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Cross-Selling Opportunities",
+                        "description": "Shoppable comparison charts help customers discover complementary items and compare products within your existing catalog."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Better Mobile Shopping Experience",
+                        "description": "Readable text, optimized visuals, and simplified layouts make product information easier to understand on smaller screens."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
+                    }
+                ],
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
+                }
+            }
+        },
+        {
+            "id": "proof",
+            "type": "amzProof",
+            "enabled": true,
+            "data": {
+                "title": "We don’t promise performance — we prove it.",
+                "slides": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
+                    }
+                ],
+                "button": {
+                    "text": "Let's Build Your A+ Content",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "type": "amzSteps",
+            "enabled": true,
+            "data": {
+                "title": "How We Build A+ Content Around Buying Decisions",
+                "paragraphs": [
+                    "Effective A+ Content answers the questions shoppers consider before adding products to their carts.",
+                    "Our Amazon A+ Content writing services combine customer insights with product research to shape messaging, while our creative team translates those insights into a logical visual sequence."
+                ],
+                "steps": [
+                    {
+                        "title": "Understand Your Target Audience",
+                        "description": "We review customer feedback and category expectations to identify what matters most to buyers."
+                    },
+                    {
+                        "title": "Address Customer Buying Objections",
+                        "description": "We identify concerns about quality, compatibility, and functionality before developing content that addresses them."
+                    },
+                    {
+                        "title": "Communicate Unique Product Benefits",
+                        "description": "We translate verified product specifications into practical advantages that resonate with your target customers."
+                    },
+                    {
+                        "title": "Structure Modules Around Purchase Intent",
+                        "description": "We arrange modules to capture interest, communicate value, and guide informed purchase decisions."
+                    },
+                    {
+                        "title": "Maintain Brand Consistency Across Products",
+                        "description": "We align colors, typography, and messaging across ASINs while preserving product-specific details."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pricing",
+            "type": "amzPricing",
+            "enabled": true,
+            "data": {
+                "title": "Amazon A+ Content Services Pricing",
+                "pointsTitle": "Find Your Design Package",
+                "points": [
+                    "Content modules",
+                    "Custom graphics",
+                    "Content writing",
+                    "Brand Story",
+                    "Submission support"
+                ],
+                "plans": [
+                    {
+                        "title": "Basic A+",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Brands looking to enhance individual product pages with custom content.",
+                        "features": [
+                            "Standard A+ modules",
+                            "Custom graphics",
+                            "Content writing",
+                            "Brand Story: optional",
+                            "Submission support: based on scope"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Basic A+ With Brand Story",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Brands seeking stronger product presentation and a consistent brand identity.",
+                        "features": [
+                            "Standard A+ modules",
+                            "Custom graphics",
+                            "Content writing",
+                            "Brand Story",
+                            "Submission support: based on scope"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    },
+                    {
+                        "title": "Premium A+",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Eligible brands seeking advanced modules and interactive product experiences.",
+                        "features": [
+                            "Premium A+ modules",
+                            "Custom graphics",
+                            "Content writing",
+                            "Brand Story: based on requirements",
+                            "Submission support: based on scope"
+                        ],
+                        "button": {
+                            "text": "Get Started Now",
+                            "href": "/get-a-free-quote?amazon=1"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Choose Bridgeway as Your Amazon A+ Content Agency",
+                "highlight": "Bridgeway",
+                "labelHeading": "What You Get",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Team",
+                    "Freelancer or VA"
+                ],
+                "rows": [
+                    {
+                        "label": "Creative expertise",
+                        "ours": "Amazon-focused designers and copywriters",
+                        "others": [
+                            "Depends on internal expertise",
+                            "Individual skill set"
+                        ]
+                    },
+                    {
+                        "label": "Research and copywriting",
+                        "ours": "Product and audience-focused messaging",
+                        "others": [
+                            "Managed internally",
+                            "Depends on project scope"
+                        ]
+                    },
+                    {
+                        "label": "Custom design",
+                        "ours": "Brand-specific graphics and module layouts",
+                        "others": [
+                            "Requires internal design resources",
+                            "Depends on design capabilities"
+                        ]
+                    },
+                    {
+                        "label": "Content compliance",
+                        "ours": "Amazon-specific formatting and content review",
+                        "others": [
+                            "Requires internal policy knowledge",
+                            "Varies by Amazon experience"
+                        ]
+                    },
+                    {
+                        "label": "Project scalability",
+                        "ours": "Creative support across multiple products",
+                        "others": [
+                            "Limited by team capacity",
+                            "Limited by individual availability"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "team",
+            "type": "amzTeam",
+            "enabled": true,
+            "data": {
+                "title": "Professional A+ Content Built to Amazon's Standards",
+                "description": "Every module must balance creative quality with technical accuracy. Our Amazon A+ Content design team reviews product messaging, visuals, and layouts before finalizing your content.",
+                "points": [
+                    "Amazon-focused creative specialists",
+                    "Custom brand-aligned content",
+                    "Module-level quality checks"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
+                },
+                "cards": [
+                    {
+                        "title": "Product Research",
+                        "description": "We examine product specifications, category requirements, and customer expectations to establish an accurate foundation for content development."
+                    },
+                    {
+                        "title": "Accurate Product Messaging",
+                        "description": "We communicate verified product features and benefits without misleading claims, exaggerated promises, or unnecessary technical language."
+                    },
+                    {
+                        "title": "Custom Visual Identity",
+                        "description": "We incorporate your brand colors, typography, and visual guidelines to create distinctive content that reinforces brand recognition."
+                    },
+                    {
+                        "title": "Mobile and Desktop Optimization",
+                        "description": "We review text readability, image clarity, and module layouts to maintain a consistent shopping experience across devices."
+                    },
+                    {
+                        "title": "Module Formatting",
+                        "description": "We prepare graphics and copy according to selected Amazon module specifications to support compatibility and content placement."
+                    },
+                    {
+                        "title": "Image Quality Control",
+                        "description": "We check image resolution, product accuracy, and visual consistency to maintain professional presentation throughout your enhanced content."
+                    },
+                    {
+                        "title": "Content Compliance Review",
+                        "description": "We review promotional language, product claims, and restricted content elements to reduce potential issues during Amazon's approval process."
+                    },
+                    {
+                        "title": "Catalog-Wide Design Consistency",
+                        "description": "We maintain consistent visual standards across product listings while tailoring individual modules to each product's unique selling points."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audience",
+            "type": "amzAudience",
+            "enabled": true,
+            "data": {
+                "title": "Who We Work With",
+                "description": "We create Amazon A+ Content for eligible sellers, whether you are preparing a new product launch or managing an established brand with multiple product lines.",
+                "cards": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
+                        },
+                        "title": "Private Label Sellers",
+                        "description": "We help private label sellers communicate unique product benefits and establish a recognizable brand identity in competitive categories.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "Established Amazon Brands",
+                        "description": "We refresh existing content to reflect evolving brand guidelines, product improvements, and changing customer expectations.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "New Product Launches",
+                        "description": "We create informative product content that introduces new products, explains their functionality, and builds early purchase confidence.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "Multi-Product Catalogs",
+                        "description": "We develop consistent content across multiple ASINs while highlighting the individual features and benefits of each product.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audit",
+            "type": "amzAudit",
+            "enabled": true,
+            "data": {
+                "title": "Discuss Your A+ Content With Our Specialists",
+                "description": "Partner with an Amazon A+ Content agency that understands your brand. We review your product content and recommend improvements aligned with your commercial goals.",
+                "groups": [
+                    {
+                        "title": "What We Review",
+                        "description": "We assess your existing product presentation to identify gaps in content and messaging.",
+                        "redCrosses": false,
+                        "items": [
+                            "Existing A+ modules and creative assets",
+                            "Product benefits and customer concerns",
+                            "Visual quality and brand consistency",
+                            "Competitor positioning and content gaps",
+                            "Mobile readability and module layouts"
+                        ]
+                    },
+                    {
+                        "title": "What We Recommend",
+                        "description": "We use these findings to recommend a creative direction tailored to your requirements.",
+                        "redCrosses": false,
+                        "items": [
+                            "Suitable A+ Content formats",
+                            "Relevant modules and content sequence",
+                            "Benefit-focused copywriting improvements",
+                            "Custom graphics and imagery",
+                            "Project scope and development priorities"
+                        ]
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
+                "button": {
+                    "text": "",
+                    "href": ""
+                }
+            }
+        },
+        {
+            "id": "faq",
+            "type": "amzFaq",
+            "enabled": true,
+            "data": {
+                "title": "Frequently Asked Questions",
+                "description": "Find answers to common questions about A+ Content formats, eligibility, pricing, design, and submission to help you make informed decisions for your brand.",
+                "items": [
+                    {
+                        "question": "What is Amazon A+ Content?",
+                        "answer": "A+ Content is an Amazon feature that enhances product detail pages with branded images, customized text, comparison charts, and other visual modules. It helps eligible sellers communicate product benefits, differentiate their brands, and improve purchase confidence."
+                    },
+                    {
+                        "question": "What is the difference between Basic A+ and Amazon Premium A+ Content?",
+                        "answer": "Basic A+ Content supports enhanced images, text, and comparison charts. Premium A+ offers advanced features, including larger images, videos, interactive hotspots, and carousels, allowing eligible brands to create more immersive product presentations."
+                    },
+                    {
+                        "question": "How much does professional A+ Content cost?",
+                        "answer": "Amazon provides A+ Content access free to eligible sellers. Professional creation costs depend on the number of products, content modules, design complexity, and copywriting requirements. Bridgeway Digital provides customized quotes based on your project scope."
+                    },
+                    {
+                        "question": "Are Amazon Enhanced Brand Content Services the same as A+ Content services?",
+                        "answer": "Yes. Enhanced Brand Content (EBC) is the former name for A+ Content available to Amazon sellers. Both terms refer to enhanced product page content that combines branded imagery, informative copy, and customizable visual modules."
+                    },
+                    {
+                        "question": "Does A+ Content improve Amazon conversions?",
+                        "answer": "Yes, well-designed A+ Content can improve conversion potential by explaining product benefits, addressing customer concerns, and strengthening brand credibility. Actual results depend on product quality, pricing, reviews, traffic relevance, and content effectiveness."
+                    },
+                    {
+                        "question": "Does A+ Content directly affect Amazon rankings?",
+                        "answer": "Amazon has not publicly confirmed A+ Content as a direct ranking factor. Its primary purpose is to improve the product page experience. Better engagement, conversions, and sales may support overall listing performance without guaranteeing higher rankings."
+                    },
+                    {
+                        "question": "Who is eligible for Premium A+ Content?",
+                        "answer": "Eligible brands generally need a published Brand Story across their brand-owned listings and at least five approved and published A+ Content submissions within the previous 12 months. Sellers can verify eligibility through A+ Content Manager."
+                    },
+                    {
+                        "question": "How long does A+ Content creation take?",
+                        "answer": "Production time depends on the number of ASINs, module complexity, available product assets, and required revisions. We establish an estimated delivery timeline after reviewing your project requirements. Amazon's approval time is separate from production."
+                    },
+                    {
+                        "question": "Can you redesign my existing A+ Content?",
+                        "answer": "Yes. We review your existing modules, copy, imagery, and brand presentation to identify improvement opportunities. Our team develops updated content that communicates product benefits more effectively while maintaining consistency with your brand identity."
+                    },
+                    {
+                        "question": "Do you handle A+ Content submission and approval?",
+                        "answer": "We prepare content according to Amazon's module requirements and coordinate submission support based on your agreed project scope. Amazon independently reviews submitted content and determines whether it meets its publishing guidelines."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "contact",
+            "type": "amzContact",
+            "enabled": true,
+            "data": {
+                "title": "Contact Us",
+                "description": "Tell us about your products, brand, and content requirements. Our team will help you develop the right enhanced content for your listings.",
+                "service": "Amazon A+ Content Services",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
+                    },
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
+                    },
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
+                    },
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
+                    },
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
+                    },
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
+                    }
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
+                }
+            }
+        }
+    ]
+}

@@ -62,8 +62,13 @@ class OnboardingValidationService
     {
         $type     = $field['type'] ?? 'text';
         $required = (bool) ($field['required'] ?? false);
-        $label    = $field['label'] ?? $path;
-        $rules    = $field['validation'] ?? [];
+        $label    = is_string($field['label'] ?? null) ? $field['label'] : $path;
+        $rules    = is_array($field['validation'] ?? null) ? $field['validation'] : [];
+
+        if ($value !== null && ! is_scalar($value)) {
+            $errors[$path][] = "{$label} must be a single value.";
+            return;
+        }
 
         $strValue = $value !== null ? trim((string) $value) : '';
         $isEmpty  = $strValue === '' || $value === null;
@@ -81,6 +86,10 @@ class OnboardingValidationService
             $errors[$path][] = "{$label} must be a valid email address.";
         }
 
+        if ($type === 'select' && ! in_array($strValue, $this->optionValues($field['options'] ?? []), true)) {
+            $errors[$path][] = "{$label} must be one of the available options.";
+        }
+
         if (isset($rules['min']) && mb_strlen($strValue) < (int) $rules['min']) {
             $errors[$path][] = "{$label} must be at least {$rules['min']} characters.";
         }
@@ -90,9 +99,14 @@ class OnboardingValidationService
         }
 
         if (! empty($rules['pattern'])) {
-            $pattern = '@' . str_replace('@', '\@', $rules['pattern']) . '@';
-            if (! preg_match($pattern, $strValue)) {
-                $errors[$path][] = $rules['pattern_message'] ?? "{$label} format is invalid.";
+            $source = $rules['pattern'];
+            $matched = is_string($source) && strlen($source) <= 500
+                ? @preg_match('@'.str_replace('@', '\@', $source).'@', $strValue)
+                : false;
+            if ($matched !== 1) {
+                $errors[$path][] = is_string($rules['pattern_message'] ?? null)
+                    ? $rules['pattern_message']
+                    : "{$label} format is invalid.";
             }
         }
 
@@ -101,41 +115,72 @@ class OnboardingValidationService
         }
     }
 
+    /** Support the builder's value => label map and older list-style options. */
+    private function optionValues(mixed $options): array
+    {
+        if (! is_array($options)) return [];
+
+        if (! array_is_list($options)) {
+            return array_map('strval', array_keys($options));
+        }
+
+        return array_values(array_filter(array_map(static function ($option): ?string {
+            if (is_scalar($option)) return (string) $option;
+            if (is_array($option) && is_scalar($option['value'] ?? null)) return (string) $option['value'];
+            return null;
+        }, $options), static fn (?string $value): bool => $value !== null));
+    }
+
     private function validateFileField(Request $request, array $field, string $stepId, array &$errors): void
+    {
+        $key = $field['key'];
+        $this->validateFileAtPath($request, $field, "files.{$stepId}.{$key}", "{$stepId}.{$key}", $errors);
+    }
+
+    private function validateFileAtPath(Request $request, array $field, string $filePath, string $errorPath, array &$errors): void
     {
         $key      = $field['key'];
         $required = (bool) ($field['required'] ?? false);
-        $label    = $field['label'] ?? $key;
+        $label    = is_string($field['label'] ?? null) ? $field['label'] : $key;
         $type     = $field['type'] ?? 'file';
-        $rules    = $field['validation'] ?? [];
-        $maxMb    = (float) ($rules['max_size_mb'] ?? 10);
+        $rules    = is_array($field['validation'] ?? null) ? $field['validation'] : [];
+        $maxMb    = is_numeric($rules['max_size_mb'] ?? null) ? (float) $rules['max_size_mb'] : 10;
 
         if ($type === 'file') {
-            $errPath = "{$stepId}.{$key}";
-            $file    = $request->file("files.{$stepId}.{$key}");
+            $file = $request->file($filePath);
 
             if ($required && ! $file) {
-                $errors[$errPath][] = "{$label} is required.";
+                $errors[$errorPath][] = "{$label} is required.";
                 return;
             }
 
-                if ($file && $file->isValid()) {
-                    $this->assertAcceptedMime($file, $rules, $errPath, $label, $errors);
-                    $this->assertFileSizeMb($file, $maxMb, $errPath, $label, $errors);
-                }
+            if ($file && ! ($file instanceof \Illuminate\Http\UploadedFile && $file->isValid())) {
+                $errors[$errorPath][] = "{$label} must be a valid file.";
+                return;
+            }
+
+            if ($file) {
+                $this->assertAcceptedMime($file, $rules, $errorPath, $label, $errors);
+                $this->assertFileSizeMb($file, $maxMb, $errorPath, $label, $errors);
+            }
         }
 
         if ($type === 'file_pair') {
             foreach (['front', 'back'] as $side) {
-                $errPath = "{$stepId}.{$key}.{$side}";
-                $file    = $request->file("files.{$stepId}.{$key}.{$side}");
+                $errPath = "{$errorPath}.{$side}";
+                $file    = $request->file("{$filePath}.{$side}");
 
                 if ($required && ! $file) {
                     $errors[$errPath][] = "{$label} ({$side}) is required.";
                     continue;
                 }
 
-                if ($file && $file->isValid()) {
+                if ($file && ! ($file instanceof \Illuminate\Http\UploadedFile && $file->isValid())) {
+                    $errors[$errPath][] = "{$label} ({$side}) must be a valid file.";
+                    continue;
+                }
+
+                if ($file) {
                     $this->assertAcceptedMime($file, $rules, $errPath, "{$label} ({$side})", $errors);
                     $this->assertFileSizeMb($file, $maxMb, $errPath, "{$label} ({$side})", $errors);
                 }
@@ -163,7 +208,8 @@ class OnboardingValidationService
         string $label,
         array &$errors,
     ): void {
-        $accept = collect(explode(',', (string) ($rules['accept'] ?? 'image/jpeg,image/jpg,image/png,application/pdf')))
+        $acceptSetting = $rules['accept'] ?? 'image/jpeg,image/jpg,image/png,application/pdf';
+        $accept = collect(explode(',', is_string($acceptSetting) ? $acceptSetting : 'image/jpeg,image/jpg,image/png,application/pdf'))
             ->map(fn ($mime) => trim($mime))
             ->filter()
             ->values()
@@ -184,7 +230,9 @@ class OnboardingValidationService
         $items = $request->input("submission_data.{$stepId}.{$key}", []);
 
         if (! is_array($items)) {
-            if ($minItems > 0) {
+            if ($items !== null && $items !== '' && $items !== []) {
+                $errors[$key][] = "{$field['label']} must be a list of records.";
+            } elseif ($minItems > 0) {
                 $errors[$key][] = "At least {$minItems} {$field['label']} record(s) required.";
             }
             return;
@@ -202,6 +250,7 @@ class OnboardingValidationService
 
         foreach ($items as $index => $itemData) {
             if (! is_array($itemData)) {
+                $errors["{$key}.{$index}"][] = "{$field['label']} record must contain fields.";
                 continue;
             }
             foreach ($children as $child) {
@@ -210,6 +259,13 @@ class OnboardingValidationService
                 }
                 $childType = $child['type'] ?? 'text';
                 if (in_array($childType, ['file', 'file_pair'], true)) {
+                    $this->validateFileAtPath(
+                        $request,
+                        $child,
+                        "files.{$stepId}.{$key}.{$index}.{$child['key']}",
+                        "{$key}.{$index}.{$child['key']}",
+                        $errors
+                    );
                     continue;
                 }
                 $path  = "{$key}.{$index}.{$child['key']}";
@@ -225,19 +281,25 @@ class OnboardingValidationService
             $stepId = $step['id'];
 
             foreach ($step['fields'] ?? [] as $field) {
-                if (($field['type'] ?? '') !== 'group_validation') {
+                if (($field['type'] ?? '') !== 'group_validation' || ! ($field['is_enabled'] ?? true)) {
                     continue;
                 }
 
-                $keys    = $field['keys'] ?? [];
+                $keys    = array_values(array_filter(
+                    is_array($field['keys'] ?? null) ? $field['keys'] : [],
+                    static fn ($key): bool => is_string($key) && $key !== ''
+                ));
                 $minFill = (int) ($field['min_filled'] ?? 1);
-                $message = $field['message'] ?? 'At least one field in this group is required.';
+                $message = is_string($field['message'] ?? null)
+                    ? $field['message']
+                    : 'At least one field in this group is required.';
                 $path    = "{$stepId}._group." . implode('_', $keys);
 
                 $filled = 0;
                 foreach ($keys as $k) {
                     $hasFile  = $request->hasFile("files.{$stepId}.{$k}");
-                    $hasValue = trim((string) $request->input("submission_data.{$stepId}.{$k}")) !== '';
+                    $value = $request->input("submission_data.{$stepId}.{$k}");
+                    $hasValue = is_scalar($value) && trim((string) $value) !== '';
                     if ($hasFile || $hasValue) {
                         $filled++;
                     }

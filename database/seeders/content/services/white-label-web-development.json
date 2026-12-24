@@ -38,31 +38,31 @@
             "enabled": true,
             "data": {
                 "heading": "White Label Web Development Services— Deliver Exceptional Solutions Across The Board!",
-                "description": "Offer more with our white label web development agency. Full-service white label web development built to scale your digital capabilities fast.",
+                "description": "Create, customize, and scale websites with our white label web development agency. End-to-end services from design to deployment—focus on business growth while we handle the technology.",
                 "btn": {
-                    "text": "Get Your Free Quote"
+                    "text": "Begin Your Project Now"
                 },
                 "services": [
                     {
-                        "value": "3.1x",
-                        "label": "Increase in Global Search Visibility",
-                        "average": "1.9x"
+                        "value": "3.5x",
+                        "label": "project Efficiency",
+                        "average": "1.8x"
                     },
                     {
-                        "value": "2.6x",
-                        "label": "Growth in International Traffic",
-                        "average": "1.5x"
+                        "value": "2.9x",
+                        "label": "Client Retention",
+                        "average": "1.6x"
                     },
                     {
-                        "value": "4.3x",
-                        "label": "Improvement in Global Engagement",
+                        "value": "4.2x",
+                        "label": "Delivery Speed",
                         "average": "2.1x"
                     }
                 ],
                 "form": {
                     "label": "Enter your details",
                     "placeholder": "Enter your details",
-                    "submitText": "Get Your Free Quote"
+                    "submitText": "Begin Your Project Now"
                 },
                 "testimonial": {
                     "decoration": {
@@ -94,7 +94,7 @@
                             "label": "Rated 4.9/5 stars on Clutch"
                         }
                     ],
-                    "averageLabel": "Industry average"
+                    "averageLabel": "Industry Standard"
                 }
             }
         },
@@ -107,28 +107,28 @@
                 "highlight": "500",
                 "logos": [
                     {
-                        "ImgSrc": "/images/service/ser-logo-1.svg",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/havas-logo-for-digital-marketing-services.webp",
+                        "alt": "Havas logo for digital marketing services"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-2.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/decathlon-logo-for-sports-and-retail-brand.webp",
+                        "alt": "Decathlon logo for sports and retail brand"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-3.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/ogilvy-logo-for-marketing-and-advertising.webp",
+                        "alt": "Ogilvy logo for marketing and advertising"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-4.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/mccann-logo-for-advertising-solutions.webp",
+                        "alt": "McCann logo for advertising solutions"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-5.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/citadines-logo-for-hospitality-industry.webp",
+                        "alt": "Citadines logo for hospitality industry"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-6.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/isobar-logo-for-digital-transformation.webp",
+                        "alt": "Isobar logo for digital transformation"
                     }
                 ]
             }
@@ -140,39 +140,39 @@
             "data": {
                 "MainTitle": "Drive Client Success With Leading White Label Web Development Agency",
                 "desc": "Whether you're looking to expand your services or need turnkey white label web development solutions, our custom-tailored services can help. Learn more about our tailored strategies for creating high-performing websites that meet your clients' needs and boost your agency's success below.",
-                "btnText": "SEND ME A PROPOSAL ➜",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/new_assets/images/enterprise-keywords-for-business-optimization-and-seo.webp",
+                        "title": "UI Design",
+                        "desc": "BridgeWay Digital’s white label UI design services create visually appealing, user-friendly interfaces tailored to client needs. Our expert designers enhance engagement and conversion rates, offering seamless, intuitive experiences that align with client goals, boosting their online presence and business success."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/new_assets/images/large-scale-operation-illustration-for-business-growth.webp",
+                        "title": "Website Migration",
+                        "desc": "BridgeWay Digital’s white label migration services ensure seamless transitions. We manage data transfer, SEO preservation, and functionality, minimizing downtime. Our expertise in migrating websites of all sizes guarantees smooth processes while maintaining performance and search engine rankings, ensuring client satisfaction."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/new_assets/images/strategic-planning-for-website-optimization.webp",
+                        "title": "Web Applications",
+                        "desc": "As a top white label agency, we develop secure, scalable web applications tailored to client needs. Our developers create solutions that enhance business operations, allowing your agency to meet diverse demands without added overhead, empowering your business to grow."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/new_assets/images/multi-location-strategy-illustration-for-global-expansion.webp",
+                        "title": "E-commerce Development",
+                        "desc": "BridgeWay Digital’s white label e-commerce services create custom, high-performance platforms optimized for security and user experience. We seamlessly integrate payment gateways and inventory systems, ensuring your agency delivers e-commerce solutions that exceed client expectations and drive revenue growth."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/new_assets/images/seo-training-illustration-for-digital-marketing.webp",
+                        "title": "Website Hosting",
+                        "desc": "Our white label services include full website hosting and domain management. BridgeWay Digital ensures reliable hosting, security, and domain management, allowing clients to focus on business growth while we handle the technical aspects for seamless service delivery."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/new_assets/images/schema-image-for-website-data-structure.webp",
+                        "title": "API Integration",
+                        "desc": "Our white label development services provide expert third-party API integration, connecting websites to external services like payment gateways and CRM systems. We ensure secure, efficient integrations that enhance functionality, helping your agency meet specific client needs effectively."
                     }
                 ],
+                "btnText": "SEND ME A PROPOSAL",
                 "btnHref": "/get-a-free-quote"
             }
         },
@@ -269,11 +269,11 @@
                         "alt": "Custom development"
                     },
                     "startingAt": "Starting at",
-                    "priceSuffix": "/ project",
-                    "includedTitle": "What’s Included:",
+                    "priceSuffix": "/ site",
+                    "includedTitle": "How We Determine Pricing",
                     "button": {
                         "href": "/get-a-free-quote",
-                        "text": "GET MY CUSTOM QUOTE ➜"
+                        "text": "Get My Custom Quote"
                     },
                     "background": {
                         "src": "/images/service/SerPrice-bg.webp",
@@ -302,64 +302,64 @@
                 },
                 "sliderData": [
                     {
-                        "title": "Educational Client",
+                        "title": "Retail Client",
                         "organization": "",
-                        "challenge": "Increase student interaction on an online learning platform.",
-                        "initiativeTextOne": "Development of interactive Angular JS quizzes and modules.",
-                        "initiativeTextTwo": "Enhancement of real-time chat and discussion features.",
-                        "initiativeTextThree": "Streamlining course navigation with Angular JS routing.",
-                        "percentage": "65%",
-                        "increase": "INCREASE IN STUDENT PARTICIPATION"
-                    },
-                    {
-                        "title": "SEO",
-                        "organization": "Greenleaf Landscaping",
-                        "challenge": "Increase organic search visibility and drive more qualified leads to the website.",
-                        "initiativeTextOne": "Conducted an in-depth SEO audit and implemented on-page and off-page optimization strategies.",
-                        "initiativeTextTwo": "Enhanced keyword targeting and content quality to improve search engine rankings.",
-                        "initiativeTextThree": "Developed a comprehensive backlink strategy to build domain authority.",
-                        "percentage": "90%",
-                        "increase": "Increase in organic traffic"
-                    },
-                    {
-                        "title": "Digital Marketing",
-                        "organization": "UrbanTrend Clothing",
-                        "challenge": "Boost brand awareness and drive online sales through targeted digital marketing campaigns.",
-                        "initiativeTextOne": "Created and executed multi-channel marketing campaigns across social media, email, and PPC platforms.",
-                        "initiativeTextTwo": "Developed engaging content and eye-catching ad creatives to capture audience attention.",
-                        "initiativeTextThree": "Utilized data analytics to fine-tune campaigns and maximize ROI.",
-                        "percentage": "60%",
-                        "increase": "Increase in brand engagement"
-                    },
-                    {
-                        "title": "Video Animation",
-                        "organization": "BrightMinds Learning",
-                        "challenge": "Create engaging educational content to enhance student learning and retention.",
-                        "initiativeTextOne": "Produced a series of animated educational videos with high-quality visuals and clear explanations.",
-                        "initiativeTextTwo": "Incorporated interactive elements to make learning more engaging.",
-                        "initiativeTextThree": "Ensured all videos were optimized for various devices and platforms.",
-                        "percentage": "70%",
-                        "increase": "Improved engagement"
-                    },
-                    {
-                        "title": "Amazon Marketing",
-                        "organization": "TechGiant Electronics",
-                        "challenge": "Increase product visibility and sales on the Amazon marketplace.",
-                        "initiativeTextOne": "Optimized product listings with targeted keywords and high-quality images.",
-                        "initiativeTextTwo": "Implemented advanced PPC strategies to boost product ranking and visibility.",
-                        "initiativeTextThree": "Monitored and adjusted campaigns based on performance data to maximize results.",
-                        "percentage": "45%",
-                        "increase": "Increase in sales"
-                    },
-                    {
-                        "title": "Performance Marketing",
-                        "organization": "FitPro Supplements",
-                        "challenge": "Enhance the effectiveness of marketing campaigns to achieve higher conversion rates.",
-                        "initiativeTextOne": "Developed and executed performance-driven marketing strategies with a focus on conversion optimization.",
-                        "initiativeTextTwo": "Utilized A/B testing and data analysis to refine ad creatives and targeting.",
-                        "initiativeTextThree": "Implemented advanced tracking and reporting tools to measure campaign success.",
+                        "challenge": "Create a user-friendly eCommerce platform that aligns with the client's branding and scales with their business growth.",
+                        "initiativeTextOne": "Custom theme development reflecting brand identity",
+                        "initiativeTextTwo": "Integration of a robust inventory management system",
+                        "initiativeTextThree": "Implementation of responsive design for seamless mobile shopping",
                         "percentage": "50%",
-                        "increase": "Increase in conversions"
+                        "increase": "Increase in online sales within three months"
+                    },
+                    {
+                        "title": "Education Client",
+                        "organization": "",
+                        "challenge": "Develop an online learning platform with a focus on user engagement and course completion rates.",
+                        "initiativeTextOne": "Custom LMS integration tailored to client needs",
+                        "initiativeTextTwo": "Enhanced user experience with intuitive navigation",
+                        "initiativeTextThree": "Integration of progress tracking and reporting tools",
+                        "percentage": "65%",
+                        "increase": "Increase in course completion rates"
+                    },
+                    {
+                        "title": "Healthcare Client",
+                        "organization": "",
+                        "challenge": "Design a secure and compliant website for patient information management and appointment scheduling.",
+                        "initiativeTextOne": "HIPAA-compliant secure database integration",
+                        "initiativeTextTwo": "User-friendly appointment booking system",
+                        "initiativeTextThree": "Custom patient portal for easy access to health records",
+                        "percentage": "40%",
+                        "increase": "Reduction in appointment scheduling time"
+                    },
+                    {
+                        "title": "Real Estate Client",
+                        "organization": "",
+                        "challenge": "Build a dynamic website to showcase property listings with advanced search and filter capabilities.",
+                        "initiativeTextOne": "Development of a custom property listing engine",
+                        "initiativeTextTwo": "Integration of real-time data for property availability",
+                        "initiativeTextThree": "Enhanced SEO for better visibility in local searches",
+                        "percentage": "75%",
+                        "increase": "Increase in lead generation from the website"
+                    },
+                    {
+                        "title": "Financial Services Client",
+                        "organization": "",
+                        "challenge": "Develop a secure, client-facing portal for financial services with integrated tools for tracking investments.",
+                        "initiativeTextOne": "Custom dashboard creation for real-time financial tracking",
+                        "initiativeTextTwo": "Integration of secure payment gateways",
+                        "initiativeTextThree": "Implementation of automated client reporting tools",
+                        "percentage": "60%",
+                        "increase": "Increase in client satisfaction and retention"
+                    },
+                    {
+                        "title": "Hospitality Client",
+                        "organization": "",
+                        "challenge": "Create a visually appealing website to drive bookings for a boutique hotel, with integrated reservation systems.",
+                        "initiativeTextOne": "Development of a custom booking engine",
+                        "initiativeTextTwo": "Responsive, mobile-friendly design",
+                        "initiativeTextThree": "Integration of customer review and testimonial features",
+                        "percentage": "80%",
+                        "increase": "Increase in direct bookings through the website"
                     }
                 ]
             }
@@ -369,7 +369,7 @@
             "type": "featureComparison",
             "enabled": true,
             "data": {
-                "heading": "Expert Technical SEO Services for Solid Digital Growth",
+                "heading": "Best in Class White Label Web Development Agency",
                 "comparisonTableData": {
                     "headings": {
                         "left": "WITH BRIDGEWAY DIGITAL",
@@ -377,44 +377,44 @@
                     },
                     "rows": [
                         {
-                            "left": "Hreflang implementation to target multiple languages and regions",
-                            "right": "Incorrect hreflang tags leading to content mismatch in different regions"
+                            "left": "Whitelabeled websites that perfectly align with your agency’s branding",
+                            "right": "Inconsistent branding and templates that don’t fit your agency’s style"
                         },
                         {
-                            "left": "International link building for authoritative global backlinks",
-                            "right": "Lack of quality backlinks impacting global search engine rankings"
+                            "left": "Complete client anonymity, ensuring your brand remains front and center",
+                            "right": "Risk of exposing third-party developers to your clients"
                         },
                         {
-                            "left": "Geo-targeting strategies to optimize content for specific countries",
-                            "right": "Poor geo-targeting resulting in irrelevant content for users"
+                            "left": "Scalable website solutions that grow with your client’s needs",
+                            "right": "Limited scalability, restricting client growth opportunities"
                         },
                         {
-                            "left": "Optimized global website structure for seamless user experience",
-                            "right": "Disorganized site structure confusing users across different regions"
+                            "left": "Seamless project handoff with full documentation and support",
+                            "right": "PConfusing handoff processes leading to client dissatisfaction"
                         },
                         {
-                            "left": "Regular updates to adapt to changing international SEO trends",
-                            "right": "Falling behind competitors due to outdated international SEO strategies"
+                            "left": "Ongoing updates and maintenance under your agency’s brand",
+                            "right": "Limited post-launch support, risking client retention"
                         }
                     ]
                 },
                 "rightData": {
-                    "comment": "Our website was struggling with slow load times and poor search rankings until BridgeWay Digital stepped in. They optimized our site's technical structure, implemented HTTPS, and improved our mobile responsiveness. The results were immediate and impressive.",
-                    "customerName": "Alex P, Sr Executive",
+                    "comment": "\"We needed a scalable white label solution to expand our service offerings, and BridgeWay Digital exceeded our expectations. Their development team provided a customized solution that enhanced our ability to serve clients effectively.\"",
+                    "customerName": "",
                     "achivements": [
                         {
-                            "value": "80%",
-                            "detail": "of clients saw increased international traffic with our SEO, outpacing competitors' 25% growth."
+                            "value": "89%",
+                            "detail": "of agencies working with BridgeWay Digital have reported improved project efficiency."
                         },
                         {
-                            "value": "85%",
-                            "detail": "Clients reported better global engagement from localized content and geo-targeted strategies."
+                            "value": "75%",
+                            "detail": "of our partners noted faster turnaround times and reduced development costs by utilizing our white label services."
                         }
                     ]
                 },
                 "icon": {
-                    "src": "/images/service/Sub_Service-1.svg",
-                    "alt": "Code"
+                    "src": "/new_assets/images/open-close-body-image-for-flexible-business-solutions.webp",
+                    "alt": ""
                 }
             }
         },
@@ -427,49 +427,49 @@
                 "desc": "Deliver exceptional, custom websites under your brand while leveraging our expertise and seamless support.",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/new_assets/images/client-satisfaction-badge-for-positive-client-feedback.webp",
+                        "title": "Client Retention",
+                        "desc": "BridgeWay Digital’s white label solutions prioritize client satisfaction through quality and reliability. We integrate seamlessly with your brand, helping you foster lasting client relationships built on trust, ensuring repeat business and long-term success in a competitive market."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/new_assets/images/proven-expertise-illustration-for-business-credibility.webp",
+                        "title": "Industry Experience",
+                        "desc": "With years of experience across diverse industries, BridgeWay Digital delivers white label solutions tailored to varied client needs. Our expertise ensures high-quality, customized solutions under your brand, enhancing your service offerings and boosting client satisfaction and loyalty."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/new_assets/images/measurable-results-illustration-for-business-strategies.webp",
+                        "title": "Results Focus",
+                        "desc": "BridgeWay Digital’s white label services are driven by results. We design websites that enhance user experience, improve performance, and promote business growth, allowing you to offer effective, results-driven solutions that align with your clients' objectives and deliver tangible value."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/new_assets/images/brand-awareness-strategies-for-digital-success.webp",
+                        "title": "Technology Integration",
+                        "desc": "We stay ahead of trends, incorporating the latest technologies into our white label development services. BridgeWay Digital ensures that your clients’ websites are modern, secure, and fully optimized, giving your agency a competitive edge in the rapidly evolving digital market."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/new_assets/images/tailored-strategies-image-for-business-solutions.webp",
+                        "title": "Scalable Growth",
+                        "desc": "BridgeWay Digital’s white label solutions are designed to grow with your clients' needs. We provide scalable, adaptable website solutions that evolve as businesses expand, ensuring your clients have the tools necessary for continued success in a dynamic digital environment."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/new_assets/images/continue-to-optimize-button-for-improved-user-experience.webp",
+                        "title": "Project Management",
+                        "desc": "BridgeWay Digital offers efficient project management for seamless development. Our dedicated managers keep you informed at every stage, ensuring projects are delivered on time and meet client expectations, allowing you to focus on growing your business without unnecessary stress."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/new_assets/images/comprehensive-services-offered-for-client-business-solutions.webp",
+                        "title": "Transparent Communication",
+                        "desc": "We prioritize clear communication throughout every project. BridgeWay Digital’s white label services include regular updates and detailed reports, ensuring you stay informed and can manage client relationships confidently with full transparency and open dialogue throughout the development process."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/new_assets/images/dedicated-support-icon-for-client-assistance-services.webp",
+                        "title": "Post-Launch Support",
+                        "desc": "BridgeWay Digital offers comprehensive post-launch support to keep your clients’ websites performing optimally. Our white label services include updates, security monitoring, and maintenance, providing continuous value and ensuring peace of mind for both you and your clients."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/new_assets/images/long-term-commitment-illustration-for-business-relationships.webp",
+                        "title": "Success Partnership",
+                        "desc": "At BridgeWay Digital, your success is our priority. Our white label services act as an extension of your business, delivering high-quality solutions that enhance your brand's reputation, helping you achieve long-term client satisfaction, growth, and market leadership."
                     }
                 ]
             }
@@ -481,49 +481,46 @@
             "data": {
                 "tabs": [
                     {
-                        "id": "TechWave",
-                        "label": "TechWave Solutions"
+                        "id": "client-1",
+                        "label": "Urban Media Agency"
                     },
                     {
-                        "id": "GreenLine",
-                        "label": "GreenLine Innovations"
+                        "id": "client-2",
+                        "label": "Blue Horizon Consulting"
                     },
                     {
-                        "id": "Pioneer",
-                        "label": "Pioneer Tech Labs"
+                        "id": "client-3",
+                        "label": "Pinnacle Marketing Group"
                     },
                     {
-                        "id": "Quantum",
-                        "label": "Quantum IT Solutions"
+                        "id": "client-4",
+                        "label": "Bright Ideas Consulting"
                     }
                 ],
                 "tabContent": {
-                    "TechWave": {
-                        "title": "When TechWave Solutions needed to enhance their platform, they turned to BridgeWay Digital. Discover how our collaboration doubled their user engagement.",
-                        "para": "Our Angular JS implementation with BridgeWay Digital significantly enhanced our platform's performance. The user engagement has doubled within six months, thanks to their expertise.",
+                    "client-1": {
+                        "title": "Urban Media Agency sought to improve their web services without increasing overhead. Discover how BridgeWay Digital’s white label solutions helped them deliver quality websites under their brand.",
+                        "para": "BridgeWay Digital’s solutions have enabled us to offer web services efficiently. We’ve noticed a steady increase in client satisfaction since partnering with them.",
                         "asideValue": "2X",
-                        "asideText": "Increase in User Engagement"
+                        "asideText": "Increase in Client Satisfaction"
                     },
-                    "GreenLine": {
-                        "bg": "/images/home/success-graph-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 30% within 6 months.",
-                        "asideValue": "+30%",
-                        "asideText": "Revenue Growth"
+                    "client-2": {
+                        "title": "Blue Horizon Consulting aimed to add web development to their offerings. Learn how BridgeWay Digital’s white label services allowed them to expand their services smoothly.",
+                        "para": "BridgeWay Digital’s white label service has made it easy for us to integrate web development into our offerings, improving our overall service portfolio.",
+                        "asideValue": "1.5x",
+                        "asideText": "Growth in Service Offerings"
                     },
-                    "Pioneer": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                    "client-3": {
+                        "title": "Pinnacle Marketing Group wanted to diversify their service offerings. See how BridgeWay Digital’s white label development enabled them to broaden their capabilities.",
+                        "para": "With BridgeWay Digital’s support, we’ve been able to offer new web services to our clients, increasing our service range without adding in-house resources.",
+                        "asideValue": "2X",
+                        "asideText": "Expansion in Service Portfolio"
                     },
-                    "Quantum": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                    "client-4": {
+                        "title": "Bright Ideas Consulting needed reliable web development to scale their business. Discover how BridgeWay Digital’s white label services supported their growth.",
+                        "para": "BridgeWay Digital’s services have provided us with the ability to scale our web offerings efficiently, enhancing our service delivery to clients.",
+                        "asideValue": "3X",
+                        "asideText": "Improvement in Service Scalability"
                     }
                 },
                 "heading": {
@@ -549,90 +546,26 @@
             "type": "goals",
             "enabled": true,
             "data": {
-                "MainTitle": "Yes. We cover your Angular JS development needs.",
-                "desc": "Our expert team of Angular JS developers have every possible contingency covered for you!",
+                "MainTitle": "Yes, Our White Label Web Development Includes All.",
+                "desc": "Our expert white label web developers ensure we’ve got every facet of your project covered!",
                 "cards": [
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization",
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization"
+                    "Custom Development",
+                    "Responsive Design",
+                    "CMS Integration",
+                    "E-commerce Solutions",
+                    "API Integration",
+                    "SEO Optimization",
+                    "Performance Optimization"
                 ],
                 "bottomCards": [
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization",
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization"
-                ],
-                "heading": "Yes, Our White Label Web Development Includes All.",
-                "description": "Our expert white label web developers ensure we’ve got every facet of your project covered!",
-                "goalsList": [
-                    {
-                        "text": "Custom Development"
-                    },
-                    {
-                        "text": "Responsive Design"
-                    },
-                    {
-                        "text": "CMS Integration"
-                    },
-                    {
-                        "text": "E-commerce Solutions"
-                    },
-                    {
-                        "text": "API Integration"
-                    },
-                    {
-                        "text": "SEO Optimization"
-                    },
-                    {
-                        "text": "Performance Optimization"
-                    },
-                    {
-                        "text": "Security Implementation"
-                    },
-                    {
-                        "text": "Maintenance and Support"
-                    },
-                    {
-                        "text": "Cross-Platform Compatibility"
-                    },
-                    {
-                        "text": "UX/UI Design"
-                    },
-                    {
-                        "text": "Third-Party Integrations"
-                    },
-                    {
-                        "text": "Scalability"
-                    },
-                    {
-                        "text": "Testing and Debugging"
-                    },
-                    {
-                        "text": "Project Management"
-                    }
+                    "Security Implementation",
+                    "Maintenance and Support",
+                    "Cross-Platform Compatibility",
+                    "UX/UI Design",
+                    "Third-Party Integrations",
+                    "Scalability",
+                    "Testing and Debugging",
+                    "Project Management"
                 ]
             }
         },
@@ -641,71 +574,39 @@
             "type": "whyTrust",
             "enabled": true,
             "data": {
-                "tag": "Why Companies Trust",
-                "heading": "Why Companies Trust BridgeWay Digital for White Label Website Development",
+                "tag": "Why Companies",
+                "heading": "Trust BridgeWay Digital for White Label Website Development",
                 "description": "BridgeWay Digital focuses on a client-first approach in website development, ensuring that your brand remains at the forefront. We go beyond expectations to integrate the latest technologies and streamlined processes, making us your reliable partner in delivering exceptional websites under your brand.",
                 "cardContent": [
                     {
-                        "imgSrc": "/images/service/WhyTrust-icon.svg",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-2.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-3.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-4.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-5.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-6.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    }
-                ],
-                "cards": [
-                    {
-                        "icon": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
+                        "imgSrc": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
                         "title": "Brand-Centric Solutions",
-                        "description": "Your brand’s identity is preserved in every project. Our white label web development services are designed to keep your brand in the spotlight while delivering top-tier websites that meet your clients’ unique needs."
+                        "desc": "Your brand’s identity is preserved in every project. Our white label web development services are designed to keep your brand in the spotlight while delivering top-tier websites that meet your clients’ unique needs."
                     },
                     {
-                        "icon": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
+                        "imgSrc": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
                         "title": "Scalable Development",
-                        "description": "Whether your needs are simple or complex, our scalable solutions grow with your business. We provide flexible options that allow you to expand your service offerings without the need for additional in-house resources."
+                        "desc": "Whether your needs are simple or complex, our scalable solutions grow with your business. We provide flexible options that allow you to expand your service offerings without the need for additional in-house resources."
                     },
                     {
-                        "icon": "/new_assets/images/vector-data-illustration-for-analytics.webp",
+                        "imgSrc": "/new_assets/images/vector-data-illustration-for-analytics.webp",
                         "title": "Custom Design Expertise",
-                        "description": "Our team of white label developers and designers work closely with you to create custom website designs that align with your brand’s vision. We ensure each website not only looks stunning but also delivers optimal performance."
+                        "desc": "Our team of white label developers and designers work closely with you to create custom website designs that align with your brand’s vision. We ensure each website not only looks stunning but also delivers optimal performance."
                     },
                     {
-                        "icon": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
+                        "imgSrc": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
                         "title": "Data-Driven Approach",
-                        "description": "We utilize data-driven strategies to enhance the performance of each website we develop. By analyzing user behavior and trends, we optimize designs and functionalities to ensure maximum user engagement and satisfaction."
+                        "desc": "We utilize data-driven strategies to enhance the performance of each website we develop. By analyzing user behavior and trends, we optimize designs and functionalities to ensure maximum user engagement and satisfaction."
                     },
                     {
-                        "icon": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
+                        "imgSrc": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
                         "title": "Seamless Integration",
-                        "description": "Our white label development services are built to integrate smoothly with your existing offerings. We work in the background, allowing you to deliver a complete solution to your clients without disruption."
+                        "desc": "Our white label development services are built to integrate smoothly with your existing offerings. We work in the background, allowing you to deliver a complete solution to your clients without disruption."
                     },
                     {
-                        "icon": "/new_assets/images/vector-shield-illustration-for-security.webp",
+                        "imgSrc": "/new_assets/images/vector-shield-illustration-for-security.webp",
                         "title": "Ongoing Support and Maintenance",
-                        "description": "BridgeWay Digital doesn’t just deliver a website and walk away. We provide continuous support and maintenance, ensuring that the websites we develop for you remain up-to-date and perform at their best over time."
+                        "desc": "BridgeWay Digital doesn’t just deliver a website and walk away. We provide continuous support and maintenance, ensuring that the websites we develop for you remain up-to-date and perform at their best over time."
                     }
                 ]
             }
@@ -715,38 +616,20 @@
             "type": "realWorldTicker",
             "enabled": true,
             "data": {
-                "title": "Real World Success With Angular JS Development",
+                "title": "Award-winning White Label Web Development Services Trusted By Agencies Worldwide",
                 "items": [
                     {
-                        "count": "500+",
-                        "title": "Websites Developed",
-                        "description": "Enhancing businesses with Angular JS expertise."
-                    },
-                    {
-                        "count": "98%",
-                        "title": "Client Satisfaction",
-                        "description": "Delivering reliable and scalable Angular solutions."
-                    },
-                    {
-                        "count": "15+",
-                        "title": "Years Experience",
-                        "description": "Building enterprise-grade web applications."
-                    }
-                ],
-                "heading": "Award-winning White Label Web Development Services Trusted By Agencies Worldwide",
-                "tickerData": [
-                    {
-                        "value": "1k+",
+                        "count": "1k+",
                         "title": "Websites successfully",
                         "description": "developed and launched for partner agencies."
                     },
                     {
-                        "value": "12",
+                        "count": "12",
                         "title": "recognitions for",
                         "description": "our excellence in white label solutions."
                     },
                     {
-                        "value": "95%",
+                        "count": "95%",
                         "title": "Client retention rate,",
                         "description": "reflecting our commitment to quality and service."
                     }
@@ -758,9 +641,10 @@
             "type": "serTable",
             "enabled": true,
             "data": {
-                "heading": "Website Development Services Deliverables",
-                "description": "An in-depth overview of the deliverables for each web development service offered by BridgeWay Digital.",
+                "heading": "White Label Website Service Deliverables",
+                "description": "Here's all that we offer within our white label web development services across all packages",
                 "tableData": {
+                    "title": "Features",
                     "columns": [
                         "Basic Package",
                         "Advanced Package",
@@ -768,15 +652,7 @@
                     ],
                     "features": [
                         {
-                            "title": "Products",
-                            "values": [
-                                "text:Up to 5",
-                                "text:Up to 10",
-                                "text:Up to 15"
-                            ]
-                        },
-                        {
-                            "title": "Keyword Research",
+                            "title": "Custom Website Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -784,7 +660,7 @@
                             ]
                         },
                         {
-                            "title": "Campaign Setup",
+                            "title": "Responsive Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -792,7 +668,7 @@
                             ]
                         },
                         {
-                            "title": "Ad Copywriting",
+                            "title": "SEO-Friendly Development",
                             "values": [
                                 "tick",
                                 "tick",
@@ -800,7 +676,7 @@
                             ]
                         },
                         {
-                            "title": "Bid Management",
+                            "title": "CMS Integration",
                             "values": [
                                 "tick",
                                 "tick",
@@ -808,7 +684,39 @@
                             ]
                         },
                         {
-                            "title": "Negative Keyword Optimization",
+                            "title": "E-commerce Functionality",
+                            "values": [
+                                "dash",
+                                "tick",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "API Integration",
+                            "values": [
+                                "dash",
+                                "tick",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Custom Plugin Development",
+                            "values": [
+                                "dash",
+                                "tick",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Performance Optimization",
+                            "values": [
+                                "dash",
+                                "tick",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Website Analytics Setup",
                             "values": [
                                 "tick",
                                 "tick",
@@ -816,116 +724,62 @@
                             ]
                         },
                         {
-                            "title": "Ad Extensions",
+                            "title": "Multi-language Support",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "A/B Testing",
+                            "title": "24/7 Technical Support",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Campaign Monitoring",
+                            "title": "Advanced Security Features",
                             "values": [
-                                "tick",
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Budget Management",
+                            "title": "Ongoing Maintenance & Updates",
+                            "values": [
+                                "dash",
+                                "dash",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Dedicated Project Manager",
+                            "values": [
+                                "dash",
+                                "dash",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "White Label Branding",
                             "values": [
                                 "tick",
                                 "tick",
                                 "tick"
                             ]
-                        },
-                        {
-                            "title": "Search Term Analysis",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Competitor Analysis",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Conversion Tracking",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Geotargeting",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Performance Reporting",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Continuous Optimization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Progressive Monthly Management Fee",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        }
-                    ],
-                    "title": "Features"
-                },
-                "staticRowData": {
-                    "title": "Connect With An Website Development Expert",
-                    "phone": {
-                        "text": "{{contact.phone.display}}",
-                        "link": "{{contact.phone.href}}"
-                    },
-                    "values": [
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
                         }
                     ]
+                },
+                "staticRowData": {
+                    "title": "",
+                    "phone": {
+                        "text": "",
+                        "link": ""
+                    },
+                    "values": []
                 },
                 "scrollHint": "👉 Swipe to view more"
             }
@@ -935,10 +789,10 @@
             "type": "serCta",
             "enabled": true,
             "data": {
-                "title": "Bridgeway Digital has earned hundreds of reviews praising our efficiency, expertise, and client-focused approach.",
+                "title": "BridgeWay Digital has hundreds of testimonials praising our commitment, collaboration, and results.",
                 "button": {
-                    "href": "#",
-                    "text": "Client Testimonials ➜"
+                    "href": "#why-business",
+                    "text": "CLIENT TESTIMONIALS ➜"
                 },
                 "image": {
                     "src": "/images/service/ser-cta-img.webp",
@@ -954,8 +808,8 @@
                         "height": 18,
                         "alt": "star"
                     },
-                    "value": "4.9/5",
-                    "detail": "BASED ON OVER 500 THIRD-PARTY REVIEWS"
+                    "value": "4.8/5",
+                    "detail": "BASED ON OVER 350 INDEPENDENT CLIENT REVIEWS"
                 }
             }
         },
@@ -1057,13 +911,13 @@
                 "title": "Start Growing Your Client Portfolio Today with BridgeWay Digital!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/contact-us"
+                    "href": "/get-a-free-quote"
                 },
-                "description": "BridgeWay Digital offers tailored Angular JS web development services that deliver high performance and superior user experiences.",
-                "highlightText": "Start your project with us today!",
+                "description": "Launch expertly developed websites branded as your own, and elevate your service",
+                "highlightText": "",
                 "image": {
                     "src": "/images/service/SerCtaTwo-img.webp",
-                    "alt": "Angular JS Development",
+                    "alt": "",
                     "width": 600,
                     "height": 280
                 }
@@ -1074,81 +928,64 @@
             "type": "developmentCost",
             "enabled": true,
             "data": {
-                "MainTitle": "How Much Does Angular JS Website Development Cost?",
-                "desc": "The cost of Angular JS website development can vary significantly depending on the scope and complexity of the project. Prices typically start at around $3,500 for basic applications and can go up to $60,000 for more advanced, feature-rich solutions. Each project is tailored to meet specific needs and budget requirements.",
+                "MainTitle": "How Much Do White Label Web Development Services Cost?",
+                "desc": "The cost of white label web development services can vary significantly depending on the project's scope and complexity. Prices generally start at around $2,000 for basic development needs and can go up to $30,000 or more for comprehensive, customized solutions. Choosing the right white label web development agency is essential to ensure your project aligns with your budget and business goals.",
                 "tabs": [
                     {
-                        "label": "01   Project Complexity"
+                        "label": "01 Project Complexity"
                     },
                     {
-                        "label": "02   Custom Features"
+                        "label": "02 Customized Features"
                     },
                     {
-                        "label": "03   Third-Party Integrations"
+                        "label": "03 Third-Party Integrations"
                     },
                     {
-                        "label": "04   Design Requirements"
+                        "label": "04 Design Requirements"
                     },
                     {
-                        "label": "05   Cross-Platform Support"
+                        "label": "05 Cross-Platform Support"
                     },
                     {
-                        "label": "06   Team Expertise"
+                        "label": "06 Agency Expertise"
                     }
                 ],
                 "tabContent": [
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/optimized-listing-content-for-better-product-visibility-online.webp",
                         "title": "Project Complexity",
-                        "para": "The overall complexity of your Angular JS project..."
+                        "para": "The overall complexity of your white label web development project significantly impacts the cost. For basic projects with standard functionalities, the cost might range from $2,000 to $5,000. However, as the complexity increases with custom integrations and advanced features, the cost can escalate, contributing significantly to the overall project budget. Working with a reputable white label web agency can help manage these complexities efficiently."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
-                        "title": "Custom Features",
-                        "para": "Features like user login, admin panel, etc., increase cost..."
+                        "ImgSrc": "/website/images/cost-effective-ppc-campaign-strategy-visual.webp",
+                        "title": "Customized Features",
+                        "para": "Customized features are a major cost factor in white label web development. At a basic level, implementing standard functionalities might add around $4,000 to $8,000 to the project. However, more sophisticated customizations, such as unique user interfaces or specialized e-commerce functionalities, require additional development time and expertise, potentially increasing the overall project cost significantly. A specialized white label web developer can provide detailed estimates based on specific needs."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
                         "title": "Third-Party Integrations",
-                        "para": "APIs, payment gateways, and CRMs add to the budget..."
+                        "para": "The cost of integrating third-party services can vary widely in white label web development. Basic integrations, using pre-built solutions, typically cost between $1,500 and $4,000. However, if the project requires more complex integrations, like custom API development or extensive synchronization with external systems, these can add up to $10,000 or more per integration, significantly raising the total project cost. Partnering with a skilled white label web development agency can streamline these integrations effectively."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
                         "title": "Design Requirements",
-                        "para": "Unique UI/UX needs impact both cost and timeline..."
+                        "para": "Design requirements also play a crucial role in determining the cost of white label web development services. Basic design elements with simple layouts might add around $2,500 to $7,500. In contrast, more customized designs that include advanced UI/UX considerations and responsive frameworks require more time and expertise, which can significantly increase the total project cost. A professional white label web agency will ensure the design meets your branding and functional needs."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
                         "title": "Cross-Platform Support",
-                        "para": "Supporting mobile, tablet, and desktop adds effort..."
+                        "para": "Supporting multiple platforms can impact development costs in white label web development. Basic web support for a single platform might add another $1,500 to $4,000. However, ensuring compatibility across various devices and browsers, optimizing performance, involves additional testing and adjustments, thereby increasing the total cost. A white label web developer with extensive experience can help manage these challenges."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
-                        "title": "Team Expertise",
-                        "para": "Experienced teams may cost more but deliver better quality..."
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
+                        "title": "Agency Expertise",
+                        "para": "The expertise of the white label web development agency can significantly affect the overall project cost. Hiring an agency with basic capabilities might cost around $50 to $100 per hour. However, if the project demands senior developers with specialized skills, this can lead to higher costs, increasing the overall project budget. Collaborating with a reputable white label web development agency ensures that you have access to skilled professionals who can deliver high-quality results."
                     }
                 ],
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET YOUR FREE AUDIT →"
-                },
-                "points": [
-                    {
-                        "number": "01",
-                        "title": "Project Complexity",
-                        "description": "The overall complexity of your white label web development project significantly impacts the cost. For basic projects with standard functionalities, the cost might range from $2,000 to $5,000. However, as the complexity increases with custom integrations and advanced features, the cost can escalate, contributing significantly to the overall project budget. Working with a reputable white label web agency can help manage these complexities efficiently."
-                    },
-                    {
-                        "number": "02",
-                        "title": "Customized Features",
-                        "description": "Customized features are a major cost factor in white label web development. At a basic level, implementing standard functionalities might add around $4,000 to $8,000 to the project. However, more sophisticated customizations, such as unique user interfaces or specialized e-commerce functionalities, require additional development time and expertise, potentially increasing the overall project cost significantly. A specialized white label web developer can provide detailed estimates based on specific needs."
-                    },
-                    {
-                        "number": "03",
-                        "title": "Third-Party Integrations",
-                        "description": "The cost of integrating third-party services can vary widely in white label web development. Basic integrations, using pre-built solutions, typically cost between $1,500 and $4,000. However, if the project requires more complex integrations, like custom API development or extensive synchronization with external systems, these can add up to $10,000 or more per integration, significantly raising the total project cost. Partnering with a skilled white label web development agency can streamline these integrations effectively."
-                    }
-                ]
+                    "text": "GET YOUR FREE AUDIT"
+                }
             }
         },
         {
@@ -1181,7 +1018,7 @@
                         "betweenText": " or email us at ",
                         "email": "{{contact.email}}",
                         "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWayDigital advantage today!"
+                        "afterText": " to unlock the BridgeWay Digital advantage in White Label Web Development today!"
                     }
                 ],
                 "toc": {
@@ -1189,38 +1026,42 @@
                     "arrowIcon": "/images/service/black-arrow.svg",
                     "links": [
                         {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
+                            "text": "Types of White Label Development Services",
+                            "href": "#sub-service"
                         },
                         {
-                            "text": "Types of Amazon Marketing Services",
-                            "href": "#ppc-accordion"
+                            "text": "White Label Development Pricing",
+                            "href": "#pricing"
                         },
                         {
-                            "text": "Amazon Marketing Challenges Abridged!",
-                            "href": "#sert-card"
+                            "text": "Team and Case Studies",
+                            "href": "#expert-team"
                         },
                         {
-                            "text": "Can Your Amazon Store Perform Better?",
-                            "href": "#perform-card"
+                            "text": "Best In Class White Label Development",
+                            "href": "#feature-comparison"
                         },
                         {
-                            "text": "Amazon Marketing Pricing",
-                            "href": "#packages"
+                            "text": "White Label Development Features",
+                            "href": "#goals"
                         },
                         {
-                            "text": "Amazon Marketing Services Comparison",
-                            "href": "#benifits"
+                            "text": "White Label Development Testimonials",
+                            "href": "#why-business"
                         },
                         {
-                            "text": "Amazon Marketing Services Packages & Deliverables",
+                            "text": "White Label Development Deliverables",
                             "href": "#ser-table"
                         },
                         {
-                            "text": "Amazon Marketing FAQs",
-                            "href": "#faq"
+                            "text": "White Label Development FAQs",
+                            "href": "#ser-faq"
                         }
-                    ]
+                    ],
+                    "button": {
+                        "text": "LEARN MORE",
+                        "href": "/get-a-free-quote"
+                    }
                 }
             }
         },
@@ -1232,7 +1073,7 @@
                 "title": "Start Elevating Your Agency’s Services with BridgeWay Digital!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/get-a-free-quote-now"
+                    "href": "/get-a-free-quote"
                 },
                 "image": {
                     "src": "/images/service/cta-three-img.webp",
@@ -1241,7 +1082,7 @@
                     "alt": "Dynamic Web"
                 },
                 "stats": {
-                    "value": "105%",
+                    "value": "+131%",
                     "label": "LEAD INCREASE"
                 }
             }
@@ -1253,16 +1094,16 @@
             "data": {
                 "uploadLabel": "Upload Reference/Sample (can send later as well)",
                 "uploadAccessibleLabel": "Upload reference or sample file",
-                "heading": "Get White Label Web Solutions in the shortest possible time across the globe!",
-                "eyebrow": "Engage with us on your terms.",
+                "heading": "Get Custom White Label Websites Delivered in Record Time, Globally!",
+                "eyebrow": "Work with Us on Your Own Terms",
                 "steps": [
-                    "Fill in our quick form",
-                    "Our consultant will contact you to discuss your needs",
-                    "Receive your website delivered securely before the deadline"
+                    "Complete our simple form.",
+                    "Our project manager will reach out for further details.",
+                    "Receive your custom website via a secure link before the deadline."
                 ],
-                "formTitle": "Book a Consultation",
-                "formNotice": "No Payment or Credit Card Required. Initially",
-                "formDescription": "Complete the form below and we'll contact you with further instructions and details about your project.",
+                "formTitle": "Schedule a Consultation",
+                "formNotice": "No Payment or Credit Card Required. Initially.",
+                "formDescription": "Complete the form below and we’ll contact you with further instructions and details about your project.",
                 "fields": {
                     "name": {
                         "label": "Name",

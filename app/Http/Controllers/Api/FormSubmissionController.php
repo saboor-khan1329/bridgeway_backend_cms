@@ -74,7 +74,7 @@ class FormSubmissionController extends Controller
             'subject' => $form['subject'] ?? 'Website enquiry',
             'source_url' => $this->sourceUrl($request),
             'details' => $this->extraDetails($payload, $form),
-            'ip' => $request->header('CF-Connecting-IP') ?: $request->ip(),
+            'ip' => $request->ip(),
             'user_agent' => substr((string) $request->userAgent(), 0, 500),
             'spam_score' => $assessment['score'],
             'spam_reasons' => $assessment['reasons'],

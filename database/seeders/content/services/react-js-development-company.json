@@ -38,31 +38,31 @@
             "enabled": true,
             "data": {
                 "heading": "React JS Web Development Services— Transform With The Leading React JS Web Development Company",
-                "description": "BridgeWayDigital provides expert React JS development services. Hire a reliable React JS company for dynamic, scalable, and high-performance web solutions.",
+                "description": "Unleash the potential of React JS to build dynamic, lightning-fast websites. Experience seamless integration, and custom components - All tailored to your project’s specifications",
                 "btn": {
-                    "text": "Get Your Free Quote"
+                    "text": "Begin Your Project Now"
                 },
                 "services": [
                     {
-                        "value": "3.1x",
-                        "label": "Increase in Global Search Visibility",
-                        "average": "1.9x"
-                    },
-                    {
-                        "value": "2.6x",
-                        "label": "Growth in International Traffic",
+                        "value": "2.7x",
+                        "label": "RETURN ON INVESTMENT",
                         "average": "1.5x"
                     },
                     {
-                        "value": "4.3x",
-                        "label": "Improvement in Global Engagement",
-                        "average": "2.1x"
+                        "value": "3.1x",
+                        "label": "MARKET SHARE EXPANSION",
+                        "average": "1.3x"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "REVENUE GROWTH RATE",
+                        "average": "1.7x"
                     }
                 ],
                 "form": {
                     "label": "Enter your details",
                     "placeholder": "Enter your details",
-                    "submitText": "Get Your Free Quote"
+                    "submitText": "Begin Your Project Now"
                 },
                 "testimonial": {
                     "decoration": {
@@ -107,28 +107,28 @@
                 "highlight": "500",
                 "logos": [
                     {
-                        "ImgSrc": "/images/service/ser-logo-1.svg",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/havas-logo-for-digital-marketing-services.webp",
+                        "alt": "Havas logo for digital marketing services"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-2.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/decathlon-logo-for-sports-and-retail-brand.webp",
+                        "alt": "Decathlon logo for sports and retail brand"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-3.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/ogilvy-logo-for-marketing-and-advertising.webp",
+                        "alt": "Ogilvy logo for marketing and advertising"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-4.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/mccann-logo-for-advertising-solutions.webp",
+                        "alt": "McCann logo for advertising solutions"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-5.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/citadines-logo-for-hospitality-industry.webp",
+                        "alt": "Citadines logo for hospitality industry"
                     },
                     {
-                        "ImgSrc": "/images/service/ser-logo-6.webp",
-                        "alt": "Client logo"
+                        "ImgSrc": "/new_assets/images/isobar-logo-for-digital-transformation.webp",
+                        "alt": "Isobar logo for digital transformation"
                     }
                 ]
             }
@@ -140,39 +140,39 @@
             "data": {
                 "MainTitle": "Maximize Digital Impact with React JS Website Development Services",
                 "desc": "Whether you're building a new website or enhancing an existing one, as the leading React JS web development company, we can help. Learn more about our tailored plans for creating dynamic user experiences and turning them into measurable business success with our top React JS development team below.",
-                "btnText": "SEND ME A PROPOSAL ➜",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/website/images/l-custom-icon-for-customized-business-solutions.webp",
+                        "title": "Custom Development",
+                        "desc": "We specialize in custom React JS app development tailored to your business. Our team builds scalable, responsive applications using React’s component-based architecture, ensuring high performance and seamless user experiences across all platforms, driving your business forward."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/website/images/l-api-icon-representing-an-api-for-business-solutions.webp",
+                        "title": "UI/UX Design",
+                        "desc": "Our React JS development services focus on delivering exceptional UI/UX design. We create intuitive, visually appealing interfaces that enhance user satisfaction, engagement, and conversion rates, ensuring your applications offer superior experiences with both functionality and aesthetics in mind."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/l-ecommerce-icon-representing-online-business-solutions.webp",
+                        "title": "Ecommerce Solutions",
+                        "desc": "We provide robust React JS ecommerce solutions designed to scale with your business. Our feature-rich, secure platforms offer seamless payment integration and optimized product pages, delivering an exceptional shopping experience that drives conversions and customer loyalty."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/l-cms-icon-representing-content-management-systems.webp",
+                        "title": "Mobile Optimization",
+                        "desc": "Our React JS applications are fully optimized for mobile devices. We ensure responsive designs and fast load times, creating mobile-friendly experiences that increase user engagement and improve your website’s performance on smartphones and tablets for better results."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/l-extension-icon-for-business-software-extension.webp",
+                        "title": "Web Applications",
+                        "desc": "Our React JS developers build dynamic, secure, and scalable web applications. We leverage React to create high-performance web apps that deliver outstanding user experiences, ensuring your business stays competitive and that your digital solutions are future-proof."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/website/images/l-cloud-icon-representing-cloud-based-technology.webp",
+                        "title": "Consultation Strategy",
+                        "desc": "We offer expert consultation and strategy services for React JS projects. From planning to implementation, we guide you through the process to ensure your React JS applications align with your business objectives and deliver optimal results."
                     }
                 ],
+                "btnText": "SEND ME A PROPOSAL ➜",
                 "btnHref": "/get-a-free-quote"
             }
         },
@@ -202,7 +202,7 @@
                 },
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET STARTED ➜"
+                    "text": "Get Started ➜"
                 }
             }
         },
@@ -267,10 +267,10 @@
                     },
                     "startingAt": "Starting at",
                     "priceSuffix": "/ project",
-                    "includedTitle": "What’s Included:",
+                    "includedTitle": "How we determine pricing",
                     "button": {
                         "href": "/get-a-free-quote",
-                        "text": "GET MY CUSTOM QUOTE ➜"
+                        "text": "Get My Custom Quote ➜"
                     },
                     "background": {
                         "src": "/images/service/SerPrice-bg.webp",
@@ -299,64 +299,64 @@
                 },
                 "sliderData": [
                     {
-                        "title": "Educational Client",
+                        "title": "Ecommerce Client",
                         "organization": "",
-                        "challenge": "Increase student interaction on an online learning platform.",
-                        "initiativeTextOne": "Development of interactive Angular JS quizzes and modules.",
-                        "initiativeTextTwo": "Enhancement of real-time chat and discussion features.",
-                        "initiativeTextThree": "Streamlining course navigation with Angular JS routing.",
-                        "percentage": "65%",
+                        "challenge": "Enhance the online shopping experience to increase conversion rates and customer retention.",
+                        "initiativeTextOne": "Implemented a responsive, mobile-friendly design using React JS.",
+                        "initiativeTextTwo": "Integrated secure payment gateways for seamless transactions.",
+                        "initiativeTextThree": "Optimized product pages for faster load times and better user engagement.",
+                        "percentage": "35%",
+                        "increase": "INCREASE IN ONLINE SALES"
+                    },
+                    {
+                        "title": "Healthcare Client",
+                        "organization": "",
+                        "challenge": "Develop a user-friendly patient portal to improve appointment scheduling and medical record access.",
+                        "initiativeTextOne": "Created a secure, HIPAA-compliant platform using React JS.",
+                        "initiativeTextTwo": "Streamlined user interface for easy navigation and accessibility.",
+                        "initiativeTextThree": "Integrated real-time notifications and appointment reminders.",
+                        "percentage": "50%",
+                        "increase": "INCREASE IN PATIENT ENGAGEMENT"
+                    },
+                    {
+                        "title": "Finance Client",
+                        "organization": "",
+                        "challenge": "Build a robust financial dashboard for tracking and managing investments in real time.",
+                        "initiativeTextOne": "Developed a dynamic, data-driven React JS dashboard.",
+                        "initiativeTextTwo": "Enhanced security features for user data protection.",
+                        "initiativeTextThree": "Optimized performance for real-time data updates and analytics.",
+                        "percentage": "50%",
+                        "increase": "IMPROVEMENT IN USER DATA ACCURACY"
+                    },
+                    {
+                        "title": "Education Client",
+                        "organization": "",
+                        "challenge": "Create an interactive online learning platform that engages students and facilitates remote education.",
+                        "initiativeTextOne": "Developed custom interactive modules using React JS.",
+                        "initiativeTextTwo": "Integrated video conferencing tools for virtual classrooms.",
+                        "initiativeTextThree": "Enhanced user interface to simplify course navigation.",
+                        "percentage": "55%",
                         "increase": "INCREASE IN STUDENT PARTICIPATION"
                     },
                     {
-                        "title": "SEO",
-                        "organization": "Greenleaf Landscaping",
-                        "challenge": "Increase organic search visibility and drive more qualified leads to the website.",
-                        "initiativeTextOne": "Conducted an in-depth SEO audit and implemented on-page and off-page optimization strategies.",
-                        "initiativeTextTwo": "Enhanced keyword targeting and content quality to improve search engine rankings.",
-                        "initiativeTextThree": "Developed a comprehensive backlink strategy to build domain authority.",
-                        "percentage": "90%",
-                        "increase": "Increase in organic traffic"
-                    },
-                    {
-                        "title": "Digital Marketing",
-                        "organization": "UrbanTrend Clothing",
-                        "challenge": "Boost brand awareness and drive online sales through targeted digital marketing campaigns.",
-                        "initiativeTextOne": "Created and executed multi-channel marketing campaigns across social media, email, and PPC platforms.",
-                        "initiativeTextTwo": "Developed engaging content and eye-catching ad creatives to capture audience attention.",
-                        "initiativeTextThree": "Utilized data analytics to fine-tune campaigns and maximize ROI.",
+                        "title": "Retail Client",
+                        "organization": "",
+                        "challenge": "Launch a scalable eCommerce platform to support growing product inventory and customer base.",
+                        "initiativeTextOne": "Implemented scalable React JS architecture for easy expansion.",
+                        "initiativeTextTwo": "Integrated inventory management system for real-time updates.",
+                        "initiativeTextThree": "Enhanced product search and filtering for better user experience.",
                         "percentage": "60%",
-                        "increase": "Increase in brand engagement"
+                        "increase": "INCREASE IN WEBSITE TRAFFIC"
                     },
                     {
-                        "title": "Video Animation",
-                        "organization": "BrightMinds Learning",
-                        "challenge": "Create engaging educational content to enhance student learning and retention.",
-                        "initiativeTextOne": "Produced a series of animated educational videos with high-quality visuals and clear explanations.",
-                        "initiativeTextTwo": "Incorporated interactive elements to make learning more engaging.",
-                        "initiativeTextThree": "Ensured all videos were optimized for various devices and platforms.",
+                        "title": "Tech Startup Client",
+                        "organization": "",
+                        "challenge": "Build a sleek, modern website to attract investors and showcase innovative tech products.",
+                        "initiativeTextOne": "Developed a visually engaging, React JS-powered website.",
+                        "initiativeTextTwo": "Integrated product showcases with interactive demos.",
+                        "initiativeTextThree": "Enhanced SEO to improve online visibility and search rankings.",
                         "percentage": "70%",
-                        "increase": "Improved engagement"
-                    },
-                    {
-                        "title": "Amazon Marketing",
-                        "organization": "TechGiant Electronics",
-                        "challenge": "Increase product visibility and sales on the Amazon marketplace.",
-                        "initiativeTextOne": "Optimized product listings with targeted keywords and high-quality images.",
-                        "initiativeTextTwo": "Implemented advanced PPC strategies to boost product ranking and visibility.",
-                        "initiativeTextThree": "Monitored and adjusted campaigns based on performance data to maximize results.",
-                        "percentage": "45%",
-                        "increase": "Increase in sales"
-                    },
-                    {
-                        "title": "Performance Marketing",
-                        "organization": "FitPro Supplements",
-                        "challenge": "Enhance the effectiveness of marketing campaigns to achieve higher conversion rates.",
-                        "initiativeTextOne": "Developed and executed performance-driven marketing strategies with a focus on conversion optimization.",
-                        "initiativeTextTwo": "Utilized A/B testing and data analysis to refine ad creatives and targeting.",
-                        "initiativeTextThree": "Implemented advanced tracking and reporting tools to measure campaign success.",
-                        "percentage": "50%",
-                        "increase": "Increase in conversions"
+                        "increase": "IMPROVEMENT IN INVESTOR INTEREST"
                     }
                 ]
             }
@@ -366,7 +366,7 @@
             "type": "featureComparison",
             "enabled": true,
             "data": {
-                "heading": "Expert Technical SEO Services for Solid Digital Growth",
+                "heading": "Best in Class React JS Web Development Company",
                 "comparisonTableData": {
                     "headings": {
                         "left": "WITH BRIDGEWAY DIGITAL",
@@ -374,44 +374,44 @@
                     },
                     "rows": [
                         {
-                            "left": "Hreflang implementation to target multiple languages and regions",
-                            "right": "Incorrect hreflang tags leading to content mismatch in different regions"
+                            "left": "Custom, responsive design tailored to enhance user experience",
+                            "right": "Outdated, generic design lacking user engagement features"
                         },
                         {
-                            "left": "International link building for authoritative global backlinks",
-                            "right": "Lack of quality backlinks impacting global search engine rankings"
+                            "left": "Lightning-fast load times and optimized performance",
+                            "right": "Sluggish site speed, leading to higher bounce rates"
                         },
                         {
-                            "left": "Geo-targeting strategies to optimize content for specific countries",
-                            "right": "Poor geo-targeting resulting in irrelevant content for users"
+                            "left": "Advanced SEO strategies for better visibility and rankings",
+                            "right": "Limited SEO, resulting in poor search engine performance"
                         },
                         {
-                            "left": "Optimized global website structure for seamless user experience",
-                            "right": "Disorganized site structure confusing users across different regions"
+                            "left": "Comprehensive security measures and regular updates",
+                            "right": "Minimal security, exposing vulnerabilities and risks"
                         },
                         {
-                            "left": "Regular updates to adapt to changing international SEO trends",
-                            "right": "Falling behind competitors due to outdated international SEO strategies"
+                            "left": "Intuitive navigation and seamless user interactions",
+                            "right": "Intuitive navigation and seamless user interactions Confusing site layout, frustrating user experience"
                         }
                     ]
                 },
                 "rightData": {
-                    "comment": "Our website was struggling with slow load times and poor search rankings until BridgeWay Digital stepped in. They optimized our site's technical structure, implemented HTTPS, and improved our mobile responsiveness. The results were immediate and impressive.",
-                    "customerName": "Alex P, Sr Executive",
+                    "comment": "\"We needed a dynamic, responsive website, and BridgeWay Digital delivered beyond our expectations. Their expertise in React JS development provided a robust, scalable solution that significantly boosted our business operations.\"",
+                    "customerName": "Austin A, Director Marketing",
                     "achivements": [
                         {
-                            "value": "80%",
-                            "detail": "of clients saw increased international traffic with our SEO, outpacing competitors' 25% growth."
+                            "value": "65%",
+                            "detail": "of clients reported increased user engagement after partnering with BridgeWay Digital."
                         },
                         {
-                            "value": "85%",
-                            "detail": "Clients reported better global engagement from localized content and geo-targeted strategies."
+                            "value": "95%",
+                            "detail": "of customers experienced faster site performance with our React JS solutions."
                         }
                     ]
                 },
                 "icon": {
-                    "src": "/images/service/Sub_Service-1.svg",
-                    "alt": "Code"
+                    "src": "/new_assets/images/open-close-body-image-for-flexible-business-solutions.webp",
+                    "alt": ""
                 }
             }
         },
@@ -424,49 +424,49 @@
                 "desc": "Whether you’re looking to build a dynamic web app or enhance your existing website, our custom React JS development solutions can help. Learn more about our custom strategies for crafting responsive, high-performance web applications below.",
                 "SubServiceData": [
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "AngularJS Template Development",
-                        "desc": "Elevate your brand's online presence with our custom AngularJS theme and templatedevelopment services. We create visuallystunning, responsive, and user-friendly designs that reflect your brand identity, enhancing user experience and driving engagement across all devices."
+                        "ImgSrc": "/website/images/proven-success-for-digital-marketing-and-business-solutions.webp",
+                        "title": "Client Satisfaction",
+                        "desc": "With a 92% client satisfaction rate, BridgeWay Digital surpasses industry standards. Our client recommendation score is 500% higher than competitors. We become an integral part of your team, measuring our success by the success of your business."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Custom Web Application Development",
-                        "desc": "We build high-performance, scalable web applications tailored to your business goals. From user-friendly interfaces to secure backend systems, our solutions are optimized for speed, stability, and long-term success."
+                        "ImgSrc": "/website/images/recognized-digital-marketing-expertise-and-achievements.webp",
+                        "title": "Technical Expertise",
+                        "desc": "With over 15 years of experience, we are a top ReactJS web development company. Our expertise covers not only ReactJS but also cutting-edge tools and technologies, ensuring your website stays ahead of competitors and is built with the latest innovations."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/measurable-results-icon-representing-quantifiable-business-outcomes.webp",
+                        "title": "Tangible Results",
+                        "desc": "At BridgeWay Digital, we deliver proven results. Our ReactJS solutions have helped clients achieve significant growth, generating over $8 million in revenue in the past five years. We use data-driven strategies to fuel your business's online success."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/scalable-solutions-for-business-growth-and-expansion.webp",
+                        "title": "Custom Solutions",
+                        "desc": "Our custom ReactJS solutions are designed to meet your specific business needs. From complex eCommerce platforms to dynamic web applications, we tailor each solution to drive user engagement, increase conversions, and support your business growth."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/durable-product-showcase-visual.webp",
+                        "title": "Responsive Design",
+                        "desc": "We specialize in responsive ReactJS websites, ensuring your site performs flawlessly on all devices. Our designs provide seamless user experiences across smartphones, tablets, and desktops, allowing users to interact with your website effortlessly, regardless of their device."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "API Integration & Development",
-                        "desc": "Connect your systems seamlessly with powerful custom API integrations. Our team specializes in building stable, secure, and efficient APIs that allow your platforms to communicate flawlessly and automate workflows."
+                        "ImgSrc": "/website/images/personalized-marketing-strategies-for-target-audience-engagement.webp",
+                        "title": "High Performance",
+                        "desc": "Our ReactJS development focuses on creating high-performance web applications. We optimize load times, user interactions, and overall functionality to ensure users experience fast, smooth, and engaging interactions, helping your business stay competitive in today’s fast-paced online environment."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "UI/UX Design & Frontend Engineering",
-                        "desc": "Transform your ideas into intuitive, visually engaging interfaces. Our UI/UX experts craft modern layouts, smooth interactions, and optimized user journeys to enhance customer satisfaction and conversion rates."
+                        "ImgSrc": "/website/images/innovative-business-icon-showcasing-new-and-advanced-solutions.webp",
+                        "title": "Security & Scalability",
+                        "desc": "Security and scalability are at the forefront of our ReactJS projects. We conduct rigorous security checks and ensure that your website or application can handle increasing traffic and data loads while maintaining optimal performance and user experience."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Performance Optimization",
-                        "desc": "Boost your website’s speed and stability with our performance upgrade services. We resolve bottlenecks, compress assets, optimize code, and implement caching strategies for lightning-fast load times."
+                        "ImgSrc": "/website/images/ongoing-project-updates-for-marketing-campaigns.webp",
+                        "title": "Ongoing Support",
+                        "desc": "Our commitment doesn’t end at launch. We provide ongoing support and maintenance for your ReactJS application, ensuring it remains up-to-date, secure, and fully optimized. Regular updates and enhancements help your application continue to perform at its best."
                     },
                     {
-                        "ImgSrc": "/images/service/Sub_Service-1.svg",
-                        "title": "Maintenance & Support Services",
-                        "desc": "Ensure your platform stays secure, updated, and error-free with our ongoing maintenance services. We handle upgrades, bug fixes, monitoring, and improvements so your business runs smoothly 24/7."
+                        "ImgSrc": "/website/images/responsive-web-design-for-optimized-user-experience-across-devices.webp",
+                        "title": "Innovative Design",
+                        "desc": "User experience is central to our ReactJS development process. We focus on innovative UX/UI designs that not only look great but function intuitively. Our goal is to create interfaces that are easy to navigate, ensuring a smooth and enjoyable user experience."
                     }
                 ]
             }
@@ -478,49 +478,46 @@
             "data": {
                 "tabs": [
                     {
-                        "id": "TechWave",
-                        "label": "TechWave Solutions"
+                        "id": "client-1",
+                        "label": "Pinnacle Tech"
                     },
                     {
-                        "id": "GreenLine",
-                        "label": "GreenLine Innovations"
+                        "id": "client-2",
+                        "label": "GreenWay Solutions"
                     },
                     {
-                        "id": "Pioneer",
-                        "label": "Pioneer Tech Labs"
+                        "id": "client-3",
+                        "label": "MetroMedia Studio"
                     },
                     {
-                        "id": "Quantum",
-                        "label": "Quantum IT Solutions"
+                        "id": "client-4",
+                        "label": "EcoFuture Brands"
                     }
                 ],
                 "tabContent": {
-                    "TechWave": {
-                        "title": "When TechWave Solutions needed to enhance their platform, they turned to BridgeWay Digital. Discover how our collaboration doubled their user engagement.",
-                        "para": "Our Angular JS implementation with BridgeWay Digital significantly enhanced our platform's performance. The user engagement has doubled within six months, thanks to their expertise.",
+                    "client-1": {
+                        "title": "Pinnacle Tech needed to significantly improve their site’s performance to enhance user experience.",
+                        "para": "Thanks to BridgeWay Digital, our site's performance has vastly improved, positively impacting our customer satisfaction.",
+                        "asideValue": "3X",
+                        "asideText": "Increase in Customer Satisfaction"
+                    },
+                    "client-2": {
+                        "title": "GreenWay Solutions sought a more responsive platform to improve user interaction.",
+                        "para": "BridgeWay Digital's React JS expertise made our site more responsive, and we’ve seen a noticeable improvement in user interaction.",
+                        "asideValue": "3X",
+                        "asideText": "Growth in User Interaction"
+                    },
+                    "client-3": {
+                        "title": "MetroMedia Studio required a modern design to update their website and improve client feedback.",
+                        "para": "BridgeWay Digital brought our vision to life, and our client feedback has been overwhelmingly positive.",
+                        "asideValue": "4X",
+                        "asideText": "Increase in Positive Feedback"
+                    },
+                    "client-4": {
+                        "title": "EcoFuture Brands needed to enhance their e-commerce site’s speed and functionality to boost online sales.",
+                        "para": "BridgeWay Digital enhanced our site’s speed and functionality, boosting our online sales, though we're still measuring the full impact.",
                         "asideValue": "2X",
-                        "asideText": "Increase in User Engagement"
-                    },
-                    "GreenLine": {
-                        "bg": "/images/home/success-graph-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 30% within 6 months.",
-                        "asideValue": "+30%",
-                        "asideText": "Revenue Growth"
-                    },
-                    "Pioneer": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
-                    },
-                    "Quantum": {
-                        "bg": "/images/home/revenue-img.webp",
-                        "title": "Revenue Performance",
-                        "para": "Our strategies boosted client revenue by over 35% within 6 months.",
-                        "asideValue": "+35%",
-                        "asideText": "Revenue Growth"
+                        "asideText": "Growth in Online Sales"
                     }
                 },
                 "heading": {
@@ -546,90 +543,26 @@
             "type": "goals",
             "enabled": true,
             "data": {
-                "MainTitle": "Yes. We cover your Angular JS development needs.",
-                "desc": "Our expert team of Angular JS developers have every possible contingency covered for you!",
+                "MainTitle": "Yes, We Cover Every Aspect of React JS Development.",
+                "desc": "Our expert React JS developers are adept in developing the perfect solutions for your development needs.",
                 "cards": [
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization",
-                    "Hreflang Tags",
-                    "Geo-Targeting",
-                    "Localized Keywords",
-                    "Multilingual Content",
-                    "Global Backlinks",
-                    "Regional Domains",
-                    "Mobile Optimization"
+                    "Component-Based Architecture",
+                    "Virtual DOM",
+                    "State Management",
+                    "Hooks",
+                    "JSX Syntax",
+                    "Single Page Applications",
+                    "Performance Optimization"
                 ],
                 "bottomCards": [
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization",
-                    "Cultural Adaptation",
-                    "Local Hosting",
-                    "International Site Structure",
-                    "Country-Specific URLs",
-                    "Regional Social Media",
-                    "Language Targeting",
-                    "Cross-Border Analytics",
-                    "Regional Content Optimization"
-                ],
-                "heading": "Yes, We Cover Every Aspect of React JS Development.",
-                "description": "Our expert React JS developers are adept in developing the perfect solutions for your development needs.",
-                "goalsList": [
-                    {
-                        "text": "Component-Based Architecture"
-                    },
-                    {
-                        "text": "Virtual DOM"
-                    },
-                    {
-                        "text": "State Management"
-                    },
-                    {
-                        "text": "Hooks"
-                    },
-                    {
-                        "text": "JSX Syntax"
-                    },
-                    {
-                        "text": "Single Page Applications"
-                    },
-                    {
-                        "text": "Performance Optimization"
-                    },
-                    {
-                        "text": "Reusable Components"
-                    },
-                    {
-                        "text": "API Integration"
-                    },
-                    {
-                        "text": "Cross-Platform Compatibility"
-                    },
-                    {
-                        "text": "Testing"
-                    },
-                    {
-                        "text": "Debugging"
-                    },
-                    {
-                        "text": "Responsive Design"
-                    },
-                    {
-                        "text": "Server-Side Rendering"
-                    },
-                    {
-                        "text": "Code Splitting"
-                    }
+                    "Reusable Components",
+                    "API Integration",
+                    "Cross-Platform Compatibility",
+                    "Testing",
+                    "Debugging",
+                    "Responsive Design",
+                    "Server-Side Rendering",
+                    "Code Splitting"
                 ]
             }
         },
@@ -638,71 +571,39 @@
             "type": "whyTrust",
             "enabled": true,
             "data": {
-                "tag": "Why Companies Trust",
-                "heading": "Why Brands Trust Bridgeway Digital As Their React JS Web Development Company",
+                "tag": "Why Brands Trust",
+                "heading": "Bridgeway Digital As Their React JS Web Development Company Development Agency",
                 "description": "Our company’s top-down approach in React JS web development keeps the client’s vision central. By integrating the latest technologies and streamlined workflows, we push digital innovation boundaries, establishing ourselves as trusted leaders in the React JS development industry.",
                 "cardContent": [
                     {
-                        "imgSrc": "/images/service/WhyTrust-icon.svg",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-2.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-3.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-4.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-5.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    },
-                    {
-                        "imgSrc": "/images/service/WhyTrust-icon-6.webp",
-                        "title": "Performance-Driven Development",
-                        "desc": "Our commitment to performance is evident in every line of code. We leverage Angular JS's powerful framework to create fast, responsive applications that meet the needs of modern businesses. Our dedicated team ensures that each project is optimized for speed and efficiency, providing a superior user experience."
-                    }
-                ],
-                "cards": [
-                    {
-                        "icon": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
+                        "imgSrc": "/new_assets/images/vector-performance-illustration-for-data-analysis.webp",
                         "title": "Data-Driven Approach",
-                        "description": "Data is the core of our React JS development. Our team of developers and analysts meticulously analyze user interactions and behavioral data to optimize your web application's performance, ensuring it aligns perfectly with user needs and maximizes overall satisfaction and engagement."
+                        "desc": "Data is the core of our React JS development. Our team of developers and analysts meticulously analyze user interactions and behavioral data to optimize your web application's performance, ensuring it aligns perfectly with user needs and maximizes overall satisfaction and engagement."
                     },
                     {
-                        "icon": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
+                        "imgSrc": "/new_assets/images/vector-scalable-illustration-for-business-growth.webp",
                         "title": "Scalable Solutions",
-                        "description": "We create scalable React JS applications using agile methodologies and modular architecture. Our engineers ensure your application can grow seamlessly with your business, maintaining peak performance and reliability, regardless of future demands or the increasing complexity of your digital environment"
+                        "desc": "We create scalable React JS applications using agile methodologies and modular architecture. Our engineers ensure your application can grow seamlessly with your business, maintaining peak performance and reliability, regardless of future demands or the increasing complexity of your digital environment"
                     },
                     {
-                        "icon": "/new_assets/images/vector-data-illustration-for-analytics.webp",
+                        "imgSrc": "/new_assets/images/vector-data-illustration-for-analytics.webp",
                         "title": "User-Centric Design",
-                        "description": "Our user-centric design philosophy focuses on crafting intuitive and engaging experiences. We create interfaces that are visually appealing and functionally superior, enhancing user interaction, satisfaction, and long-term engagement by making your web application accessible, enjoyable, and easy to navigate."
+                        "desc": "Our user-centric design philosophy focuses on crafting intuitive and engaging experiences. We create interfaces that are visually appealing and functionally superior, enhancing user interaction, satisfaction, and long-term engagement by making your web application accessible, enjoyable, and easy to navigate."
                     },
                     {
-                        "icon": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
+                        "imgSrc": "/new_assets/images/vector-user-illustration-for-user-experience.webp",
                         "title": "Performance Optimization",
-                        "description": "Performance optimization is essential in our custom React JS development process. We focus on minimizing load times and optimizing code efficiency, ensuring your web application runs fast and responsively, providing users with seamless experiences that enhance overall engagement and satisfaction consistently."
+                        "desc": "Performance optimization is essential in our custom React JS development process. We focus on minimizing load times and optimizing code efficiency, ensuring your web application runs fast and responsively, providing users with seamless experiences that enhance overall engagement and satisfaction consistently."
                     },
                     {
-                        "icon": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
+                        "imgSrc": "/new_assets/images/vector-secure-illustration-for-cybersecurity.webp",
                         "title": "Security Focused",
-                        "description": "Security is a critical priority in our React JS development. We implement the latest security practices, conduct regular audits, and apply advanced protective measures to ensure your application is safeguarded against vulnerabilities, maintaining data integrity and user trust throughout its lifecycle."
+                        "desc": "Security is a critical priority in our React JS development. We implement the latest security practices, conduct regular audits, and apply advanced protective measures to ensure your application is safeguarded against vulnerabilities, maintaining data integrity and user trust throughout its lifecycle."
                     },
                     {
-                        "icon": "/new_assets/images/vector-shield-illustration-for-security.webp",
+                        "imgSrc": "/new_assets/images/vector-shield-illustration-for-security.webp",
                         "title": "Continuous Improvement",
-                        "description": "Our commitment to excellence continues post-deployment. We actively monitor, update, and refine your React JS application, ensuring it stays technologically advanced, performing optimally, and evolving alongside your business needs and the ever-changing demands of the digital landscape."
+                        "desc": "Our commitment to excellence continues post-deployment. We actively monitor, update, and refine your React JS application, ensuring it stays technologically advanced, performing optimally, and evolving alongside your business needs and the ever-changing demands of the digital landscape."
                     }
                 ]
             }
@@ -712,38 +613,20 @@
             "type": "realWorldTicker",
             "enabled": true,
             "data": {
-                "title": "Real World Success With Angular JS Development",
+                "title": "Award Winning React JS Web Development Company",
                 "items": [
                     {
                         "count": "500+",
-                        "title": "Websites Developed",
-                        "description": "Enhancing businesses with Angular JS expertise."
-                    },
-                    {
-                        "count": "98%",
-                        "title": "Client Satisfaction",
-                        "description": "Delivering reliable and scalable Angular solutions."
-                    },
-                    {
-                        "count": "15+",
-                        "title": "Years Experience",
-                        "description": "Building enterprise-grade web applications."
-                    }
-                ],
-                "heading": "Award Winning React JS Web Development Company",
-                "tickerData": [
-                    {
-                        "value": "500+",
                         "title": "Brands",
                         "description": "chose React JS as their go-to tech framework"
                     },
                     {
-                        "value": "18",
+                        "count": "18",
                         "title": "Industry Accolades",
                         "description": "for cutting-edge React JS applications"
                     },
                     {
-                        "value": "25%",
+                        "count": "25%",
                         "title": "Big Companies",
                         "description": "rely on our React JS solutions for web excellence"
                     }
@@ -758,22 +641,15 @@
                 "heading": "Website Development Services Deliverables",
                 "description": "An in-depth overview of the deliverables for each web development service offered by BridgeWay Digital.",
                 "tableData": {
+                    "title": "Features",
                     "columns": [
                         "Basic Package",
-                        "Advanced Package",
+                        "Advance Package",
                         "Premium Package"
                     ],
                     "features": [
                         {
-                            "title": "Products",
-                            "values": [
-                                "text:Up to 5",
-                                "text:Up to 10",
-                                "text:Up to 15"
-                            ]
-                        },
-                        {
-                            "title": "Keyword Research",
+                            "title": "Custom React JS Development",
                             "values": [
                                 "tick",
                                 "tick",
@@ -781,7 +657,7 @@
                             ]
                         },
                         {
-                            "title": "Campaign Setup",
+                            "title": "Responsive UI/UX Design",
                             "values": [
                                 "tick",
                                 "tick",
@@ -789,7 +665,7 @@
                             ]
                         },
                         {
-                            "title": "Ad Copywriting",
+                            "title": "State Management Integration",
                             "values": [
                                 "tick",
                                 "tick",
@@ -797,7 +673,7 @@
                             ]
                         },
                         {
-                            "title": "Bid Management",
+                            "title": "Basic Component Library",
                             "values": [
                                 "tick",
                                 "tick",
@@ -805,7 +681,15 @@
                             ]
                         },
                         {
-                            "title": "Negative Keyword Optimization",
+                            "title": "API Integration",
+                            "values": [
+                                "dash",
+                                "tick",
+                                "tick"
+                            ]
+                        },
+                        {
+                            "title": "Performance Optimization",
                             "values": [
                                 "tick",
                                 "tick",
@@ -813,116 +697,86 @@
                             ]
                         },
                         {
-                            "title": "Ad Extensions",
+                            "title": "Security Features",
                             "values": [
-                                "tick",
+                                "text:Standard Security",
+                                "text:Advanced Security",
+                                "text:Enterprise Security"
+                            ]
+                        },
+                        {
+                            "title": "Cross-Browser Compatibility",
+                            "values": [
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "A/B Testing",
+                            "title": "Third-Party Plugin Integration",
                             "values": [
-                                "tick",
+                                "text:Upto 3 Plugins",
+                                "text:Upto 5 Plugins",
+                                "text:Unlimited Plugins"
+                            ]
+                        },
+                        {
+                            "title": "Custom Hooks Development",
+                            "values": [
+                                "dash",
                                 "tick",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Campaign Monitoring",
+                            "title": "Real-time Data Processing",
                             "values": [
-                                "tick",
-                                "tick",
+                                "text:Basic",
+                                "text:Advanced",
+                                "text:Custom"
+                            ]
+                        },
+                        {
+                            "title": "Testing and Debugging",
+                            "values": [
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Budget Management",
+                            "title": "Progressive Web App (PWA) Setup",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
                         },
                         {
-                            "title": "Search Term Analysis",
+                            "title": "Ongoing Support & Maintenance",
                             "values": [
-                                "tick",
-                                "tick",
-                                "tick"
+                                "text:3 Months",
+                                "text:6 Months",
+                                "text:12 Months"
                             ]
                         },
                         {
-                            "title": "Competitor Analysis",
+                            "title": "Comprehensive Documentation",
                             "values": [
-                                "tick",
-                                "tick",
+                                "dash",
+                                "dash",
                                 "tick"
                             ]
-                        },
-                        {
-                            "title": "Conversion Tracking",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Geotargeting",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Performance Reporting",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Continuous Optimization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Progressive Monthly Management Fee",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        }
-                    ],
-                    "title": "Features"
-                },
-                "staticRowData": {
-                    "title": "Connect With An Website Development Expert",
-                    "phone": {
-                        "text": "{{contact.phone.display}}",
-                        "link": "{{contact.phone.href}}"
-                    },
-                    "values": [
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote",
-                            "text": "GET STARTED"
                         }
                     ]
+                },
+                "staticRowData": {
+                    "title": "",
+                    "phone": {
+                        "text": "",
+                        "link": ""
+                    },
+                    "values": []
                 },
                 "scrollHint": "👉 Swipe to view more"
             }
@@ -932,10 +786,10 @@
             "type": "serCta",
             "enabled": true,
             "data": {
-                "title": "Bridgeway Digital has earned hundreds of reviews praising our efficiency, expertise, and client-focused approach.",
+                "title": "Bridgeway Digital has hundreds of reviews applauding our expertise, seamless communication, and outstanding results.",
                 "button": {
-                    "href": "#",
-                    "text": "Client Testimonials ➜"
+                    "href": "#why-business",
+                    "text": "CLIENT TESTIMONIALS ➜"
                 },
                 "image": {
                     "src": "/images/service/ser-cta-img.webp",
@@ -952,7 +806,7 @@
                         "alt": "star"
                     },
                     "value": "4.9/5",
-                    "detail": "BASED ON OVER 500 THIRD-PARTY REVIEWS"
+                    "detail": "BASED ON OVER 500 VERIFIED REVIEWS"
                 }
             }
         },
@@ -1034,13 +888,13 @@
                 "title": "Start Building Your Dream Website with Our React JS developers!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/contact-us"
+                    "href": "/get-a-free-quote"
                 },
-                "description": "BridgeWay Digital offers tailored Angular JS web development services that deliver high performance and superior user experiences.",
-                "highlightText": "Start your project with us today!",
+                "description": "Create and launch cutting-edge React JS websites today in no time. What are you waiting for?",
+                "highlightText": "",
                 "image": {
                     "src": "/images/service/SerCtaTwo-img.webp",
-                    "alt": "Angular JS Development",
+                    "alt": "",
                     "width": 600,
                     "height": 280
                 }
@@ -1051,81 +905,64 @@
             "type": "developmentCost",
             "enabled": true,
             "data": {
-                "MainTitle": "How Much Does Angular JS Website Development Cost?",
-                "desc": "The cost of Angular JS website development can vary significantly depending on the scope and complexity of the project. Prices typically start at around $3,500 for basic applications and can go up to $60,000 for more advanced, feature-rich solutions. Each project is tailored to meet specific needs and budget requirements.",
+                "MainTitle": "How Much Does ReactJS Website Development Cost?",
+                "desc": "The cost of ReactJS website development can vary significantly depending on the scope and complexity of the project. Prices typically start at around $2,000 for basic applications and can go up to $15,000 or more for advanced, feature-rich solutions. Each project is tailored to meet specific needs and budget requirements.",
                 "tabs": [
                     {
-                        "label": "01   Project Complexity"
+                        "label": "01 Project Complexity"
                     },
                     {
-                        "label": "02   Custom Features"
+                        "label": "02 Custom Features"
                     },
                     {
-                        "label": "03   Third-Party Integrations"
+                        "label": "03 Third-Party Integrations"
                     },
                     {
-                        "label": "04   Design Requirements"
+                        "label": "04 Design Requirements"
                     },
                     {
-                        "label": "05   Cross-Platform Support"
+                        "label": "05 Cross-Platform Support"
                     },
                     {
-                        "label": "06   Team Expertise"
+                        "label": "06 Team Expertise"
                     }
                 ],
                 "tabContent": [
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/optimized-listing-content-for-better-product-visibility-online.webp",
                         "title": "Project Complexity",
-                        "para": "The overall complexity of your Angular JS project..."
+                        "para": "The overall complexity of your ReactJS project significantly impacts the cost. For basic projects, with minimal features and simple functionality, the cost might range from $2,000 to $3,500. However, as the complexity increases with features like server-side rendering or multi-layered architecture, the cost can escalate, contributing significantly to the overall project budget."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
+                        "ImgSrc": "/website/images/cost-effective-ppc-campaign-strategy-visual.webp",
                         "title": "Custom Features",
-                        "para": "Features like user login, admin panel, etc., increase cost..."
+                        "para": "Custom features are a key cost driver. At a basic level, implementing standard functionalities might add around $1,000 to $2,000 to the project. However, more sophisticated customizations, such as unique user interfaces or specialized workflows, require additional development time and resources, potentially increasing the overall project cost significantly."
                     },
                     {
-                        "ImgSrc": "/images/home/success-graph-img.webp",
+                        "ImgSrc": "/website/images/rapid-market-penetration-strategies-for-business-growth.webp",
                         "title": "Third-Party Integrations",
-                        "para": "APIs, payment gateways, and CRMs add to the budget..."
+                        "para": "The cost of third-party integrations can vary widely. Basic integrations, using pre-built solutions, typically cost between $100 and $500. However, if the project requires more complex integrations, such as custom API development or extensive third-party service integration, these can add up to $2,500 per integration, increasing the total project cost considerably."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/image-showing-fluid-layout-with-engaging-animated-key-design.webp",
                         "title": "Design Requirements",
-                        "para": "Unique UI/UX needs impact both cost and timeline..."
+                        "para": "Design requirements also influence project costs. Basic design elements, like simple layouts and standard themes, may add around $1,200 to $3,000. However, custom design work, including advanced UI/UX design and responsive frameworks, demands more time and expertise, which can significantly increase the total project cost."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/integrated-marketing-solutions-representing-a-unified-marketing-approach.webp",
                         "title": "Cross-Platform Support",
-                        "para": "Supporting mobile, tablet, and desktop adds effort..."
+                        "para": "Supporting multiple platforms can impact development costs. Basic web support for a single platform might add an additional $400 to $1,000. However, developing for multiple platforms, ensuring compatibility across different browsers and devices, requires extensive testing and optimization, which can raise the total cost substantially."
                     },
                     {
-                        "ImgSrc": "/images/service/DevelopmentCost-img.webp",
+                        "ImgSrc": "/website/images/image-illustrating-a-smooth-user-interface-layout-with-fluid-animations.webp",
                         "title": "Team Expertise",
-                        "para": "Experienced teams may cost more but deliver better quality..."
+                        "para": "The level of expertise required can affect the project’s budget. Hiring developers with basic ReactJS skills might cost around $50 to $80 per hour. However, if the project demands senior developers with specialized knowledge, this can increase the costs significantly, adding to the overall budget of the project."
                     }
                 ],
                 "button": {
                     "href": "/get-a-free-quote",
-                    "text": "GET YOUR FREE AUDIT →"
-                },
-                "points": [
-                    {
-                        "number": "01",
-                        "title": "Project Complexity",
-                        "description": "The overall complexity of your ReactJS project significantly impacts the cost. For basic projects, with minimal features and simple functionality, the cost might range from $2,000 to $3,500. However, as the complexity increases with features like server-side rendering or multi-layered architecture, the cost can escalate, contributing significantly to the overall project budget."
-                    },
-                    {
-                        "number": "02",
-                        "title": "Custom Features",
-                        "description": "Custom features are a key cost driver. At a basic level, implementing standard functionalities might add around $1,000 to $2,000 to the project. However, more sophisticated customizations, such as unique user interfaces or specialized workflows, require additional development time and resources, potentially increasing the overall project cost significantly."
-                    },
-                    {
-                        "number": "03",
-                        "title": "Third-Party Integrations",
-                        "description": "The cost of third-party integrations can vary widely. Basic integrations, using pre-built solutions, typically cost between $100 and $500. However, if the project requires more complex integrations, such as custom API development or extensive third-party service integration, these can add up to $2,500 per integration, increasing the total project cost considerably."
-                    }
-                ]
+                    "text": "GET YOUR FREE AUDIT"
+                }
             }
         },
         {
@@ -1158,7 +995,7 @@
                         "betweenText": " or email us at ",
                         "email": "{{contact.email}}",
                         "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWayDigital advantage today!"
+                        "afterText": " to unlock the BridgeWayDigital in React js Developement today!"
                     }
                 ],
                 "toc": {
@@ -1166,38 +1003,42 @@
                     "arrowIcon": "/images/service/black-arrow.svg",
                     "links": [
                         {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
+                            "text": "Types of React JS Web Development Services",
+                            "href": "#sub-service"
                         },
                         {
-                            "text": "Types of Amazon Marketing Services",
-                            "href": "#ppc-accordion"
+                            "text": "React JS Web Development Pricing",
+                            "href": "#pricing"
                         },
                         {
-                            "text": "Amazon Marketing Challenges Abridged!",
-                            "href": "#sert-card"
+                            "text": "Team and Case Studies",
+                            "href": "#expert-team"
                         },
                         {
-                            "text": "Can Your Amazon Store Perform Better?",
-                            "href": "#perform-card"
+                            "text": "Best In Class React JS Web Development",
+                            "href": "#feature-comparison"
                         },
                         {
-                            "text": "Amazon Marketing Pricing",
-                            "href": "#packages"
+                            "text": "React JS Web Development Features",
+                            "href": "#goals"
                         },
                         {
-                            "text": "Amazon Marketing Services Comparison",
-                            "href": "#benifits"
+                            "text": "React JS Web Development Testimonials",
+                            "href": "#why-business"
                         },
                         {
-                            "text": "Amazon Marketing Services Packages & Deliverables",
+                            "text": "React JS Web Development Deliverables",
                             "href": "#ser-table"
                         },
                         {
-                            "text": "Amazon Marketing FAQs",
-                            "href": "#faq"
+                            "text": "React JS Web Development FAQs",
+                            "href": "#ser-faq"
                         }
-                    ]
+                    ],
+                    "button": {
+                        "text": "LEARN MORE",
+                        "href": "/get-a-free-quote"
+                    }
                 }
             }
         },
@@ -1209,7 +1050,7 @@
                 "title": "Unlock the Power of Your Website with React JS Development!",
                 "button": {
                     "text": "GET STARTED NOW ➜",
-                    "href": "/get-a-free-quote-now"
+                    "href": "/get-a-free-quote"
                 },
                 "image": {
                     "src": "/images/service/cta-three-img.webp",
@@ -1218,7 +1059,7 @@
                     "alt": "Dynamic Web"
                 },
                 "stats": {
-                    "value": "105%",
+                    "value": "+131%",
                     "label": "LEAD INCREASE"
                 }
             }
@@ -1230,16 +1071,16 @@
             "data": {
                 "uploadLabel": "Upload Reference/Sample (can send later as well)",
                 "uploadAccessibleLabel": "Upload reference or sample file",
-                "heading": "Get React JS Web Solutions in the shortest possible time across the globe!",
+                "heading": "Get your custom React JS website built in the quickest time possible, tailored specifically for your business needs!",
                 "eyebrow": "Engage with us on your terms.",
                 "steps": [
                     "Fill in our quick form",
-                    "Our consultant will contact you to discuss your needs",
-                    "Receive your website delivered securely before the deadline"
+                    "Let our account manager contact you for details",
+                    "Receive your website ready for launch before the deadline"
                 ],
                 "formTitle": "Book a Consultation",
-                "formNotice": "No Payment or Credit Card Required. Initially",
-                "formDescription": "Complete the form below and we'll contact you with further instructions and details about your project.",
+                "formNotice": "No Payment or Credit Card Required. Initially.",
+                "formDescription": "Complete the form below, and we’ll contact you with the next steps and your project details.",
                 "fields": {
                     "name": {
                         "label": "Name",

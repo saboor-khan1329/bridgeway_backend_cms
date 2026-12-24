@@ -100,7 +100,7 @@ class ContentPageController extends Controller
         $validated = $request->validate([
             'title' => ['required', 'string', 'max:191'],
             'slug' => ['required', 'regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/', 'max:191', Rule::notIn(StaticPageOwnership::SLUGS), Rule::unique('content_pages', 'slug')->ignore($page?->id)],
-            'template' => ['required', Rule::in(self::TEMPLATES)],
+            'template' => $page ? ['sometimes', Rule::in([$page->template])] : ['required', Rule::in(self::TEMPLATES)],
             'sort_order' => ['nullable', 'integer', 'min:0', 'max:9999'],
             'sections' => ['required', 'array', 'min:1', 'max:80'],
             'sections.*' => ['array'],
@@ -123,6 +123,7 @@ class ContentPageController extends Controller
             unset($validated[$key]);
         }
         unset($validated['sections'], $validated['add_section_type']);
+        if ($page) unset($validated['template']);
         $validated['status'] = $request->boolean('status');
         $validated['sort_order'] = (int) ($validated['sort_order'] ?? 0);
         $validated['is_cms_managed'] = true;

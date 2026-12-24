@@ -62,14 +62,14 @@ class ReusableSectionController extends Controller
 
     public function edit(ContentPage $contentPage)
     {
-        abort_unless($contentPage->is_cms_managed, 404);
+        abort_unless($this->ownsPage($contentPage), 404);
         $contentPage->load(['contentBlocks.fields', 'seo']);
         return $this->form($contentPage);
     }
 
     public function update(Request $request, ContentPage $contentPage)
     {
-        abort_unless($contentPage->is_cms_managed, 404);
+        abort_unless($this->ownsPage($contentPage), 404);
         [$data, $seo, $sections] = $this->validated($request, $contentPage);
 
         DB::transaction(function () use ($contentPage, $data, $seo, $sections) {
@@ -85,7 +85,7 @@ class ReusableSectionController extends Controller
 
     public function destroy(ContentPage $contentPage)
     {
-        abort_unless($contentPage->is_cms_managed, 404);
+        abort_unless($this->ownsPage($contentPage), 404);
         $contentPage->delete();
         return redirect()->route('admin.reusable-sections.index')->with('success', 'Reusable section deleted.');
     }
@@ -118,7 +118,7 @@ class ReusableSectionController extends Controller
                 'max:191',
                 Rule::unique('content_pages', 'slug')->ignore($page?->id),
             ],
-            'template' => ['required', Rule::in(self::TEMPLATES)],
+            'template' => $page ? ['sometimes', Rule::in([$page->template])] : ['required', Rule::in(self::TEMPLATES)],
             'sort_order' => ['nullable', 'integer', 'min:0', 'max:9999'],
             'sections' => ['required', 'array', 'min:1', 'max:80'],
             'sections.*' => ['array'],
@@ -141,10 +141,16 @@ class ReusableSectionController extends Controller
             unset($validated[$key]);
         }
         unset($validated['sections'], $validated['add_section_type']);
+        if ($page) unset($validated['template']);
         $validated['status'] = $request->boolean('status');
         $validated['sort_order'] = (int) ($validated['sort_order'] ?? 0);
         $validated['is_cms_managed'] = true;
 
         return [$validated, $seo, $sections];
+    }
+
+    private function ownsPage(ContentPage $page): bool
+    {
+        return $page->is_cms_managed && ($page->template === 'global' || $page->slug === 'get-a-free-quote');
     }
 }

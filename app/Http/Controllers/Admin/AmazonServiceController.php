@@ -6,6 +6,7 @@ use App\Helpers\SeoHelper;
 use App\Http\Controllers\Controller;
 use App\Models\ContentPage;
 use App\Support\FrontendSectionRegistry;
+use App\Support\PageTemplatePresets;
 use App\Support\SectionDocument;
 use App\Support\StaticPageOwnership;
 use Illuminate\Http\Request;
@@ -33,13 +34,13 @@ class AmazonServiceController extends Controller
         ]);
     }
 
-    public function create()
+    public function create(Request $request)
     {
         return $this->form(new ContentPage([
             'status' => true,
             'template' => 'amazon-service',
             'is_cms_managed' => true,
-        ]));
+        ]), $request->query('preset') === PageTemplatePresets::AMAZON ? PageTemplatePresets::AMAZON : null);
     }
 
     public function store(Request $request)
@@ -58,14 +59,14 @@ class AmazonServiceController extends Controller
 
     public function edit(ContentPage $contentPage)
     {
-        abort_unless($contentPage->is_cms_managed, 404);
+        abort_unless($contentPage->is_cms_managed && $contentPage->template === 'amazon-service', 404);
         $contentPage->load(['contentBlocks.fields', 'seo']);
         return $this->form($contentPage);
     }
 
     public function update(Request $request, ContentPage $contentPage)
     {
-        abort_unless($contentPage->is_cms_managed, 404);
+        abort_unless($contentPage->is_cms_managed && $contentPage->template === 'amazon-service', 404);
         [$data, $seo, $sections] = $this->validated($request, $contentPage);
 
         DB::transaction(function () use ($contentPage, $data, $seo, $sections) {
@@ -79,14 +80,17 @@ class AmazonServiceController extends Controller
 
     public function destroy(ContentPage $contentPage)
     {
-        abort_unless($contentPage->is_cms_managed, 404);
+        abort_unless($contentPage->is_cms_managed && $contentPage->template === 'amazon-service', 404);
         $contentPage->delete();
         return redirect()->route('admin.amazon-services.index')->with('success', 'Amazon service page deleted.');
     }
 
-    private function form(ContentPage $page)
+    private function form(ContentPage $page, ?string $selectedPreset = null)
     {
         $sections = $page->exists ? SectionDocument::forEditor($page) : [];
+        if (! $page->exists && $selectedPreset === PageTemplatePresets::AMAZON) {
+            $sections = PageTemplatePresets::sections($selectedPreset);
+        }
         if ($sections === []) {
             $sections[] = SectionDocument::blankSection('sertHero', $page);
         }
@@ -99,6 +103,7 @@ class AmazonServiceController extends Controller
             'sections' => old('sections', $sections),
             'sectionTypes' => FrontendSectionRegistry::types(),
             'seo' => $page->seo,
+            'selectedPreset' => $selectedPreset,
         ]);
     }
 
@@ -113,7 +118,7 @@ class AmazonServiceController extends Controller
                 Rule::notIn(StaticPageOwnership::SLUGS),
                 Rule::unique('content_pages', 'slug')->ignore($page?->id),
             ],
-            'template' => ['required', Rule::in(self::TEMPLATES)],
+            'template' => $page ? ['sometimes', Rule::in([$page->template])] : ['required', Rule::in(self::TEMPLATES)],
             'sort_order' => ['nullable', 'integer', 'min:0', 'max:9999'],
             'sections' => ['required', 'array', 'min:1', 'max:80'],
             'sections.*' => ['array'],
@@ -136,6 +141,7 @@ class AmazonServiceController extends Controller
             unset($validated[$key]);
         }
         unset($validated['sections'], $validated['add_section_type']);
+        if ($page) unset($validated['template']);
         $validated['status'] = $request->boolean('status');
         $validated['sort_order'] = (int) ($validated['sort_order'] ?? 0);
         $validated['is_cms_managed'] = true;

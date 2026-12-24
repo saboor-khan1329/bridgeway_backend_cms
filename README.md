@@ -285,7 +285,7 @@ cp .env.example .env
 
 - **Migrations**: Defines strict relations, unique indexes, cascading foreign keys, and JSONB fields for sections and schemas.
 - **Seeders**:
-  - `WebsiteContentSeeder`: Initializes 12 routable CMS pages, six global documents, nine Development services, and 16 blogs.
+  - `WebsiteContentSeeder`: Initializes 10 routable CMS pages, six global documents, eight Development services, and three blogs. It never changes existing records; use `php artisan content:apply-live` (preview, then `--force`) to bring an existing database in line with updated fixtures.
   - All 16 target Amazon and Web Development services are completely populated with structured content, pricing cards, sub-services, and FAQs.
 - To re-run seeders safely without destroying custom data:
   ```bash

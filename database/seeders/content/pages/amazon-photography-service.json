@@ -24,1267 +24,772 @@
         "og_description": "Boost Amazon sales with Bridgeway Digital's Amazon Product Photography Services. Experience global studios and the lowest turnaround times. Contact us now!",
         "og_type": "website",
         "og_url": "https://bridgewaydigital.com/amazon-photography-service",
-        "og_image": "/images/og/amazon-photography-service.jpg",
+        "og_image": "/images/og/bridgeway-digital.png",
         "twitter_card": "summary_large_image",
         "twitter_title": "Amazon Product Photography Services | Bridgeway Digital",
         "twitter_description": "Boost Amazon sales with Bridgeway Digital's Amazon Product Photography Services. Experience global studios and the lowest turnaround times. Contact us now!",
-        "twitter_image": "/images/og/amazon-photography-service.jpg"
+        "twitter_image": "/images/og/bridgeway-digital.png"
     },
     "images": [],
     "sections": [
         {
             "id": "hero",
-            "type": "sertHero",
+            "type": "amzHero",
             "enabled": true,
             "data": {
-                "title": "Amazon Photography Services",
-                "del": "Global Presence, Eye-Catching Visuals, Transparent Pricing",
-                "furtherDetail": "<strong>Not in the US? No worries!</strong> Our global Amazon photography services have your Amazon store covered! Our studios in the <strong>United States, Netherlands, United Kingdom,</strong> and <strong>Dubai</strong> have you covered internationally! <span>Reach out to an Amazon Expert</span> to discuss the most recent available dates and take the first step towards transforming your product images today!",
+                "title": "Amazon Product Photography Services",
+                "description": "Bridgeway Digital’s Amazon product photography services create high-resolution main images, lifestyle photos, and product infographics aligned with Amazon’s image requirements. We capture the details shoppers need to understand your products, build purchasing confidence, and choose your brand.",
+                "highlight": "Get professional product photography for Amazon, from shoot planning to final delivery.",
+                "points": [
+                    "Free photography quote",
+                    "US and international studios",
+                    "7–10 business day turnaround"
+                ],
+                "primaryButton": {
+                    "text": "Get My Free Photography Quote",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "View Our Portfolio",
+                    "href": "/portfolio"
+                },
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon Photography results shown as sales and growth charts"
+                }
+            }
+        },
+        {
+            "id": "stats",
+            "type": "amzStats",
+            "enabled": true,
+            "data": {
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
                 "logos": [
                     {
-                        "src": "/images/service/hero-logo-1.webp",
-                        "alt": "Partner logo",
-                        "width": 150,
-                        "height": 80
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
                     },
                     {
-                        "src": "/images/service/hero-logo-2.webp",
-                        "alt": "Partner logo",
-                        "width": 215,
-                        "height": 80
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
                     },
                     {
-                        "src": "/images/service/hero-logo-3.webp",
-                        "alt": "Partner logo",
-                        "width": 100,
-                        "height": 80
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
                     }
-                ],
-                "formContent": {
-                    "title": "Get a Free Amazon Store Audit!",
-                    "fields": {
-                        "fullName": {
-                            "label": "Full Name",
-                            "placeholder": "Full Name"
-                        },
-                        "email": {
-                            "label": "Email Address",
-                            "placeholder": "Your Email"
-                        },
-                        "phone": {
-                            "label": "Phone Number",
-                            "placeholder": "(201) 555-0123"
-                        },
-                        "products": {
-                            "label": "Number of Products Listed",
-                            "placeholder": "Please Select",
-                            "options": [
-                                {
-                                    "value": "1-10",
-                                    "label": "1-10"
-                                },
-                                {
-                                    "value": "11-50",
-                                    "label": "11-50"
-                                },
-                                {
-                                    "value": "51-100",
-                                    "label": "51-100"
-                                },
-                                {
-                                    "value": "100+",
-                                    "label": "100+"
-                                }
-                            ]
-                        },
-                        "country": {
-                            "label": "Country"
-                        },
-                        "storeUrl": {
-                            "label": "Website URL/Amazon Store URL",
-                            "placeholder": "Website URL/Amazon Store URL"
-                        },
-                        "budget": {
-                            "label": "Estimated Budget",
-                            "placeholder": "Select Price",
-                            "options": [
-                                {
-                                    "value": "$0 - $500",
-                                    "label": "$0 - $500"
-                                },
-                                {
-                                    "value": "$500 - $1000",
-                                    "label": "$500 - $1000"
-                                },
-                                {
-                                    "value": "$1000 - $5000",
-                                    "label": "$1000 - $5000"
-                                },
-                                {
-                                    "value": "$5000+",
-                                    "label": "$5000+"
-                                }
-                            ]
-                        },
-                        "expectations": {
-                            "label": "What are your expectations from us?",
-                            "placeholder": "Let's break the ice. Write in as much detail as you want."
-                        }
-                    },
-                    "complimentaryTitle": "Complimentary Audit Includes:",
-                    "complimentaryItems": [
-                        "Keyword Research",
-                        "Growth Potential",
-                        "Expert Recommendations"
-                    ],
-                    "ratings": [
-                        {
-                            "label": "Rated 5/5 stars",
-                            "icon": "/images/service/clutch-review-icon.webp",
-                            "stars": "/images/service/clutch-review-star.webp"
-                        },
-                        {
-                            "label": "Rated 5/5 stars",
-                            "icon": "/images/service/clutch-review-icon.webp",
-                            "stars": "/images/service/clutch-review-star.webp"
-                        }
-                    ],
-                    "submitText": "SUBMIT"
-                }
+                ]
             }
         },
         {
-            "id": "sert-slider",
-            "type": "sertSlider",
+            "id": "gaps",
+            "type": "amzGaps",
             "enabled": true,
             "data": {
-                "sliderSettings": {
-                    "delay": 2000
-                },
-                "slides": [
+                "title": "Why Your Amazon Product Images Are Costing You Sales",
+                "description": "Poor product imagery can cost you clicks, purchases, and customer trust. Our Amazon product photography addresses visual weaknesses that prevent shoppers from discovering and confidently choosing your products.",
+                "columns": [
+                    "What You See",
+                    "Why It Happens",
+                    "How We Fix It"
+                ],
+                "rows": [
                     {
-                        "alignCenter": false,
-                        "items": [
-                            {
-                                "type": "text",
-                                "value": "$5M+",
-                                "label": "Revenue Driven"
-                            },
-                            {
-                                "type": "text",
-                                "value": "75+",
-                                "label": "Brands Managed"
-                            },
-                            {
-                                "type": "text",
-                                "value": "3.5M",
-                                "label": "Sessions Generated"
-                            },
-                            {
-                                "type": "text",
-                                "value": "10+",
-                                "label": "Impressions Created"
-                            },
-                            {
-                                "type": "text",
-                                "value": "1M+",
-                                "label": "Product Sold"
-                            }
+                        "cells": [
+                            "Your products receive impressions but few clicks",
+                            "Main images lack clarity and competitive visual appeal",
+                            "Create sharp, professionally composed main images"
                         ]
                     },
                     {
-                        "alignCenter": true,
-                        "items": [
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-1.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-2.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-3.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-4.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-5.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            }
+                        "cells": [
+                            "Shoppers visit your listings but hesitate to purchase",
+                            "Images fail to communicate features, dimensions, or usage",
+                            "Capture lifestyle shots, detailed close-ups, and informative graphics"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Your images are rejected or listings face suppression",
+                            "Product images fail to meet Amazon's requirements",
+                            "Prepare images according to applicable Amazon image guidelines"
                         ]
                     }
                 ]
             }
         },
         {
-            "id": "two-col",
-            "type": "sertTwoColumn",
+            "id": "services",
+            "type": "amzServices",
             "enabled": true,
             "data": {
-                "MainTitle": "Amazon Photography Agency That Caters To Amazon Stores Across The Globe!",
-                "twColData": {
-                    "title": "Hero Product Photography",
-                    "tags": "Iconic Shots, Unforgettable Impressions",
-                    "description": "Craft the central showcase of your Amazon listings with our Hero Product Photography. We capture the essence of your products in high-definition, making them the hero of their own story. Perfect for grabbing attention and making a strong first impression.",
-                    "image": {
-                        "url": "/images/amazon-photography-service/hero-product-img.webp",
-                        "alt": "Hero Product Photography"
-                    }
-                }
-            }
-        },
-        {
-            "id": "sert-two-column",
-            "type": "sertTwoColumn",
-            "enabled": true,
-            "data": {
-                "twColData": {
-                    "title": "White Background Photography",
-                    "tags": "Clean Presentation, Enhanced Focus",
-                    "description": "Achieve a sleek, professional look with our White Background Photography. This service emphasizes your product’s features without any distractions, aligning with Amazon’s image requirements for a polished and concise presentation.",
-                    "image": {
-                        "url": "/images/amazon-photography-service/white-bg-photography-img.webp",
-                        "alt": "Hero Product Photography"
-                    }
+                "title": "Professional Product Photography for Amazon Listings",
+                "description": "Our Amazon product photography services deliver the visual assets your listings need, from clear product shots to engaging creative content that supports purchasing decisions.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
                 },
-                "reverse": true
-            }
-        },
-        {
-            "id": "sert-two-column-2",
-            "type": "sertTwoColumn",
-            "enabled": true,
-            "data": {
-                "twColData": {
-                    "title": "Lifestyle Photography",
-                    "tags": "Realistic Settings, Enhanced Appeal",
-                    "description": "Connect with your customers by placing your products in everyday life scenarios. Our Lifestyle Photography helps potential buyers visualize your products in use, enhancing relatability and boosting buyer confidence.",
-                    "image": {
-                        "url": "/images/amazon-photography-service/lifestyle-img.webp",
-                        "alt": "Hero Product Photography"
-                    }
-                }
-            }
-        },
-        {
-            "id": "sert-two-column-3",
-            "type": "sertTwoColumn",
-            "enabled": true,
-            "data": {
-                "twColData": {
-                    "title": "Product Infographic Photography",
-                    "tags": "Informative Visuals, Increased Understanding",
-                    "description": "Combine compelling imagery with crucial information using our Product Infographic Photography. These images highlight key features, benefits, and comparisons, educating your audience quickly and effectively, thus increasing the likelihood of purchase decisions.",
-                    "image": {
-                        "url": "/images/amazon-photography-service/product-infographic-img.webp",
-                        "alt": "Hero Product Photography"
-                    }
-                },
-                "reverse": true
-            }
-        },
-        {
-            "id": "sert-two-column-4",
-            "type": "sertTwoColumn",
-            "enabled": true,
-            "data": {
-                "twColData": {
-                    "title": "Amazon Product Videography",
-                    "tags": "Dynamic Display, Engaging Experience",
-                    "description": "Bring your products to life with our Amazon Product Videography. Capture the dynamics of your product through motion, providing an in-depth view that still images cannot match. Ideal for demonstrating functionality, showcasing features, and conveying quality through high-resolution video.",
-                    "image": {
-                        "url": "/images/amazon-photography-service/amazon-product-img.webp",
-                        "alt": "Hero Product Photography"
-                    }
-                }
-            }
-        },
-        {
-            "id": "port-tabs",
-            "type": "portTabs",
-            "enabled": true,
-            "data": {
-                "heading": "Our Designers’ Wall of Fame",
-                "description": "Presenting some brands that we’ve worked for with designs that",
-                "tabs": [
-                    {
-                        "id": "hero product",
-                        "label": "Hero Product",
-                        "items": [
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/hero-product-01.webp",
-                                "previewSrc": "/images/amazon-photography-service/hero-product-01.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/hero-product-02.webp",
-                                "previewSrc": "/images/amazon-photography-service/hero-product-02.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/hero-product-03.webp",
-                                "previewSrc": "/images/amazon-photography-service/hero-product-03.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/hero-product-04.webp",
-                                "previewSrc": "/images/amazon-photography-service/hero-product-04.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/hero-product-05.webp",
-                                "previewSrc": "/images/amazon-photography-service/hero-product-05.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/hero-product-06.webp",
-                                "previewSrc": "/images/amazon-photography-service/hero-product-06.webp"
-                            }
-                        ]
-                    },
-                    {
-                        "id": "white background",
-                        "label": "White Background",
-                        "items": [
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/white-bg-01.webp",
-                                "previewSrc": "/images/amazon-photography-service/white-bg-01.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/white-bg-02.webp",
-                                "previewSrc": "/images/amazon-photography-service/white-bg-02.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/white-bg-03.webp",
-                                "previewSrc": "/images/amazon-photography-service/white-bg-03.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/white-bg-04.webp",
-                                "previewSrc": "/images/amazon-photography-service/white-bg-04.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/white-bg-05.webp",
-                                "previewSrc": "/images/amazon-photography-service/white-bg-05.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/white-bg-06.webp",
-                                "previewSrc": "/images/amazon-photography-service/white-bg-06.webp"
-                            }
-                        ]
-                    },
-                    {
-                        "id": "infographics",
-                        "label": "Infographics",
-                        "items": [
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/infographic-01.webp",
-                                "previewSrc": "/images/amazon-photography-service/infographic-01.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/infographic-02.webp",
-                                "previewSrc": "/images/amazon-photography-service/infographic-02.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/infographic-03.webp",
-                                "previewSrc": "/images/amazon-photography-service/infographic-03.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/infographic-04.webp",
-                                "previewSrc": "/images/amazon-photography-service/infographic-04.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/infographic-05.webp",
-                                "previewSrc": "/images/amazon-photography-service/infographic-05.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/infographic-06.webp",
-                                "previewSrc": "/images/amazon-photography-service/infographic-06.webp"
-                            }
-                        ]
-                    },
-                    {
-                        "id": "brand content",
-                        "label": "Enhanced Brand Content",
-                        "items": [
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/brand-content-01.webp",
-                                "previewSrc": "/images/amazon-photography-service/brand-content-01.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/brand-content-02.webp",
-                                "previewSrc": "/images/amazon-photography-service/brand-content-02.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/brand-content-03.webp",
-                                "previewSrc": "/images/amazon-photography-service/brand-content-03.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/brand-content-04.webp",
-                                "previewSrc": "/images/amazon-photography-service/brand-content-04.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/brand-content-05.webp",
-                                "previewSrc": "/images/amazon-photography-service/brand-content-05.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/brand-content-06.webp",
-                                "previewSrc": "/images/amazon-photography-service/brand-content-06.webp"
-                            }
-                        ]
-                    },
-                    {
-                        "id": "life style",
-                        "label": "Lifestyle",
-                        "items": [
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/lifestyle-01.webp",
-                                "previewSrc": "/images/amazon-photography-service/lifestyle-01.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/lifestyle-02.webp",
-                                "previewSrc": "/images/amazon-photography-service/lifestyle-02.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/lifestyle-03.webp",
-                                "previewSrc": "/images/amazon-photography-service/lifestyle-03.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/lifestyle-04.webp",
-                                "previewSrc": "/images/amazon-photography-service/lifestyle-04.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/lifestyle-05.webp",
-                                "previewSrc": "/images/amazon-photography-service/lifestyle-05.webp"
-                            },
-                            {
-                                "type": "image",
-                                "imgSrc": "/images/amazon-photography-service/lifestyle-06.webp",
-                                "previewSrc": "/images/amazon-photography-service/lifestyle-06.webp"
-                            }
-                        ]
-                    },
-                    {
-                        "id": "videography",
-                        "label": "Videography",
-                        "items": [
-                            {
-                                "type": "video",
-                                "videoSrc": "/videos/amazon-photography-service/videography-01.mp4",
-                                "thumbnail": "/videos/amazon-photography-service/videography-thumb-01.webp"
-                            },
-                            {
-                                "type": "video",
-                                "videoSrc": "/videos/amazon-photography-service/videography-02.mp4",
-                                "thumbnail": "/videos/amazon-photography-service/videography-thumb-02.webp"
-                            },
-                            {
-                                "type": "video",
-                                "videoSrc": "/videos/amazon-photography-service/videography-03.mp4",
-                                "thumbnail": "/videos/amazon-photography-service/videography-thumb-03.webp"
-                            },
-                            {
-                                "type": "video",
-                                "videoSrc": "/videos/amazon-photography-service/videography-04.mp4",
-                                "thumbnail": "/videos/amazon-photography-service/videography-thumb-04.webp"
-                            },
-                            {
-                                "type": "video",
-                                "videoSrc": "/videos/amazon-photography-service/videography-05.mp4",
-                                "thumbnail": "/videos/amazon-photography-service/videography-thumb-05.webp"
-                            },
-                            {
-                                "type": "video",
-                                "videoSrc": "/videos/amazon-photography-service/videography-06.mp4",
-                                "thumbnail": "/videos/amazon-photography-service/videography-thumb-06.webp"
-                            }
-                        ]
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ser-call",
-            "type": "serCall",
-            "enabled": true,
-            "data": {
-                "contactOptions": [
-                    {
-                        "icon": "/images/service/SerCallbox-icon-1.svg",
-                        "eyebrow": "Toll Free",
-                        "label": "{{contact.phone.display}}",
-                        "href": "{{contact.phone.href}}"
-                    },
-                    {
-                        "icon": "/images/service/SerCallbox-icon-2.svg",
-                        "eyebrow": "Request",
-                        "label": "Call Back"
-                    },
-                    {
-                        "icon": "/images/service/SerCallbox-icon-3.svg",
-                        "eyebrow": "Start a",
-                        "label": "Live Chat"
-                    }
-                ],
-                "heading": "Need Top-Quality Amazon Photography Services ASAP? We're Ready to Capture Your Vision!",
-                "description": "Whether you're launching a new product or aiming to elevate your current listings, our Amazon photography specialists are on standby to prioritize your project. Capture the perfect shots to boost your sales call us now to get started!"
-            }
-        },
-        {
-            "id": "revenue-calculate",
-            "type": "revenueCalculate",
-            "enabled": true,
-            "data": {
-                "titleBefore": "Professional Amazon Photography Starting ",
-                "titleHighlight": "At Your Preferred Rate!",
-                "description": "Enhance your Amazon store’s appeal with tailored Amazon Photography Services. Boost your sales and make your products stand out.",
-                "descriptionHighlight": "Start today!",
-                "list": [
-                    "Global Photography Services",
-                    "High-Resolution Images",
-                    "Fast Turnaround Times",
-                    "Compliance with Amazon Guidelines",
-                    "Studios in the US, UK, Netherlands, and Dubai"
-                ],
-                "btn": {
-                    "text": "Get a Quote",
-                    "href": "/get-a-free-quote?amazon=1&service=Marketing"
-                }
-            }
-        },
-        {
-            "id": "sert-card",
-            "type": "sertCard",
-            "enabled": true,
-            "data": {
-                "title": "What you get working with BridgeWay Digtal",
                 "cards": [
                     {
-                        "image": {
-                            "src": "/website/images/expanding-ecommerce-to-global-markets.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Expanding ecommerce to global markets"
-                        },
-                        "title": "Global Photography Services",
-                        "description": "Expand your reach effortlessly. Capture high-quality images that resonate with customers worldwide, thanks to our comprehensive international photography capabilities."
+                        "title": "White Background Product Photography",
+                        "description": "We capture products against pure white backgrounds with accurate framing, lighting, and detail aligned with Amazon’s main image requirements.",
+                        "linkText": "Enhance My Main Images",
+                        "linkHref": "#contact"
                     },
                     {
-                        "image": {
-                            "src": "/website/images/scale-when-required-for-business-growth-and-scalability.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Scale when required for business growth and scalability"
-                        },
-                        "title": "Scalable Solutions",
-                        "description": "Adapt to your needs efficiently. Whether you’re launching a single product or an entire line, our services scale to meet your demands, ensuring consistent quality."
+                        "title": "Lifestyle and Model Photography",
+                        "description": "We photograph products in realistic settings with relevant models and props to demonstrate everyday usage and connect with shoppers.",
+                        "linkText": "Create My Lifestyle Images",
+                        "linkHref": "#contact"
                     },
                     {
-                        "image": {
-                            "src": "/website/images/navigating-amazon-with-ease-for-effective-seller-strategies.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Navigating Amazon with ease for effective seller strategies"
-                        },
-                        "title": "Fast Turnaround Times",
-                        "description": "Accelerate your product launches. Benefit from our quick and efficient photography services, helping you get your products to market faster."
-                    }
-                ]
-            }
-        },
-        {
-            "id": "packages",
-            "type": "sertPackages",
-            "enabled": true,
-            "data": {
-                "title": "Amazon Photography Services Tailored To your Needs",
-                "description": "An in-depth dive into the amazon marketing packages, showcasing deliverables and fixed pricing for each model.",
-                "packages": [
-                    {
-                        "title": "Amazon Product Photography",
-                        "price": "",
-                        "priceDuration": "/Month",
-                        "oldPrice": "",
-                        "discountText": "",
-                        "listTitle": "",
-                        "features": [
-                            "High-Resolution Images",
-                            "White Background Shots",
-                            "Lifestyle Photography",
-                            "360-Degree Views",
-                            "Detailed Close-Ups",
-                            "Creative Angles",
-                            "Image Retouching",
-                            "Color Correction",
-                            "Shadow and Reflection Effects",
-                            "Infographic Images",
-                            "Group Shots",
-                            "Size and Scale Comparison",
-                            "Usage Scenarios",
-                            "Packaging Shots",
-                            "Model Photography"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Get A Quote",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=1500&package-type=standard&service=Marketing"
-                            }
-                        ]
+                        "title": "Multi-Angle and Detailed Close-Up Shots",
+                        "description": "We capture multiple product angles and close-up details to showcase materials, construction, textures, and features customers cannot physically inspect.",
+                        "linkText": "Showcase My Product Details",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "Amazon EBC Photography",
-                        "price": "",
-                        "priceDuration": "/Month",
-                        "oldPrice": "",
-                        "discountText": "",
-                        "listTitle": "",
-                        "features": [
-                            "High-Resolution Enhanced Content",
-                            "Lifestyle Images",
-                            "Detailed Infographics",
-                            "Comparison Charts",
-                            "Custom Graphics",
-                            "Background Variations",
-                            "Before and After Shots",
-                            "Step-by-Step Usage Images",
-                            "Product Feature Highlights",
-                            "Text Overlays",
-                            "Brand Storytelling Images",
-                            "Warranty and Guarantee Badges",
-                            "Custom Icons",
-                            "Seasonal Themes",
-                            "Image Optimization for Mobile"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Get A Quote",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=4500&package-type=bussiness&service=Marketing"
-                            }
-                        ]
+                        "title": "Product Infographics and Dimension Images",
+                        "description": "We combine photography with informative graphics to communicate product benefits, dimensions, specifications, and key selling points at a glance.",
+                        "linkText": "Design My Product Infographics",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "Amazon Storefront Photographys",
-                        "price": "",
-                        "priceDuration": "/Month",
-                        "oldPrice": "",
-                        "discountText": "",
-                        "listTitle": "",
-                        "features": [
-                            "High-Resolution Banner Images",
-                            "Brand Storytelling",
-                            "Lifestyle Imagery",
-                            "Product Collections",
-                            "Custom Graphics and Text",
-                            "Infographic Integration",
-                            "Promotional Banners",
-                            "Visual Navigation Aids",
-                            "Background and Context Shots",
-                            "Feature Highlights",
-                            "Customer Testimonials",
-                            "Interactive Elements",
-                            "Seasonal and Event Themes",
-                            "Usage Scenarios",
-                            "High-Quality Consistency"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Get A Quote",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=4500&package-type=enterprise&service=Marketing"
-                            }
-                        ]
+                        "title": "Packaging and Group Photography",
+                        "description": "We photograph packaging, product bundles, and included accessories to help shoppers understand exactly what they receive with their purchase.",
+                        "linkText": "Capture My Product Packaging",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "Amazon Product Videography",
-                        "price": "",
-                        "priceDuration": "/Month",
-                        "oldPrice": "",
-                        "discountText": "",
-                        "listTitle": "",
-                        "features": [
-                            "High-Definition Video",
-                            "Product Demonstration",
-                            "360-Degree Video",
-                            "Lifestyle Video",
-                            "Instructional Videos",
-                            "Testimonial Videos",
-                            "Feature Highlight Videos",
-                            "Unboxing Videos",
-                            "Comparison Videos",
-                            "Promotional Clips",
-                            "Animated Graphics",
-                            "Voiceover Narration",
-                            "Background Music",
-                            "Subtitle Integration",
-                            "Video Optimization"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Get A Quote",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=4500&package-type=enterprise&service=Marketing"
-                            }
-                        ]
+                        "title": "360-Degree Product Photography",
+                        "description": "We capture products from multiple perspectives to create detailed 360-degree visual assets that demonstrate their design, shape, and construction.",
+                        "linkText": "Explore 360-Degree Photography",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "Amazon 3D Rendering",
-                        "price": "",
-                        "priceDuration": "/Month",
-                        "oldPrice": "",
-                        "discountText": "",
-                        "listTitle": "",
-                        "features": [
-                            "High-Resolution 3D Models",
-                            "360-Degree Rotation",
-                            "Photorealistic Textures",
-                            "Detailed Close-Ups",
-                            "Exploded Views",
-                            "Interactive Elements",
-                            "Product Customization",
-                            "Realistic Lighting",
-                            "Background Customization",
-                            "Usage Scenarios",
-                            "Augmented Reality Compatibility",
-                            "Virtual Staging",
-                            "Animation",
-                            "Real-Time Rendering",
-                            "Platform Optimization"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Get A Quote",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=4500&package-type=enterprise&service=Marketing"
-                            }
-                        ]
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-cta",
-            "type": "sertCta",
-            "enabled": true,
-            "data": {
-                "beforeFirstTag": "With BridgeWay Digital, your Amazon Product Photography gets ",
-                "firstTag": {
-                    "text": "Featured Pack",
-                    "href": "#hero"
-                },
-                "betweenFirstSecondTag": " , giving you an unfair advantage of 3x returns in ",
-                "secondTag": {
-                    "text": "Comparison",
-                    "href": "#benefits"
-                },
-                "betweenSecondThirdTag": " to our counterparts, all whilst starting at your preferred! ",
-                "thirdTag": {
-                    "text": "price",
-                    "href": "#packages"
-                },
-                "icons": {
-                    "arrowIcon": "/images/service/SertCta-arrow-icon.svg",
-                    "starIcon": "/images/service/ser-star-icon.svg",
-                    "diamondIcon": "/images/service/ser-dimond-icon.svg",
-                    "heartIcon": "/images/service/ser-heart-icon.svg"
-                }
-            }
-        },
-        {
-            "id": "perform-card",
-            "type": "performCard",
-            "enabled": true,
-            "data": {
-                "heading": "Transform Your Amazon Product Photography Today!",
-                "detail": "Discover Our Proven Process for Creating High-Impact, Conversion-Driven Images for Your Amazon Listings!",
-                "cardContent": [
-                    {
-                        "icon": "/website/images/initial-consultation-icon-representing-the-start-of-a-project.webp",
-                        "title": "Initial Consultation",
-                        "desc": "We begin with a comprehensive discussion about your business objectives, product specifications, and brand vision to customize our photography approach to your needs."
+                        "title": "Image Retouching and Color Correction",
+                        "description": "We refine product images through background removal, color correction, and professional retouching while preserving accurate product appearance and details.",
+                        "linkText": "Improve My Product Images",
+                        "linkHref": "#contact"
                     },
                     {
-                        "icon": "/website/images/market-analysis-icon-showcasing-business-data-insights.webp",
-                        "title": "Pre-Shoot Planning",
-                        "desc": "Our team conducts in-depth research to understand your target market and competition. We develop a detailed shot list, styling guide, and storyboard that align with your brand and product features."
-                    },
-                    {
-                        "icon": "/website/images/strategic-planning-for-business-growth-and-development.webp",
-                        "title": "Product Preparation",
-                        "desc": "Once we receive your products, we meticulously prepare them for the shoot. This includes cleaning, assembling, and setting up the perfect lighting and background to enhance each shot."
-                    },
-                    {
-                        "icon": "/website/images/brand-registry-representing-amazon-brand-protection.webp",
-                        "title": "Professional Photo Shoot",
-                        "desc": "In our state-of-the-art studios, we capture high-resolution images of your products from multiple angles. Our experienced photographers ensure each shot meets Amazon’s guidelines and showcases your product’s best features."
-                    },
-                    {
-                        "icon": "/website/images/a-content-showcasing-enhanced-product-pages.webp",
-                        "title": "Post-Production Editing",
-                        "desc": "Our expert editors enhance the images through color correction, retouching, and background removal. We ensure each photo is polished and optimized for Amazon’s platform, highlighting your product’s unique selling points."
-                    },
-                    {
-                        "icon": "/website/images/product-launch-symbolizing-product-introduction.webp",
-                        "title": "Final Delivery and Feedback",
-                        "desc": "We deliver high-resolution, Amazon-ready images along with a comprehensive report on the shoot. We also provide an opportunity for feedback and revisions to ensure complete satisfaction with the final product."
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-cta-two",
-            "type": "sertCtaTwo",
-            "enabled": true,
-            "data": {
-                "title": "Gain the BridgeWay Digital advantage, Get a Custom Quote Today!",
-                "button": {
-                    "url": "/get-a-free-quote?amazon=1&service=Marketing",
-                    "text": "Get Your Free Proposal"
-                },
-                "bgImg": {
-                    "src": "/images/service/SertCtaTwo-bg.webp",
-                    "alt": "sertCtaTwo-bg"
-                }
-            }
-        },
-        {
-            "id": "sert-content",
-            "type": "sertContent",
-            "enabled": true,
-            "data": {
-                "heading": "Feature-Packed Amazon Product Photography Services to Highlight Your Listings Real Potential!",
-                "secContent": [
-                    {
-                        "title": "High-Resolution Images",
-                        "textOne": "Crystal Clear Quality, Every Time",
-                        "color": "#F33B3E",
-                        "textTwo": "Capture the finest details with our high-resolution images. In the competitive Amazon marketplace, the clarity and quality of your product photos can make all the difference. Our professional photographers use state-of-the-art cameras and equipment to shoot high-resolution images that meet and exceed Amazon’s requirements. These images showcase your product in stunning detail, allowing potential buyers to see the quality and craftsmanship up close.",
-                        "imgSrc": "/website/images/high-resolution-images-representing-crisp-and-clear-visuals.webp"
-                    },
-                    {
-                        "title": "360-Degree Views",
-                        "textOne": "Interactive and Engaging Displays",
-                        "color": "#FFB703",
-                        "textTwo": "Give your customers a comprehensive view of your products with our 360-degree photography. These interactive images allow potential buyers to explore your product from every angle, enhancing their shopping experience and boosting confidence in their purchase. By providing a complete visual tour, 360-degree views help to highlight every detail and feature of your product, giving a more realistic representation than static images.",
-                        "imgSrc": "/website/images/360-degree-view-image-representing-interactive-user-interface-design.webp"
-                    },
-                    {
-                        "title": "Color Accuracy",
-                        "textOne": "True-to-Life Representation",
-                        "color": "#FF763A",
-                        "textTwo": "Ensure your product images accurately reflect the true colors of your items with our expert color accuracy techniques. In online shopping, the disparity between the product image and the actual product can lead to customer dissatisfaction and increased return rates. Our professional photographers and editors use advanced color calibration tools and techniques to ensure that the colors in your images are as true-to-life as possible.",
-                        "imgSrc": "/website/images/color-accuracy-scale-for-design-consistency.webp"
-                    },
-                    {
-                        "title": "Fast Turnaround Times",
-                        "textOne": "Quick Delivery Without Compromising Quality",
-                        "color": "#626BFF",
-                        "textTwo": "Speed is crucial in the fast-paced world of e-commerce, and at BridgeWay Digital, we understand the need for timely delivery of high-quality product images. Our efficient workflow ensures that you receive your professionally shot and edited images promptly, allowing you to get your products listed and sold faster. We prioritize both speed and quality, ensuring that your urgent timelines are met without compromising the excellence of the final product.",
-                        "imgSrc": "/website/images/animated-key-1-design-sample.webp"
-                    },
-                    {
-                        "title": "Post-Production Enhancements",
-                        "textOne": "Refined and Polished for Maximum Impact",
-                        "color": "#00A6F6",
-                        "textTwo": "Transform your raw product photos into polished, professional images with our post-production enhancements. Our skilled editors use advanced software and techniques to perform meticulous retouching, color correction, background removal, and other enhancements that elevate the quality of your images. These post-production processes ensure that your product photos are not only visually appealing but also optimized to meet Amazon's stringent image requirements.",
-                        "imgSrc": "/website/images/post-production-enhancements-for-video-editing-and-effects.webp"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-ticker",
-            "type": "sertTicker",
-            "enabled": true,
-            "data": {
-                "heading": "Transform Your Product Images – Get Results Beyond Expectations!",
-                "description": "Partner with BridgeWay Digital to experience remarkable improvements in your Amazon listings' performance. Elevate your product images and see tangible results in engagement, customer satisfaction, and sales. Your journey to visual excellence starts here!",
-                "tabContent": [
-                    {
-                        "title": 300,
-                        "sign": "+",
-                        "unit": "%",
-                        "text": "Increase in Product Engagement"
-                    },
-                    {
-                        "title": 50,
-                        "sign": "-",
-                        "unit": "%",
-                        "text": "Reduction in Return Rates"
-                    },
-                    {
-                        "title": 120,
-                        "sign": "+",
-                        "unit": "%",
-                        "text": "Boost in Conversion Rates"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "made-the-choice",
-            "type": "madeTheChoice",
-            "enabled": true,
-            "data": {
-                "MainTitle": "Leading Amazon Stores That Made The Choice You’re Still Thinking About!",
-                "headingclass": "sub-heading-two sub-heading-two-width",
-                "MadeTheChoiceData": [
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-1.webp",
-                        "textone": ">1.3M",
-                        "texttwo": "Views"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-2.webp",
-                        "textone": "3X",
-                        "texttwo": "Faster Time to Launch"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-3.webp",
-                        "textone": "27%",
-                        "texttwo": "Traffic Increases"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-4.webp",
-                        "textone": "4X",
-                        "texttwo": "Faster Speed to Market"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-ppc-accordion",
-            "type": "sertPpcAccordion",
-            "enabled": true,
-            "data": {
-                "heading": "How YOU Benefit From Our Amazon Photography Service",
-                "description": "Imagine a world where the complexities of product photography are no longer your concern—where we manage every detail, and you reap the rewards of stunning, high-converting images.",
-                "data": [
-                    {
-                        "id": 0,
-                        "title": "Stress-Free Photography Management",
-                        "icon": "/images/service/amazon-accordion-icon.svg",
-                        "contentTitle": "Effortless Visual Mastery",
-                        "contentDesc": "Imagine a world where the complexities of product photography are no longer your concern—where we manage every detail, and you reap the rewards of stunning, high-converting images.",
-                        "image": "/images/service/tech-edge-accordion-img.webp"
-                    },
-                    {
-                        "id": 1,
-                        "title": "Competitive Edge",
-                        "icon": "/images/service/amazon-accordion-icon-2.svg",
-                        "contentTitle": "Stand Out with Ease",
-                        "contentDesc": "Outshine the competition with our expert photography services and innovative visual strategies. Watch your products capture attention and your brand soar ahead.",
-                        "image": "/images/service/custom-sol-accordion-img.webp"
-                    },
-                    {
-                        "id": 2,
-                        "title": "Personalized Support",
-                        "icon": "/images/service/amazon-accordion-icon-3.svg",
-                        "contentTitle": "Tailored for Visual Success",
-                        "contentDesc": "Every aspect of our service is customized for you, ensuring that each photography challenge is met with a bespoke solution designed to highlight your products’ unique features.",
-                        "image": "/images/service/stream-operation-accordion-img.webp"
-                    },
-                    {
-                        "id": 3,
-                        "title": "More Free Time",
-                        "icon": "/images/service/amazon-accordion-icon-4.svg",
-                        "contentTitle": "Unlock Extra Hours",
-                        "contentDesc": "Gain back valuable hours as we handle the intricacies of product photography. Use your newfound time for growth, creativity, or relaxation—your choice.",
-                        "image": "/images/service/time-efficient-accordion-img.webp"
-                    },
-                    {
-                        "id": 4,
-                        "title": "Expert Guidance",
-                        "icon": "/images/service/amazon-accordion-icon.svg",
-                        "contentTitle": "Your Visual Navigator",
-                        "contentDesc": "Navigate the complexities of Amazon’s image requirements with our expert guidance at your side. We ensure your path to visual success with every decision, securing your place at the top.",
-                        "image": "/images/service/expert-insight-accordion-img.webp"
+                        "title": "Product Videography and 3D Rendering",
+                        "description": "We create product demonstration videos and realistic 3D renders that explain functionality, showcase features, and communicate complex product details.",
+                        "linkText": "Explore Video and 3D Solutions",
+                        "linkHref": "#contact"
                     }
                 ]
             }
         },
         {
             "id": "benefits",
-            "type": "benefits",
+            "type": "amzBenefits",
             "enabled": true,
             "data": {
-                "title": "Showcase Your Products To The World With The Bridgeway Digital Advantage",
+                "title": "Amazon Product Image Requirements We Follow",
+                "description": "Our Amazon product photography follows applicable image guidelines to support listing compliance, accurate product representation, and a consistent shopping experience across Amazon.",
                 "cards": [
                     {
-                        "image": {
-                            "src": "/website/images/bwd-logo-black-design-for-brand-identification.svg",
-                            "width": 180,
-                            "height": 29,
-                            "alt": "BWD logo black design for brand identification"
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Pure White Main Image Background",
+                        "description": "We use pure white backgrounds (RGB 255, 255, 255) for main images where Amazon requires them."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Correct Product Framing",
+                        "description": "We frame your product to occupy approximately 85% of the main image without cropping essential details."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "High Resolution and Zoom Functionality",
+                        "description": "We prepare high-resolution images with at least 1,000 pixels on the longest side to support zoom functionality."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Accurate Product Representation",
+                        "description": "We preserve actual product colors, proportions, textures, and quantities to ensure images accurately represent what customers receive."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Supported Image File Formats",
+                        "description": "We deliver images in Amazon-supported file formats, such as JPEG, with suitable dimensions and image quality."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Category-Specific Image Guidelines",
+                        "description": "We follow applicable category requirements for product presentation, packaging, backgrounds, and visual elements to reduce rejection risks."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
+                    }
+                ],
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
                         },
-                        "list": [
-                            "Precision Photography Tailored for Amazon.",
-                            "Cost-Effective Photography Solutions.",
-                            "Advanced Image Editing for Superior Quality.",
-                            "Customized Support from Photography Experts."
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
+                }
+            }
+        },
+        {
+            "id": "proof",
+            "type": "amzProof",
+            "enabled": true,
+            "data": {
+                "title": "We don’t promise performance — we prove it.",
+                "slides": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
+                    }
+                ],
+                "button": {
+                    "text": "Let's Plan Your Photoshoot",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "type": "amzSteps",
+            "enabled": true,
+            "data": {
+                "title": "From Product Sample to Amazon-Ready Images",
+                "paragraphs": [
+                    "Our Amazon product photography service starts with understanding your brand, product features, and visual requirements.",
+                    "From receiving your product samples to delivering finished images, we coordinate every production stage to maintain consistent quality."
+                ],
+                "steps": [
+                    {
+                        "title": "Creative Brief and Shot Planning",
+                        "description": "We review your products, target audience, and competitors to develop a tailored shot list."
+                    },
+                    {
+                        "title": "Product Delivery and Preparation",
+                        "description": "We coordinate product delivery and prepare your samples for photography through cleaning, assembly, and styling."
+                    },
+                    {
+                        "title": "Professional Studio Photography",
+                        "description": "Our photographers capture the planned images using professional lighting, equipment, and product-specific compositions."
+                    },
+                    {
+                        "title": "Editing and Creative Refinement",
+                        "description": "We retouch images, correct colors, and incorporate agreed graphic elements while preserving product accuracy."
+                    },
+                    {
+                        "title": "Final Image Delivery",
+                        "description": "We deliver high-resolution, Amazon-ready images following final quality checks and agreed revisions."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pricing",
+            "type": "amzPricing",
+            "enabled": true,
+            "data": {
+                "title": "Amazon Product Photography Pricing and Packages",
+                "pointsTitle": "Find Your Photography Package",
+                "points": [
+                    "Products and final images",
+                    "White background and detail shots",
+                    "Lifestyle photography and styling",
+                    "Infographic and creative design",
+                    "Editing and revisions"
+                ],
+                "plans": [
+                    {
+                        "title": "Essentials",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Sellers requiring professional main images and essential product photographs.",
+                        "features": [
+                            "Custom image count",
+                            "White background and detail shots",
+                            "Lifestyle photography and styling (add-on)",
+                            "Infographic and creative design (add-on)",
+                            "Standard retouching"
+                        ],
+                        "button": {
+                            "text": "Get a Quote",
+                            "href": "/get-a-free-quote?amazon=1&package-type=essentials&service=photography"
+                        }
+                    },
+                    {
+                        "title": "Professional",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Brands building a complete, conversion-focused product image gallery.",
+                        "features": [
+                            "Custom image count",
+                            "White background and detail shots",
+                            "Lifestyle photography and styling",
+                            "Infographic and creative design",
+                            "Advanced editing"
+                        ],
+                        "button": {
+                            "text": "Get a Quote",
+                            "href": "/get-a-free-quote?amazon=1&package-type=professional&service=photography"
+                        }
+                    },
+                    {
+                        "title": "Premium",
+                        "price": "Custom Quote",
+                        "duration": "",
+                        "oldPrice": "",
+                        "description": "Brands requiring comprehensive photography and advanced creative production.",
+                        "features": [
+                            "Custom project scope",
+                            "White background and detail shots",
+                            "Lifestyle photography and styling",
+                            "Infographic and creative design",
+                            "Customized post-production"
+                        ],
+                        "button": {
+                            "text": "Get a Quote",
+                            "href": "/get-a-free-quote?amazon=1&package-type=premium&service=photography"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Choose Bridgeway for Your Amazon Product Photography?",
+                "highlight": "Bridgeway",
+                "labelHeading": "What You Get",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Photography",
+                    "Freelance Photographer"
+                ],
+                "rows": [
+                    {
+                        "label": "Amazon-specific expertise",
+                        "ours": "Amazon-focused photography specialists",
+                        "others": [
+                            "Requires platform knowledge",
+                            "Depends on experience"
                         ]
                     },
                     {
-                        "title": "In-House Marketing",
-                        "list": [
-                            "May lack the specialized equipment and expertise needed to produce high-quality, Amazon-compliant images.",
-                            "Significant overhead costs associated with assembling and maintaining a professional photography team.",
-                            "Basic editing capabilities may miss critical enhancements, limiting the visual appeal and conversion potential of product images.",
-                            "Limited access to experts specifically skilled in Amazon’s image requirements can delay or weaken product listing performance."
+                        "label": "Studio equipment",
+                        "ours": "Professional studio setup",
+                        "others": [
+                            "Equipment and space investment",
+                            "Varies by photographer"
                         ]
                     },
                     {
-                        "title": "Typical Marketing Agency",
-                        "list": [
-                            "Often employs generic photography techniques that fail to capture the unique requirements of Amazon’s marketplace, reducing the strategic value of images.",
-                            "Additional fees for advanced editing services or adapting images to meet evolving Amazon guidelines and product categories.",
-                            "Standard editing processes that might not delve deep enough into product-specific enhancements, potentially overlooking key visual improvements.",
-                            "Spread thin over multiple clients, which can compromise the focus and customization of photography services for Amazon listings."
+                        "label": "Creative capabilities",
+                        "ours": "Photography, editing, and graphic design",
+                        "others": [
+                            "Requires separate skill sets",
+                            "Depends on specialization"
+                        ]
+                    },
+                    {
+                        "label": "Production costs",
+                        "ours": "Project-based pricing",
+                        "others": [
+                            "Equipment, staffing, and overhead",
+                            "Hourly or project-based rates"
+                        ]
+                    },
+                    {
+                        "label": "Scalability",
+                        "ours": "Single-product and catalog photography",
+                        "others": [
+                            "Limited by internal resources",
+                            "Depends on availability"
                         ]
                     }
                 ]
             }
         },
         {
-            "id": "sert-cta-three",
-            "type": "sertCtaThree",
+            "id": "team",
+            "type": "amzTeam",
             "enabled": true,
             "data": {
-                "title": "Can’t Decide Where to Start?",
-                "textBefore": "Consult with an ",
-                "textHighlight": "amazon product expert ",
-                "textAfter": " and see immediate solutions to your product image needs",
-                "button": {
-                    "text": "GET YOUR FREE AUDIT",
-                    "href": "/get-a-free-quote?amazon=1&service=Marketing"
-                }
+                "title": "The Expertise Behind Every Product Image",
+                "description": "Our specialists combine technical photography skills and creative direction to deliver professional photography for Amazon products that accurately represents your brand and product quality.",
+                "points": [
+                    "Experienced product photographers",
+                    "Professional studio equipment",
+                    "Dedicated creative and editing support"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
+                },
+                "cards": [
+                    {
+                        "title": "Professional Lighting and Exposure",
+                        "description": "We control lighting and exposure to capture clear product details while minimizing unwanted shadows, glare, and reflections."
+                    },
+                    {
+                        "title": "Product Styling and Preparation",
+                        "description": "We prepare and arrange products carefully to highlight their features, maintain visual consistency, and ensure professional presentation."
+                    },
+                    {
+                        "title": "Precise Composition and Angle Selection",
+                        "description": "We select camera angles and compositions that showcase product features and communicate functionality without unnecessary visual distractions."
+                    },
+                    {
+                        "title": "Texture and Material Detail",
+                        "description": "We capture fine textures, finishes, and material characteristics to help shoppers assess product quality through detailed imagery."
+                    },
+                    {
+                        "title": "Natural Color Accuracy",
+                        "description": "We maintain accurate color representation throughout photography and editing to minimize differences between product images and physical products."
+                    },
+                    {
+                        "title": "Model and Prop Coordination",
+                        "description": "We select relevant models, props, and settings that complement your products and demonstrate realistic customer usage scenarios."
+                    },
+                    {
+                        "title": "Professional Post-Production",
+                        "description": "We refine lighting, remove distracting imperfections, and enhance image clarity without misrepresenting the product's actual appearance."
+                    },
+                    {
+                        "title": "Consistent Image Sets",
+                        "description": "We maintain consistent lighting, framing, and visual styling across your product range to strengthen brand presentation."
+                    }
+                ]
             }
         },
         {
-            "id": "development-cost",
-            "type": "developmentCost",
+            "id": "audience",
+            "type": "amzAudience",
             "enabled": true,
             "data": {
-                "MainTitle": "6 Rules For Getting The Best Amazon Product Photographs!",
-                "desc": "To capture the best Amazon product photographs, focus on these six essential rules: ensure high-resolution images, maintain true-to-life colors, accurately represent scale, comply with Amazon’s guidelines, highlight key features, and use the correct file format. Following these guidelines will enhance your product listings, increase customer trust, and boost your sales performance.",
-                "tabs": [
+                "title": "Photography for Amazon Products at Every Stage",
+                "description": "Whether you're launching a new product or refreshing an established catalog, we create visual assets tailored to your product range and business objectives.",
+                "cards": [
                     {
-                        "title": "   High Resolution",
-                        "eventKey": "tab1"
+                        "image": {
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
+                        },
+                        "title": "New Product Launches",
+                        "description": "Build a complete image gallery that introduces your product, highlights its advantages, and supports confident purchasing decisions.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "   True to Life Colors",
-                        "eventKey": "tab2"
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "Existing Listing Image Refreshes",
+                        "description": "Replace outdated or underperforming images with relevant, professionally produced visuals that strengthen product presentation and competitive appeal.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "   Scale Representation",
-                        "eventKey": "tab3"
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "Product Variations and Bundles",
+                        "description": "Showcase different colors, sizes, configurations, and included accessories to help customers confidently select the right product.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "   Compliance with Guidelines",
-                        "eventKey": "tab4"
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "Large Product Catalogs",
+                        "description": "Maintain consistent photography standards across multiple ASINs while supporting efficient production and a cohesive visual brand identity.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "audit",
+            "type": "amzAudit",
+            "enabled": true,
+            "data": {
+                "title": "Plan Your Amazon Product Photoshoot With Us",
+                "description": "Tell us about your products, desired imagery, and launch timeline. We'll help you arrange a photoshoot tailored to your creative requirements and budget.",
+                "groups": [
+                    {
+                        "title": "Find the Right Studio for Your Products",
+                        "description": "Searching for \"Amazon product photography near me\"? We'll help you identify suitable studio options.",
+                        "redCrosses": false,
+                        "items": [
+                            "US and international studio availability",
+                            "Product shipping arrangements",
+                            "Sample quantities and dimensions",
+                            "Product preparation requirements",
+                            "Preferred photoshoot dates"
+                        ]
                     },
                     {
-                        "title": "   Focus on Key Featuress",
-                        "eventKey": "tab5"
-                    },
-                    {
-                        "title": "   File Format",
-                        "eventKey": "tab6"
+                        "title": "Get a Quote Based on Your Photography Requirements",
+                        "description": "We tailor our Amazon product photography service to your agreed production requirements.",
+                        "redCrosses": false,
+                        "items": [
+                            "Product and variation count",
+                            "Required image types and quantities",
+                            "Models, styling, and props",
+                            "Additional video and creative assets",
+                            "Estimated costs and delivery timelines"
+                        ]
                     }
                 ],
-                "tabContent": [
-                    {
-                        "title": "Why High-Resolution Images Are Crucial for Amazon Product Listings",
-                        "para": "High-resolution images are vital for presenting your products with exceptional clarity and detail on Amazon. Utilizing images with a resolution of at least 1000 pixels on the longest side ensures compliance with Amazon's zoom feature requirements, allowing potential customers to closely examine product details. High-resolution photography captures every nuance and texture, providing a realistic and immersive view that builds trust and enhances the shopping experience.",
-                        "ImgSrc": "/images/service/web-hosting-img.webp"
-                    },
-                    {
-                        "title": "Ensuring Color Accuracy in Amazon Product Photography",
-                        "para": "True-to-life color representation is a cornerstone of effective Amazon product photography. Accurate colors ensure that the product seen online matches what the customer receives, minimizing returns and enhancing customer satisfaction. Achieving this requires advanced color calibration techniques and equipment, such as using calibrated monitors and color-checking tools during both shooting and editing phases.",
-                        "ImgSrc": "/images/service/ui-ux-dev-img.webp"
-                    },
-                    {
-                        "title": "Accurate Scale Representation in Amazon Product Photography",
-                        "para": "Scale representation is critical in Amazon product photography to provide customers with a clear understanding of the product’s size and dimensions. Including objects or models in your images for scale comparison helps buyers visualize how the product will fit into their lives, which reduces uncertainty and boosts purchasing confidence. This technique is especially useful for products where size is a key consideration, such as furniture, accessories, or home decor.",
-                        "ImgSrc": "/images/service/cross-browser-img.webp"
-                    },
-                    {
-                        "title": "Ensuring Compliance with Amazon’s Image Guidelines",
-                        "para": "Compliance with Amazon’s image guidelines is non-negotiable for successful product listings. Amazon requires that main images feature a pure white background (RGB 255, 255, 255), and the product should occupy at least 85% of the frame. Non-compliance can lead to listing rejections, suppressed listings, or reduced visibility in search results.",
-                        "ImgSrc": "/images/service/cms-integration-img.webp"
-                    },
-                    {
-                        "title": "Highlighting Key Features in Amazon Product Photography s",
-                        "para": "Emphasizing key features in your Amazon product photography is essential for capturing customer interest and driving sales. High-quality images that clearly showcase unique selling points, such as special materials, intricate designs, or functional aspects, can significantly enhance the perceived value of your products. This involves strategic photography techniques that highlight these features through close-ups, angled shots, and proper lighting.",
-                        "ImgSrc": "/images/service/responsive-design-img.webp"
-                    },
-                    {
-                        "title": "Choosing the Right File Format for Amazon Product Images",
-                        "para": "Selecting the correct file format is crucial for maintaining image quality and ensuring compatibility with Amazon’s platform. Amazon recommends using JPEG (.webp) or TIFF (.tif) formats for product images due to their balance of quality and file size. JPEG is particularly favored for its compression capabilities, which help maintain high resolution while keeping the file size manageable, ensuring faster loading times on product pages.",
-                        "ImgSrc": "/images/service/multimedia-content-img.webp"
-                    }
-                ],
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
                 "button": {
-                    "href": "/get-a-free-quote",
-                    "text": "GET YOUR FREE AUDIT →"
+                    "text": "Get My Free Photography Quote",
+                    "href": "#contact"
                 }
             }
         },
         {
             "id": "faq",
-            "type": "serFaq",
+            "type": "amzFaq",
             "enabled": true,
             "data": {
-                "MainTitle": "Frequently Asked Questions",
-                "faqData": [
+                "title": "Frequently Asked Questions",
+                "description": "Find answers to common questions about photography requirements, pricing, studio locations, production timelines, and image delivery before planning your product photoshoot.",
+                "items": [
                     {
-                        "question": "How to make Amazon product photos?",
-                        "answer": "To create high-quality Amazon product photos, use a professional camera and lighting setup. Ensure images are high-resolution, taken against a white background, and capture the product from multiple angles. Highlight key features and follow Amazon’s image guidelines. Post-production editing is crucial for color accuracy and enhancing image quality."
+                        "question": "How Much Does Amazon Product Photography Cost?",
+                        "answer": "Pricing depends on product quantity, image count, photography style, styling requirements, and post-production work. We provide customized quotes based on your project scope, including any additional infographics, model photography, or video requirements."
                     },
                     {
-                        "question": "Where to get pictures for an Amazon listing?",
-                        "answer": "You can get pictures for an Amazon listing by hiring professional photography services or using an in-house team with expertise in product photography. Ensure the images are high-resolution, well-lit, and meet Amazon's guidelines. Professional services like BridgeWay Digital provide tailored solutions to enhance your product listings."
+                        "question": "How Many Product Images Do I Need for an Amazon Listing?",
+                        "answer": "Amazon requires a main product image. Aim for seven images in total, where supported, including lifestyle photographs, close-ups, dimensions, and feature infographics to give shoppers a comprehensive understanding of your product."
                     },
                     {
-                        "question": "How many product images does Amazon allow?",
-                        "answer": "Amazon allows up to nine product images per listing, including one main image and eight additional images. Utilizing all available slots with high-quality images from various angles, including lifestyle and infographic photos, can significantly enhance the visual appeal of your product and improve conversion rates."
+                        "question": "How Long Does Amazon Product Photography Take?",
+                        "answer": "Our typical turnaround time is 7–10 business days, depending on product availability, shoot complexity, image quantity, and editing requirements. We confirm the expected delivery timeline before beginning production."
                     },
                     {
-                        "question": "What is the procedure to list product images on Amazon?",
-                        "answer": "To list product images on Amazon, log in to Seller Central, select \"Inventory\" and then \"Manage Inventory.\" Click \"Edit\" next to the product, go to the \"Images\" tab, and upload your photos. Ensure the images meet Amazon's guidelines for size, format, and quality before uploading."
+                        "question": "Can I Book an Amazon Product Photography Service Near Me?",
+                        "answer": "Yes. Bridgeway Digital offers studio access in the United States, United Kingdom, Netherlands, and Dubai. Contact our team to confirm the most suitable studio location, current availability, and product delivery arrangements."
                     },
                     {
-                        "question": "How do I begin with Amazon Product Photography Services?",
-                        "answer": "To begin with Amazon Product Photography Services, contact a professional service provider like BridgeWay Digital. Discuss your product requirements, goals, and timelines. Ship your product to their studio, where they will handle photography, editing, and optimization to ensure compliance with Amazon’s standards."
+                        "question": "Do I Need to Ship My Products to Your Studio?",
+                        "answer": "Physical product samples are generally required for original studio photography. Our team confirms the appropriate shipping address, sample quantities, preparation requirements, and any product return arrangements before scheduling your photoshoot."
                     },
                     {
-                        "question": "Do I need to send a sample unit for photography?",
-                        "answer": "Yes, you typically need to send a sample unit for photography. This allows the photographers to capture high-quality, detailed images that accurately represent your product. Ensure the sample is in perfect condition to achieve the best results for your Amazon listing."
+                        "question": "Can You Improve My Existing Amazon Product Images?",
+                        "answer": "Yes. We offer image retouching, background removal, color correction, and infographic design. Our creative team reviews your existing photographs to determine whether they can be enhanced or require a new photoshoot."
                     },
                     {
-                        "question": "What is the average turnaround time for Amazon Photography Services?",
-                        "answer": "The average turnaround time for Amazon Photography Services varies but is typically between 7 to 10 business days. This includes receiving the product, photography sessions, post-production editing, and final delivery of the optimized images ready for your Amazon listing."
+                        "question": "Do You Photograph Different Product Colors and Variations?",
+                        "answer": "Yes. We capture product variations, including different colors, sizes, configurations, and bundles, according to your project scope. Consistent lighting and composition help customers compare available options and select the appropriate product."
                     },
                     {
-                        "question": "Where do I need to ship the sample product?",
-                        "answer": "You need to ship the sample product to the photography service provider’s studio. For BridgeWay Digital, you will receive detailed shipping instructions and the address upon finalizing your photography service order. Ensure the product is securely packed to avoid damage during transit."
+                        "question": "Can You Create A+ Content Images and Product Videos?",
+                        "answer": "Yes. Our creative services include A+ Content imagery, lifestyle visuals, comparison graphics, product demonstration videos, and 3D renders. These assets can be incorporated into your photography project based on your requirements."
                     },
                     {
-                        "question": "Does the package include the props?",
-                        "answer": "Yes, many professional Amazon photography packages include the use of props to enhance the visual context of your product. These props help to create lifestyle images that show the product in use, making it more relatable to potential buyers. Confirm with your service provider for specific details."
+                        "question": "Can AI-Generated Images Be Used on Amazon?",
+                        "answer": "AI-generated imagery must accurately represent the actual product and comply with Amazon's applicable image requirements. Images featuring entirely AI-generated, photorealistic people require appropriate disclosure metadata before uploading."
                     },
                     {
-                        "question": "Do I get the full ownership and source files of Amazon product photography services?",
-                        "answer": "Yes, with BridgeWay Digital, you receive full ownership and source files of your Amazon product photography. This includes high-resolution images and any edited versions. Having full ownership allows you to use the images across various platforms and marketing materials without restrictions."
+                        "question": "Will My Final Product Images Be Ready to Upload to Amazon?",
+                        "answer": "Yes. We deliver professionally edited, high-resolution images prepared according to applicable Amazon guidelines, including suitable file formats, dimensions, background requirements, and product framing for your listings."
                     }
                 ]
             }
         },
         {
-            "id": "table-of-content",
-            "type": "tableOfContent",
+            "id": "contact",
+            "type": "amzContact",
             "enabled": true,
             "data": {
-                "content": [
-                    {
-                        "className": "box-text-1",
-                        "text": "Elevate Your Product Listings with Expert Amazon Product Photography"
+                "title": "Contact Us",
+                "description": "Share your products, photography requirements, and preferred timeline. Our team will help you plan the right photoshoot and provide a customized quote.",
+                "service": "Amazon Product Photography Services",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
                     },
-                    {
-                        "className": "box-text-2",
-                        "text": "Maximize your product's potential with our specialized Amazon Product Photography services, designed to enhance the visual appeal and marketability of your listings. By utilizing state-of-the-art photography techniques and advanced editing tools, we create high-resolution images that capture every detail and highlight key features. Our team conducts thorough pre-shoot planning and post-production enhancements to ensure your product photos are optimized for Amazon's platform and attract more customers."
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
                     },
-                    {
-                        "className": "box-text-3",
-                        "text": "Choose BridgeWay Digital as Your Amazon Product Photography Partner?"
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
                     },
-                    {
-                        "className": "box-text-2",
-                        "text": "At BridgeWay Digital, we do more than just take photos; we strategically enhance your product presentation. Our comprehensive service extends beyond basic photography by incorporating color accuracy, scale representation, and compliance with Amazon’s stringent guidelines. Our commitment to quality and strategic insight guarantees not just visually appealing images but also significant competitive advantage and increased sales performance."
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
                     },
-                    {
-                        "className": "box-text-5",
-                        "beforePhone": "Call us at ",
-                        "phone": "{{contact.phone.display}}",
-                        "phoneHref": "{{contact.phone.href}}",
-                        "betweenText": " or email us at ",
-                        "email": "{{contact.email}}",
-                        "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to start transforming your Amazon product listings. Let us help you stand out in the marketplace with images that not only meet but exceed customer expectations."
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
+                    },
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
                     }
-                ],
-                "toc": {
-                    "title": "Table of Contents",
-                    "arrowIcon": "/images/service/black-arrow.svg",
-                    "links": [
-                        {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
-                        },
-                        {
-                            "text": "Types of Amazon Product Photography",
-                            "href": "#two-col"
-                        },
-                        {
-                            "text": "Amazon Product Photography Challenges Abridged!",
-                            "href": "#sert-card"
-                        },
-                        {
-                            "text": "Transform Your Amazon Product Photographs",
-                            "href": "#perform-card"
-                        },
-                        {
-                            "text": "Amazon Product Photography Pricing",
-                            "href": "#packages"
-                        },
-                        {
-                            "text": "Amazon Product Photography Services Comparison",
-                            "href": "#benefits"
-                        },
-                        {
-                            "text": "Amazon Product Photography FAQs",
-                            "href": "#faq"
-                        }
-                    ]
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
                 }
             }
         }

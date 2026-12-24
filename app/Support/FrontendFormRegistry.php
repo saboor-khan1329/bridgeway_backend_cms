@@ -62,6 +62,28 @@ class FrontendFormRegistry
             ],
         ],
 
+        'amzContact' => [
+            'subject' => 'Amazon service enquiry',
+            'success' => 'Your request has been sent successfully.',
+            'rules' => [
+                'name' => self::NAME,
+                'email' => self::EMAIL,
+                'phone' => self::PHONE,
+                'budget' => 'required|string|max:64|not_in:None',
+                'deadline' => 'required|string|max:64',
+                'country' => 'required|string|max:100',
+                'message' => 'nullable|string|min:10|max:1000',
+                'service' => 'nullable|string|max:191',
+            ],
+            'map' => [
+                'name' => 'name',
+                'email' => 'email',
+                'phone' => 'phone',
+                'message' => 'message',
+                'type_of_service_required' => 'service',
+            ],
+        ],
+
         'heroNewsletter' => [
             'subject' => 'Newsletter signup',
             'success' => "Thank you! We'll be in touch soon.",
@@ -129,7 +151,11 @@ class FrontendFormRegistry
                 'fullName' => self::NAME,
                 'email' => self::EMAIL,
                 'phone' => self::PHONE,
-                'products' => 'required|string|max:64',
+                // Amazon pages ask for a product count; the web and digital
+                // marketing pages ask for a brand and service instead.
+                'products' => 'required_without:payload.service|nullable|string|max:64',
+                'brand' => 'nullable|string|max:100',
+                'service' => 'nullable|string|max:191',
                 'country' => 'required|string|max:100',
                 'storeUrl' => 'nullable|string|max:500|url:http,https',
                 'budget' => 'required|string|max:64|not_in:None',
@@ -140,6 +166,7 @@ class FrontendFormRegistry
                 'email' => 'email',
                 'phone' => 'phone',
                 'message' => 'expectations',
+                'type_of_service_required' => 'service',
             ],
         ],
     ];

@@ -5,6 +5,7 @@ namespace App\Models;
 use App\Support\FrontendCache;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\DB;
 
 class SiteSetting extends Model
 {
@@ -33,17 +34,35 @@ class SiteSetting extends Model
 
     public static function bulkPut(array $values, string $group = 'general'): void
     {
-        self::withoutEvents(function () use ($values, $group): void {
-            foreach ($values as $key => $value) {
-                self::updateOrCreate(
-                    ['key' => $key],
-                    ['value' => self::normalizeValueForStorage($key, $value), 'group' => $group]
-                );
-            }
+        self::bulkPutGroups([$group => $values]);
+    }
+
+    /** Persist a multi-panel settings form atomically and invalidate once. */
+    public static function bulkPutGroups(array $groups): void
+    {
+        DB::transaction(function () use ($groups): void {
+            self::withoutEvents(function () use ($groups): void {
+                foreach ($groups as $group => $values) {
+                    foreach ($values as $key => $value) {
+                        self::updateOrCreate(
+                            ['key' => $key],
+                            ['value' => self::normalizeValueForStorage($key, $value), 'group' => $group]
+                        );
+                    }
+                }
+            });
         });
 
-        Cache::forget(self::CACHE_KEY);
-        FrontendCache::bump();
+        $invalidate = static function (): void {
+            Cache::forget(self::CACHE_KEY);
+            FrontendCache::bump();
+        };
+
+        if (DB::transactionLevel() > 0) {
+            DB::afterCommit($invalidate);
+        } else {
+            $invalidate();
+        }
     }
 
     public static function allCached(): array

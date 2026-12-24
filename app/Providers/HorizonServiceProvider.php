@@ -15,6 +15,11 @@ class HorizonServiceProvider extends HorizonApplicationServiceProvider
     {
         parent::boot();
 
+        // Horizon's package default admits every request in local mode.
+        // Keep queue details restricted to active root administrators in all environments.
+        Horizon::auth(fn ($request) => (bool) ($request->user()?->status
+            && $request->user()->isRootAdmin()));
+
         // Horizon::routeSmsNotificationsTo('15556667777');
         // Horizon::routeMailNotificationsTo('example@example.com');
         // Horizon::routeSlackNotificationsTo('slack-webhook-url', '#channel');
@@ -27,11 +32,7 @@ class HorizonServiceProvider extends HorizonApplicationServiceProvider
      */
     protected function gate(): void
     {
-        Gate::define('viewHorizon', function ($user = null) {
-            return in_array(optional($user)->email, [
-                'asjad.snt@gmail.com',
-                'admin@bridgewaydigital.test',
-            ]);
-        });
+        Gate::define('viewHorizon', fn ($user = null) => (bool) ($user?->status
+            && $user->isRootAdmin()));
     }
 }

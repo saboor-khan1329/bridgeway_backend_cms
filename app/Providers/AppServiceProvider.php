@@ -3,8 +3,11 @@
 namespace App\Providers;
 
 use App\Database\PostgresConnection;
+use App\Support\FrontendCache;
 use Illuminate\Database\Connection;
+use Illuminate\Database\Events\TransactionCommitted;
 use Illuminate\Pagination\Paginator;
+use Illuminate\Support\Facades\Event;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -19,5 +22,8 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Paginator::useBootstrap();
+        Event::listen(TransactionCommitted::class, static function (TransactionCommitted $event): void {
+            FrontendCache::transactionCommitted($event->connection);
+        });
     }
 }

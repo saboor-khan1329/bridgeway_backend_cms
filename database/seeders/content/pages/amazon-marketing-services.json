@@ -24,365 +24,558 @@
         "og_description": "Supercharge your Amazon stores 3x faster with the best Amazon marketing services! Bridgeway Digital is the top Amazon agency for SMBs and enterprises alike!",
         "og_type": "website",
         "og_url": "https://bridgewaydigital.com/amazon-marketing-services",
-        "og_image": "/images/og/amazon-marketing-services.jpg",
+        "og_image": "/images/og/bridgeway-digital.png",
         "twitter_card": "summary_large_image",
         "twitter_title": "Amazon Marketing Agency | Amazon Services | BridgeWayDigital",
         "twitter_description": "Supercharge your Amazon stores 3x faster with the best Amazon marketing services! Bridgeway Digital is the top Amazon agency for SMBs and enterprises alike!",
-        "twitter_image": "/images/og/amazon-marketing-services.jpg"
+        "twitter_image": "/images/og/bridgeway-digital.png"
     },
     "images": [],
     "sections": [
         {
             "id": "hero",
-            "type": "sertHero",
+            "type": "amzHero",
             "enabled": true,
             "data": {
                 "title": "Amazon Marketing Agency",
-                "del": "Upsell Trap. False Guarantees. Hidden Fees",
-                "detail": "Transparent Pricing, 3x Results, Lifelong Partnerships!",
-                "furtherDetail": "Unlock full potential of your Amazon business with our suite of Amazon marketing services. <span> Line Up with an Amazon Expert</span> or get a <span>Free Audit of Your Amazon Store</span> to learn how we drive <span>3x returns</span> for brands just like yours!",
-                "logos": [
+                "description": "Unlock full potential of your Amazon business with our suite of Amazon marketing services. Line Up with an Amazon Expert or get a Free Audit of Your Amazon Store to learn how we drive 3x returns for brands just like yours!",
+                "highlight": "Transparent Pricing, 3x Results, Lifelong Partnerships!",
+                "points": [
+                    "From **$1,500** a month",
+                    "Profitable PPC Management",
+                    "Full-Fledge Account Management"
+                ],
+                "primaryButton": {
+                    "text": "Get my free store audit",
+                    "href": "#contact"
+                },
+                "secondaryButton": {
+                    "text": "See pricing",
+                    "href": "#pricing"
+                },
+                "ratings": [
                     {
-                        "src": "/images/service/hero-logo-1.webp",
-                        "alt": "Partner logo",
-                        "width": 150,
-                        "height": 80
+                        "logo": {
+                            "src": "/images/amazon/clutch.webp",
+                            "alt": "Clutch"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
                     },
                     {
-                        "src": "/images/service/hero-logo-2.webp",
-                        "alt": "Partner logo",
-                        "width": 215,
-                        "height": 80
-                    },
-                    {
-                        "src": "/images/service/hero-logo-3.webp",
-                        "alt": "Partner logo",
-                        "width": 100,
-                        "height": 80
+                        "logo": {
+                            "src": "/images/amazon/trustpilot.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "5/5",
+                        "text": "Based on 89 clients reviews"
                     }
                 ],
-                "formContent": {
-                    "title": "Get a Free Amazon Store Audit!",
-                    "fields": {
-                        "fullName": {
-                            "label": "Full Name",
-                            "placeholder": "Full Name"
-                        },
-                        "email": {
-                            "label": "Email Address",
-                            "placeholder": "Your Email"
-                        },
-                        "phone": {
-                            "label": "Phone Number",
-                            "placeholder": "(201) 555-0123"
-                        },
-                        "products": {
-                            "label": "Number of Products Listed",
-                            "placeholder": "Please Select",
-                            "options": [
-                                {
-                                    "value": "1-10",
-                                    "label": "1-10"
-                                },
-                                {
-                                    "value": "11-50",
-                                    "label": "11-50"
-                                },
-                                {
-                                    "value": "51-100",
-                                    "label": "51-100"
-                                },
-                                {
-                                    "value": "100+",
-                                    "label": "100+"
-                                }
-                            ]
-                        },
-                        "country": {
-                            "label": "Country"
-                        },
-                        "storeUrl": {
-                            "label": "Website URL/Amazon Store URL",
-                            "placeholder": "Website URL/Amazon Store URL"
-                        },
-                        "budget": {
-                            "label": "Estimated Budget",
-                            "placeholder": "Select Price",
-                            "options": [
-                                {
-                                    "value": "$0 - $500",
-                                    "label": "$0 - $500"
-                                },
-                                {
-                                    "value": "$500 - $1000",
-                                    "label": "$500 - $1000"
-                                },
-                                {
-                                    "value": "$1000 - $5000",
-                                    "label": "$1000 - $5000"
-                                },
-                                {
-                                    "value": "$5000+",
-                                    "label": "$5000+"
-                                }
-                            ]
-                        },
-                        "expectations": {
-                            "label": "What are your expectations from us?",
-                            "placeholder": "Let's break the ice. Write in as much detail as you want."
-                        }
-                    },
-                    "complimentaryTitle": "Complimentary Audit Includes:",
-                    "complimentaryItems": [
-                        "Keyword Research",
-                        "Growth Potential",
-                        "Expert Recommendations"
-                    ],
-                    "ratings": [
-                        {
-                            "label": "Rated 5/5 stars",
-                            "icon": "/images/service/clutch-review-icon.webp",
-                            "stars": "/images/service/clutch-review-star.webp"
-                        },
-                        {
-                            "label": "Rated 5/5 stars",
-                            "icon": "/images/service/clutch-review-icon.webp",
-                            "stars": "/images/service/clutch-review-star.webp"
-                        }
-                    ],
-                    "submitText": "SUBMIT"
+                "image": {
+                    "src": "/images/amazon/hero-visual.webp",
+                    "alt": "Amazon Marketing results shown as sales and growth charts"
                 }
             }
         },
         {
-            "id": "sert-slider",
-            "type": "sertSlider",
+            "id": "stats",
+            "type": "amzStats",
             "enabled": true,
             "data": {
-                "sliderSettings": {
-                    "delay": 2000
+                "badge": "85+ Amazon sellers",
+                "text": "Trust BridgeWay to scale faster and sell smarter.",
+                "stat": "3x Average ROI"
+            }
+        },
+        {
+            "id": "brands",
+            "type": "amzBrands",
+            "enabled": true,
+            "data": {
+                "title": "Trusted by leading Amazon brands worldwide",
+                "logos": [
+                    {
+                        "src": "/images/amazon/logo-leaf-loom.webp",
+                        "alt": "Leaf & Loom",
+                        "width": 261,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-wispology.webp",
+                        "alt": "Wispology",
+                        "width": 175,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-beanly.webp",
+                        "alt": "Beanly",
+                        "width": 145,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-pawzen.webp",
+                        "alt": "Pawzen Naturals",
+                        "width": 127,
+                        "height": 40
+                    },
+                    {
+                        "src": "/images/amazon/logo-glowea.webp",
+                        "alt": "Glowea Clean Skincare",
+                        "width": 85,
+                        "height": 40
+                    }
+                ]
+            }
+        },
+        {
+            "id": "gaps",
+            "type": "amzGaps",
+            "enabled": true,
+            "data": {
+                "title": "Why Your Amazon Store Isn't Growing, And How We Fix It",
+                "description": "Most stalled stores come down to one of three gaps: shoppers can't find the products, ads cost more than they return, or nobody has time to manage it all. BridgeWay finds which gap is yours and fixes it with one connected plan.",
+                "columns": [
+                    "What you see",
+                    "Why it happens",
+                    "How we fix it"
+                ],
+                "rows": [
+                    {
+                        "cells": [
+                            "Your products are live, but sales have stopped growing",
+                            "Listings, ads and pricing are managed separately with no shared plan",
+                            "We build one strategy that covers listings, PPC and brand content"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "You spend on ads, but profit doesn't follow",
+                            "Campaigns send traffic to listings that aren't ready to convert",
+                            "We improve the listing first, then scale the ads that pay back"
+                        ]
+                    },
+                    {
+                        "cells": [
+                            "Account tasks take up most of your week",
+                            "Stock, compliance and reporting all depend on you",
+                            "A dedicated account manager runs the store and reports to you"
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "id": "services",
+            "type": "amzServices",
+            "enabled": true,
+            "data": {
+                "title": "What Our Amazon Marketing Services Include",
+                "description": "We don’t just manage your Amazon store — **we grow it from every angle**. From PPC to SEO, creative content to catalog performance, BridgeWay strengthens every part of it.",
+                "image": {
+                    "src": "/images/amazon/dashboard.webp",
+                    "alt": "Amazon sales dashboard on a desktop screen"
                 },
-                "slides": [
+                "cards": [
                     {
-                        "alignCenter": false,
-                        "items": [
-                            {
-                                "type": "text",
-                                "value": "$5M+",
-                                "label": "Revenue Driven"
-                            },
-                            {
-                                "type": "text",
-                                "value": "75+",
-                                "label": "Brands Managed"
-                            },
-                            {
-                                "type": "text",
-                                "value": "3.5M",
-                                "label": "Sessions Generated"
-                            },
-                            {
-                                "type": "text",
-                                "value": "10+",
-                                "label": "Impressions Created"
-                            },
-                            {
-                                "type": "text",
-                                "value": "1M+",
-                                "label": "Product Sold"
-                            }
-                        ]
-                    },
-                    {
-                        "alignCenter": true,
-                        "items": [
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-1.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-2.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-3.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-4.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            },
-                            {
-                                "type": "image",
-                                "src": "/images/service/service-logo-5.webp",
-                                "width": 120,
-                                "height": 50,
-                                "alt": "Partner Logo"
-                            }
-                        ]
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ppc-accordion",
-            "type": "sertPpcAccordion",
-            "enabled": true,
-            "data": {
-                "heading": "Full Service Amazon Marketing Agency To Power Your Business Growth",
-                "data": [
-                    {
-                        "id": 0,
                         "title": "Amazon Account Management",
-                        "icon": "/website/images/image-showcasing-vibrant-layout-design-with-animation-effects.webp",
-                        "contentTitle": "Streamlined Operations, Tangible Growth",
-                        "contentDesc": "Master the Amazon A10 algorithm by choosing as your Amazon management agency. We meticulously optimize your sales channel, ensuring compliance, efficiency, and scalability—your first step in acing your amazon marketing campaigns.",
-                        "image": "/images/amazon-marketing-services/amazon-account-img.webp"
+                        "description": "Master the Amazon A10 algorithm by choosing us as your Amazon management agency.",
+                        "linkText": "Grow My Amazon Sales",
+                        "linkHref": "#contact"
                     },
                     {
-                        "id": 1,
                         "title": "Amazon PPC Management",
-                        "icon": "/website/images/image-demonstrating-user-focused-web-design-with-clean-animation-effects.webp",
-                        "contentTitle": "Precision Bidding, Stellar Returns",
-                        "contentDesc": "Leverage our expert PPC strategies to cut through the noise. We refine your amazon marketing campaigns with A/B testing and conversion rate analysis, focusing on cost-per-click (CPC) reduction and maximizing click-through rate (CTR).",
-                        "image": "/images/amazon-marketing-services/amazon-account-img.webp"
+                        "description": "Leverage our expert PPC strategies to cut through the noise.",
+                        "linkText": "Grow My Amazon Sales",
+                        "linkHref": "#contact"
                     },
                     {
-                        "id": 2,
                         "title": "Amazon Product Sourcing",
-                        "icon": "/website/images/image-showcasing-smooth-user-interaction-with-advanced-web-animation.webp",
-                        "contentTitle": "Quality Sourcing, First-Rate Products",
-                        "contentDesc": "Revolutionize your inventory with our strategic product sourcing. We act as both as an Amazon FBA agency and an Amazon FBM agency to negotiate directly with vetted suppliers to ensure quality and cost-effectiveness, streamlining your supply chain for peak operational performance.",
-                        "image": "/images/amazon-marketing-services/amazon-product-img.webp"
+                        "description": "Revolutionize your inventory with our strategic product sourcing.",
+                        "linkText": "Grow My Amazon Sales",
+                        "linkHref": "#contact"
                     },
                     {
-                        "id": 3,
                         "title": "Amazon Listing Optimization",
-                        "icon": "/website/images/image-illustrating-creative-layout-and-interactive-web-features.webp",
-                        "contentTitle": "Strategic Listings, Superior Sales",
-                        "contentDesc": "Elevate your product's visibility with SEO-rich listings tailored to Amazon’s A9 algorithm. Our strategic keyword placement and competitive analysis boost your organic rankings and enhance buyer engagement.",
-                        "image": "/images/amazon-marketing-services/amazon-listing-img.webp"
+                        "description": "Elevate your product's visibility with SEO-rich listings tailored to Amazon’s A9 algorithm. Our strategic keyword placement and competitive analysis boost your organic rankings and enhance buyer engagement.",
+                        "linkText": "Grow My Amazon Sales",
+                        "linkHref": "#contact"
                     },
                     {
-                        "id": 4,
                         "title": "Enhanced Brand Content",
-                        "icon": "/website/images/enhanced-brand-content-layout-sample.webp",
-                        "contentTitle": "Engaging Content, Enhanced Conversions",
-                        "contentDesc": "Captivate and convert with our Enhanced Brand Content. As your amazon content agency, we utilize high-quality images and SEO-optimized descriptions, creating compelling narratives that enrich your brand story and amplify purchase intent.",
-                        "image": "/images/amazon-marketing-services/enhance-brand-img.webp"
+                        "description": "Captivate and convert with our Enhanced Brand Content.",
+                        "linkText": "Grow My Amazon Sales",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Holistic Campaign Analysis",
+                        "description": "Gain a competitive edge with our Holistic Campaign Analysis.",
+                        "linkText": "Grow My Amazon Sales",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Customized Reporting & Insights",
+                        "description": "Empower your decision-making with Customized Reporting & Insights.",
+                        "linkText": "Grow My Amazon Sales",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "title": "Cross-Channel Marketing Integration",
+                        "description": "Elevate your brand's coherence across all platforms with our Cross-Channel Marketing Integration.",
+                        "linkText": "Grow My Amazon Sales",
+                        "linkHref": "#contact"
                     }
                 ]
             }
         },
         {
-            "id": "ser-call",
-            "type": "serCall",
+            "id": "benefits",
+            "type": "amzBenefits",
             "enabled": true,
             "data": {
-                "contactOptions": [
+                "title": "Why Use Amazon Marketing Services To Sell Your Products?",
+                "description": "Amazon Marketing Services (AMS) offers targeted tools to increase product visibility and sales on the world's largest online marketplace.",
+                "cards": [
                     {
-                        "icon": "/images/service/SerCallbox-icon-1.svg",
-                        "eyebrow": "Toll Free",
-                        "label": "{{contact.phone.display}}",
-                        "href": "{{contact.phone.href}}"
+                        "icon": "/images/amazon/benefit-1.webp",
+                        "title": "Optimized Listing Content",
+                        "description": "Optimizing your product listings on Amazon is crucial for increasing visibility and conversion rates."
                     },
                     {
-                        "icon": "/images/service/SerCallbox-icon-2.svg",
-                        "eyebrow": "Request",
-                        "label": "Call Back"
+                        "icon": "/images/amazon/benefit-2.webp",
+                        "title": "Cost-Effective PPC Campaigns",
+                        "description": "Amazon Marketing Services offers a pay-per-click (PPC) advertising model that ensures you only pay when potential customers click on your ads."
                     },
                     {
-                        "icon": "/images/service/SerCallbox-icon-3.svg",
-                        "eyebrow": "Start a",
-                        "label": "Live Chat"
+                        "icon": "/images/amazon/benefit-3.webp",
+                        "title": "Rapid Market Penetration",
+                        "description": "Amazon Marketing Services (AMS) accelerates your ability to penetrate the market quickly, allowing new and existing products to gain visibility and traction at an accelerated pace."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-4.webp",
+                        "title": "Access To Prime Shoppers",
+                        "description": "Utilizing Amazon Marketing Services grants you unparalleled access to a highly desirable demographic: Amazon Prime members. These shoppers are known for their higher spending habits and frequent purchases."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-5.webp",
+                        "title": "Integrated Marketing Solutions",
+                        "description": "Amazon Marketing Services provides a suite of integrated marketing solutions that work seamlessly together to enhance your overall sales strategy on Amazon."
+                    },
+                    {
+                        "icon": "/images/amazon/benefit-6.webp",
+                        "title": "Advanced Analytics & Reporting",
+                        "description": "Advanced analytics and reporting are at the core of Amazon Marketing Services, providing sellers with the insights needed to make informed decisions."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "results",
+            "type": "amzResults",
+            "enabled": true,
+            "data": {
+                "title": "Results that define Amazon success.",
+                "description": "We **don’t just promise performance** — we deliver **measurable growth** across every brand we manage.",
+                "stats": [
+                    {
+                        "value": "240%",
+                        "label": "Year-One Sales Growth"
+                    },
+                    {
+                        "value": "$1.2+ Billion",
+                        "label": "Annual Amazon Revenue"
+                    },
+                    {
+                        "value": "3.8x",
+                        "label": "Average ROI"
                     }
                 ],
-                "heading": "Need Amazon marketing services ASAP? We're waiting for your call!",
-                "description": "Whether you need your Amazon marketing strategy developed from scratch or want to skyrocket your sales, our Amazon marketing experts are behind the desk to start on your project with top priority. Call right away!"
+                "ratings": [
+                    {
+                        "logo": {
+                            "src": "/images/amazon/trustpilot-tile.webp",
+                            "alt": "Trustpilot"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    },
+                    {
+                        "logo": {
+                            "src": "/images/amazon/google-tile.webp",
+                            "alt": "Google"
+                        },
+                        "score": "4.8",
+                        "text": "Based on 89 clients reviews"
+                    }
+                ],
+                "cases": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-leaf-loom.webp",
+                            "alt": "Leaf & Loom organic bamboo bed sheets"
+                        },
+                        "brand": "Leaf & Loom",
+                        "result": "312% revenue growth",
+                        "description": "A+ storefront design and continuous PPC testing turned a boutique home brand into a category leader."
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/case-ironfuel.webp",
+                            "alt": "IronFuel Nutrition pre-workout jar"
+                        },
+                        "brand": "IronFuel Nutrition",
+                        "result": "278% sales boost",
+                        "description": "Strategic ad funnels and optimized A+ visuals drove explosive growth in health and fitness supplements."
+                    }
+                ],
+                "closing": "We’ve driven measurable growth for hundreds of Amazon brands — ready to make yours the next success story?",
+                "button": {
+                    "text": "More case studies",
+                    "href": "/portfolio"
+                }
             }
         },
         {
-            "id": "revenue-calculate",
-            "type": "revenueCalculate",
+            "id": "proof",
+            "type": "amzProof",
             "enabled": true,
             "data": {
-                "titleBefore": "Amazon Success Starting ",
-                "titleHighlight": "As Low As $1500",
-                "description": "Unlock your potential on Amazon with Amazon Marketing Services that are tailored as per your needs. Multiply your Amazon store revenue and unravel your industry’s potential.",
-                "descriptionHighlight": "Start today!",
-                "list": [
+                "title": "We don’t promise performance — we prove it.",
+                "slides": [
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-hf-dc-bags.webp",
+                            "alt": "Amazon Ads campaign report for HF DC bags"
+                        },
+                        "value": "$195K",
+                        "label": "Monthly Amazon Revenue"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-leaf-loom.webp",
+                            "alt": "Amazon Ads campaign report for Leaf & Loom"
+                        },
+                        "value": "164%",
+                        "label": "Revenue Growth Achieved"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/proof-ironfuel.webp",
+                            "alt": "Amazon Ads campaign report for IronFuel Nutrition"
+                        },
+                        "value": "$93K",
+                        "label": "Monthly Amazon Revenue"
+                    }
+                ],
+                "button": {
+                    "text": "Get my free store audit",
+                    "href": "#contact"
+                }
+            }
+        },
+        {
+            "id": "process",
+            "type": "amzSteps",
+            "enabled": true,
+            "data": {
+                "title": "Can Your Amazon Store Perform Better?",
+                "paragraphs": [
+                    "We believe it can! Our battle-tested process is tailored for optimizations to deliver 3x results for Amazon stores just like yours!"
+                ],
+                "steps": [
+                    {
+                        "title": "Initial Consultation",
+                        "description": "We start with a deep dive into your business goals and existing Amazon operations to tailor our approach specifically to your needs."
+                    },
+                    {
+                        "title": "Market Analysis",
+                        "description": "Our team conducts thorough research to understand market trends, competitor strategies, and customer behavior specific to your products."
+                    },
+                    {
+                        "title": "Strategic Planning",
+                        "description": "Based on insights gathered, we develop a comprehensive strategy focusing on product positioning, pricing, and promotional tactics that align with your objectives."
+                    },
+                    {
+                        "title": "Roadmap Execution",
+                        "description": "We meticulously roll out the planned actions, from optimizing listings and enhancing brand content to launching targeted advertising campaigns."
+                    },
+                    {
+                        "title": "Performance Monitoring",
+                        "description": "Our process includes ongoing monitoring of your Amazon store's performance, allowing us to make data-driven adjustments to strategies in real time."
+                    },
+                    {
+                        "title": "Analytical Reporting",
+                        "description": "We provide detailed reports on the outcomes and performance metrics, ensuring transparency and informing future strategies for even greater success."
+                    }
+                ]
+            }
+        },
+        {
+            "id": "pricing",
+            "type": "amzPricing",
+            "enabled": true,
+            "data": {
+                "title": "Predictable Pricing. Designed To Scale.",
+                "pointsTitle": "Find your growth plan",
+                "points": [
                     "Optimized SEO Listings",
                     "Profitable PPC Management",
                     "Full-Fledge Account Management",
                     "Data-Driven Analytics"
                 ],
-                "cardTitle": "Estimated Revenue",
-                "currency": "$",
-                "revenueMultiplier": 4,
-                "sliderIcon": "/images/service/revenue-slider-icon.svg",
-                "buttonText": "GET STARTED WITH",
-                "sliderOptions": [
+                "plans": [
                     {
-                        "investment": 1500,
-                        "revenue": 6000
+                        "title": "Standard Package",
+                        "price": "$1,500",
+                        "duration": "/Month",
+                        "oldPrice": "$4,250",
+                        "description": "Up to 5 products",
+                        "features": [
+                            "Amazon Listing Audit & Optimization",
+                            "Amazon Ads Setup",
+                            "Amazon PPC Management",
+                            "Account Monitoring"
+                        ],
+                        "button": {
+                            "text": "Send Me A Proposal",
+                            "href": "/get-a-free-quote?amazon=1&price=1500&package-type=standard&service=Marketing"
+                        }
                     },
                     {
-                        "investment": 2500,
-                        "revenue": 10000
+                        "title": "Business Package",
+                        "price": "$2,500",
+                        "duration": "/Month",
+                        "oldPrice": "$7,150",
+                        "description": "Up to 10 products",
+                        "features": [
+                            "Amazon Listing Audit & Optimization",
+                            "Amazon Ads Setup",
+                            "Amazon PPC Management",
+                            "Account Monitoring"
+                        ],
+                        "button": {
+                            "text": "Send Me A Proposal",
+                            "href": "/get-a-free-quote?amazon=1&price=4500&package-type=bussiness&service=Marketing"
+                        }
                     },
                     {
-                        "investment": 4500,
-                        "revenue": 18000
+                        "title": "Enterprise Package",
+                        "price": "$4500",
+                        "duration": "/Month",
+                        "oldPrice": "$12,900",
+                        "description": "Up to 15 products",
+                        "features": [
+                            "Amazon Listing Audit & Optimization",
+                            "Amazon Ads Setup",
+                            "Amazon PPC Management",
+                            "Account Monitoring"
+                        ],
+                        "button": {
+                            "text": "Send Me A Proposal",
+                            "href": "/get-a-free-quote?amazon=1&price=4500&package-type=enterprise&service=Marketing"
+                        }
+                    }
+                ],
+                "note": "No credit card required*"
+            }
+        },
+        {
+            "id": "compare",
+            "type": "amzCompare",
+            "enabled": true,
+            "data": {
+                "title": "Why Choose Bridgeway As Your Amazon Marketing Agency",
+                "highlight": "Bridgeway",
+                "labelHeading": "What you get?",
+                "logo": {
+                    "src": "/images/logo.svg",
+                    "alt": "Bridgeway Digital"
+                },
+                "others": [
+                    "In-House Marketing",
+                    "Typical Marketing Agency"
+                ],
+                "rows": [
+                    {
+                        "label": "Strategy",
+                        "ours": "Tailored strategies leveraging real-time Amazon marketplace data",
+                        "others": [
+                            "Limited access to advanced market analytics tools",
+                            "Generic strategies often recycled across different clients"
+                        ]
+                    },
+                    {
+                        "label": "Cost",
+                        "ours": "Cost-efficient model with no overhead or hidden costs",
+                        "others": [
+                            "High overhead costs including salaries, training, and benefits",
+                            "Service fees often include hidden costs and markups"
+                        ]
+                    },
+                    {
+                        "label": "Reporting",
+                        "ours": "Deep dive analytics that forecast market changes and consumer behavior",
+                        "others": [
+                            "Basic analytics may overlook key trends and market shifts",
+                            "Standard analytics provided, lacking customization and foresight"
+                        ]
+                    },
+                    {
+                        "label": "Support",
+                        "ours": "Dedicated account manager ensures personalized service and rapid response",
+                        "others": [
+                            "Often understaffed, leading to slower issue resolution",
+                            "Broad client base can dilute focus and delay communications"
+                        ]
                     }
                 ]
             }
         },
         {
-            "id": "sert-card",
-            "type": "sertCard",
+            "id": "team",
+            "type": "amzTeam",
             "enabled": true,
             "data": {
-                "title": "What you get working with BridgeWay Digtal",
+                "title": "Managed By Expert Teams",
+                "description": "You’re not handed raw data or charts to interpret. Our Amazon Marketing team manages the planning, the work and the reporting, so you only see clear progress and the next steps.",
+                "points": [
+                    "Dedicated Amazon Specialist",
+                    "Bi-Weekly Meetings",
+                    "Analytical Reporting"
+                ],
+                "image": {
+                    "src": "/images/amazon/expert-team.webp",
+                    "alt": "Bridgeway Digital Amazon specialists"
+                },
                 "cards": [
                     {
-                        "image": {
-                            "src": "/website/images/expanding-ecommerce-to-global-markets.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Expanding ecommerce to global markets"
-                        },
+                        "title": "Reduced Operational Stress",
+                        "description": "Imagine a world where Amazon complexities are no longer your concern—where we manage the minutiae, and you reap the rewards."
+                    },
+                    {
+                        "title": "Unfair Advantage",
+                        "description": "Outsmart the marketplace with our proprietary analytics and savvy strategies—watch competitors trail behind as you surge ahead."
+                    },
+                    {
+                        "title": "Personalized Support",
+                        "description": "Every aspect of our service is tailored just for you, ensuring that every Amazon challenge is met with a bespoke solution."
+                    },
+                    {
+                        "title": "More On Hand Time",
+                        "description": "Gain back precious hours as we streamline your operations. Use your newfound time for growth, creativity, or relaxation—your choice."
+                    },
+                    {
+                        "title": "Expert Guidance",
+                        "description": "Steer through Amazon's tumultuous waters with our amazon marketing expert’s guidance at your helm, securing your path to triumph with every decision."
+                    },
+                    {
                         "title": "Expand to Global Markets",
                         "description": "Go global effortlessly. Extend your reach and captivate customers worldwide with strategies designed for international success."
                     },
                     {
-                        "image": {
-                            "src": "/website/images/scale-when-required-for-business-growth-and-scalability.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Scale when required for business growth and scalability"
-                        },
                         "title": "Scale When Required",
                         "description": "Scale smartly and efficiently. Leverage our support to adapt and grow your business seamlessly as market demands evolve."
                     },
                     {
-                        "image": {
-                            "src": "/website/images/navigating-amazon-with-ease-for-effective-seller-strategies.webp",
-                            "width": 450,
-                            "height": 300,
-                            "alt": "Navigating Amazon with ease for effective seller strategies"
-                        },
                         "title": "Navigate Amazon with Ease",
                         "description": "Eliminate the guesswork and complexity of Amazon’s marketplace with our expert guidance and insights."
                     }
@@ -390,596 +583,107 @@
             }
         },
         {
-            "id": "packages",
-            "type": "sertPackages",
+            "id": "audience",
+            "type": "amzAudience",
             "enabled": true,
             "data": {
-                "title": "Amazon Marketing Services Packages Tailored To Your Needs",
-                "packages": [
-                    {
-                        "title": "Standard Package",
-                        "price": "$1,500",
-                        "priceDuration": "/Month",
-                        "oldPrice": "$4,250",
-                        "discountText": "(65% OFF)",
-                        "listTitle": "Up to 5 products",
-                        "features": [
-                            "Amazon Listing Audit & Optimization",
-                            "Amazon Ads Setup",
-                            "Amazon PPC Management",
-                            "Account Monitoring"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Send Me A Proposal",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=1500&package-type=standard&service=Marketing"
-                            }
-                        ]
-                    },
-                    {
-                        "title": "Business Package",
-                        "price": "$2,500",
-                        "priceDuration": "/Month",
-                        "oldPrice": "$7,150",
-                        "discountText": "(65% OFF)",
-                        "listTitle": "Up to 10 products",
-                        "features": [
-                            "Amazon Listing Audit & Optimization",
-                            "Amazon Ads Setup",
-                            "Amazon PPC Management",
-                            "Account Monitoring"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Send Me A Proposal",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=4500&package-type=bussiness&service=Marketing"
-                            }
-                        ]
-                    },
-                    {
-                        "title": "Enterprise Package",
-                        "price": "$4500",
-                        "priceDuration": "/Month",
-                        "oldPrice": "$12,900",
-                        "discountText": "(65% OFF)",
-                        "listTitle": "Up to 15 products",
-                        "features": [
-                            "Amazon Listing Audit & Optimization",
-                            "Amazon Ads Setup",
-                            "Amazon PPC Management",
-                            "Account Monitoring"
-                        ],
-                        "buttons": [
-                            {
-                                "text": "Send Me A Proposal",
-                                "href": "https://bridgewaydigital.com/get-a-free-quote?amazon=1&price=4500&package-type=enterprise&service=Marketing"
-                            }
-                        ]
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-cta",
-            "type": "sertCta",
-            "enabled": true,
-            "data": {
-                "beforeFirstTag": "With BridgeWay Digital, your Amazon Marketing gets ",
-                "firstTag": {
-                    "text": "Featured Pack",
-                    "href": "#"
-                },
-                "betweenFirstSecondTag": " , giving you an unfair advantage of 3x returns in ",
-                "secondTag": {
-                    "text": "Comparison",
-                    "href": "#"
-                },
-                "betweenSecondThirdTag": " to our counterparts, all whilst starting at just ",
-                "thirdTag": {
-                    "text": "$1500",
-                    "href": "#"
-                },
-                "icons": {
-                    "arrowIcon": "/images/service/SertCta-arrow-icon.svg",
-                    "starIcon": "/images/service/ser-star-icon.svg",
-                    "diamondIcon": "/images/service/ser-dimond-icon.svg",
-                    "heartIcon": "/images/service/ser-heart-icon.svg"
-                }
-            }
-        },
-        {
-            "id": "perform-card",
-            "type": "performCard",
-            "enabled": true,
-            "data": {
-                "heading": "Can Your Amazon Store Perform Better?",
-                "detail": "We believe it can! Our battle-tested process is tailored for optimizations to deliver 3x results for Amazon stores just like yours!",
-                "cardContent": [
-                    {
-                        "icon": "/website/images/initial-consultation-icon-representing-the-start-of-a-project.webp",
-                        "title": "Initial Consultation",
-                        "desc": "We start with a deep dive into your business goals and existing Amazon operations to tailor our approach specifically to your needs."
-                    },
-                    {
-                        "icon": "/website/images/market-analysis-icon-showcasing-business-data-insights.webp",
-                        "title": "Market Analysis",
-                        "desc": "Our team conducts thorough research to understand market trends, competitor strategies, and customer behavior specific to your products."
-                    },
-                    {
-                        "icon": "/website/images/strategic-planning-for-business-growth-and-development.webp",
-                        "title": "Strategic Planning",
-                        "desc": "Based on insights gathered, we develop a comprehensive strategy focusing on product positioning, pricing, and promotional tactics that align with your objectives."
-                    },
-                    {
-                        "icon": "/website/images/brand-registry-representing-amazon-brand-protection.webp",
-                        "title": "Roadmap Execution",
-                        "desc": "We meticulously roll out the planned actions, from optimizing listings and enhancing brand content to launching targeted advertising campaigns."
-                    },
-                    {
-                        "icon": "/website/images/a-content-showcasing-enhanced-product-pages.webp",
-                        "title": "Performance Monitoring",
-                        "desc": "Our process includes ongoing monitoring of your Amazon store's performance, allowing us to make data-driven adjustments to strategies in real time."
-                    },
-                    {
-                        "icon": "/website/images/product-launch-symbolizing-product-introduction.webp",
-                        "title": "Analytical Reporting",
-                        "desc": "We provide detailed reports on the outcomes and performance metrics, ensuring transparency and informing future strategies for even greater success."
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-cta-two",
-            "type": "sertCtaTwo",
-            "enabled": true,
-            "data": {
-                "title": "Gain the BridgeWay Digital advantage, starting as low as $1500",
-                "button": {
-                    "url": "/get-a-free-quote?amazon=1&service=Marketing",
-                    "text": "GET YOUR FREE PROPOSAL"
-                },
-                "bgImg": {
-                    "src": "/images/service/SertCtaTwo-bg.webp",
-                    "alt": "sertCtaTwo-bg"
-                }
-            }
-        },
-        {
-            "id": "sert-content",
-            "type": "sertContent",
-            "enabled": true,
-            "data": {
-                "heading": "Feature-Packed Amazon Marketing Services To Transform Potential Into Real Gains!",
-                "secContent": [
-                    {
-                        "title": "Holisitc Campaign Analysis",
-                        "textOne": "Optimize Multi-Channel Synergy",
-                        "color": "#F33B3E",
-                        "textTwo": "Gain a competitive edge with our Holistic Campaign Analysis. By aggregating data across multiple dimensions—including Impressions, Click-Through Rate (CTR), and Total Advertising Cost of Sale (TACoS)—we provide a 360-degree view of your campaign's performance. This analysis is powered by advanced analytics that dissect big data to deliver actionable insights, helping you to fine-tune your marketing strategies and improve engagement.",
-                        "imgSrc": "/website/images/holistic-campaign-mobile-version-for-optimized-mobile-display.webp"
-                    },
-                    {
-                        "title": "Customized Reporting & Insights",
-                        "textOne": "Extract Targeted Intelligence",
-                        "color": "#FFB703",
-                        "textTwo": "Empower your decision-making with Customized Reporting & Insights. By harnessing the power of Amazon's API, we extract and analyze vast amounts of data to provide you with detailed reports on market conditions, competitor behaviors, and consumer trends. These reports are tailored to your specific needs, offering strategic insights that can guide your product development and marketing strategies.",
-                        "imgSrc": "/website/images/visual-from-blog-article-with-key-data-points.webp"
-                    },
-                    {
-                        "title": "Cross-Chanel Marketing Integration",
-                        "textOne": "Optimize Multi-Channel Synergy",
-                        "color": "#FF763A",
-                        "textTwo": "Elevate your brand's coherence across all platforms with our Cross-Channel Marketing Integration. This strategy enables you to synchronize your Amazon advertising efforts with broader digital marketing campaigns, creating a seamless consumer experience. We employ sophisticated UTM parameters for meticulous tracking and advanced attribution models to analyze cross-channel influence effectively, ensuring that every engagement point is optimized for maximum impact.",
-                        "imgSrc": "/website/images/design-driven-image-showcasing-blog-insights.webp"
-                    },
-                    {
-                        "title": "Augmented Brand Protection",
-                        "textOne": "Fortify Your Brand Security",
-                        "color": "#626BFF",
-                        "textTwo": "Protect your brand's integrity and customer trust with our Brand Protection services. We utilize cutting-edge technology to monitor and manage your brand presence, employing automated counterfeit detection systems and robust enforcement protocols to mitigate risks. Our proactive measures detect and remove counterfeit listings, ensuring that your brand's value is upheld and your consumers receive authentic products.",
-                        "imgSrc": "/website/images/image-showcasing-blog-article-data-insights.webp"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-ticker",
-            "type": "sertTicker",
-            "enabled": true,
-            "data": {
-                "heading": "Baseline to Benchmarks: Your Amazon Transformation With BridgeWayDigital Awaits",
-                "description": "Partner with BridgeWayDigital to witness unparalleled Year on Year (YOY) and Month on Month (MOM) average growth rates. Boost your revenue, optimize costs, and skyrocket conversions—your Amazon success journey starts here!",
-                "tabContent": [
-                    {
-                        "title": 235,
-                        "sign": "+",
-                        "unit": "%",
-                        "text": "Increase in Revenue YoY"
-                    },
-                    {
-                        "title": 20,
-                        "sign": "-",
-                        "unit": "%",
-                        "text": "Decrease in ACoS MoM"
-                    },
-                    {
-                        "title": 85,
-                        "sign": "+",
-                        "unit": "%",
-                        "text": "Increase in Conversions YoY"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "made-the-choice",
-            "type": "madeTheChoice",
-            "enabled": true,
-            "data": {
-                "MainTitle": "Leading Amazon Stores That Made The Choice You’re Still Thinking About!",
-                "headingclass": "sub-heading-two sub-heading-two-width",
-                "MadeTheChoiceData": [
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-1.webp",
-                        "textone": ">1.3M",
-                        "texttwo": "Views"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-2.webp",
-                        "textone": "3X",
-                        "texttwo": "Faster Time to Launch"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-3.webp",
-                        "textone": "27%",
-                        "texttwo": "Traffic Increases"
-                    },
-                    {
-                        "icon": "/images/contact/made-the-choice-logo-4.webp",
-                        "textone": "4X",
-                        "texttwo": "Faster Speed to Market"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "sert-ppc-accordion",
-            "type": "sertPpcAccordion",
-            "enabled": true,
-            "data": {
-                "heading": "What YOU get with BridgeWayDigital!",
-                "data": [
-                    {
-                        "id": 0,
-                        "title": "Reduced Operational Stress",
-                        "icon": "/images/service/amazon-accordion-icon.svg",
-                        "contentTitle": "Effortless Amazon Mastery",
-                        "contentDesc": "Imagine a world where Amazon complexities are no longer your concern—where we manage the minutiae, and you reap the rewards.",
-                        "image": "/images/service/tech-edge-accordion-img.webp"
-                    },
-                    {
-                        "id": 1,
-                        "title": "Unfair Advantage",
-                        "icon": "/images/service/amazon-accordion-icon-2.svg",
-                        "contentTitle": "Leap Ahead with Ease",
-                        "contentDesc": "Outsmart the marketplace with our proprietary analytics and savvy strategies—watch competitors trail behind as you surge ahead.",
-                        "image": "/images/service/custom-sol-accordion-img.webp"
-                    },
-                    {
-                        "id": 2,
-                        "title": "Personalized Support",
-                        "icon": "/images/service/amazon-accordion-icon-3.svg",
-                        "contentTitle": "Custom Fit for Success",
-                        "contentDesc": "Every aspect of our service is tailored just for you, ensuring that every Amazon challenge is met with a bespoke solution.",
-                        "image": "/images/service/stream-operation-accordion-img.webp"
-                    },
-                    {
-                        "id": 3,
-                        "title": "More On Hand Time",
-                        "icon": "/images/service/amazon-accordion-icon-4.svg",
-                        "contentTitle": "Unlock Extra Hours",
-                        "contentDesc": "Gain back precious hours as we streamline your operations. Use your newfound time for growth, creativity, or relaxation—your choice.",
-                        "image": "/images/service/time-efficient-accordion-img.webp"
-                    },
-                    {
-                        "id": 4,
-                        "title": "Expert Guidance",
-                        "icon": "/images/service/amazon-accordion-icon.svg",
-                        "contentTitle": "Your Amazon Compass",
-                        "contentDesc": "Steer through Amazon's tumultuous waters with our amazon marketing expert’s guidance at your helm, securing your path to triumph with every decision.",
-                        "image": "/images/service/expert-insight-accordion-img.webp"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "benifits",
-            "type": "benefits",
-            "enabled": true,
-            "data": {
-                "title": "Unlock The Unfair Advantage with 3x Amazon Marketing Returns Compared To Other Options",
+                "title": "Who We Work With?",
+                "description": "From first-time sellers to established brands, we plan Amazon marketing around your goals, your marketplaces and the tools you already use.",
                 "cards": [
                     {
                         "image": {
-                            "src": "/website/images/bwd-logo-black-design-for-brand-identification.svg",
-                            "width": 180,
-                            "height": 29,
-                            "alt": "BWD logo black design for brand identification"
+                            "src": "/images/amazon/audience-who.webp",
+                            "alt": "Private label, brand owner and agency tags"
                         },
-                        "list": [
-                            "Tailored strategies leveraging real-time Amazon marketplace data.",
-                            "Cost-efficient model with no overhead or hidden costs.",
-                            "Deep dive analytics that forecast market changes and consumer behavior.",
-                            "Dedicated account manager ensures personalized service and rapid response."
-                        ]
+                        "title": "Who it is for",
+                        "description": "Private label sellers, brand owners and agencies that want a specialist team behind their Amazon growth.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "In-House Marketing",
-                        "list": [
-                            "Limited access to advanced market analytics tools.",
-                            "High overhead costs including salaries, training, and benefits.",
-                            "Basic analytics may overlook key trends and market shifts.",
-                            "Often understaffed, leading to slower issue resolution."
-                        ]
+                        "image": {
+                            "src": "/images/amazon/audience-marketplaces.webp",
+                            "alt": "Shopping cart with Amazon, US, UK and UAE symbols"
+                        },
+                        "title": "Marketplaces",
+                        "description": "We support sellers across Amazon marketplaces, including the US, the UK and the UAE.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
                     },
                     {
-                        "title": "Typical Marketing Agency",
-                        "list": [
-                            "Generic strategies often recycled across different clients.",
-                            "Service fees often include hidden costs and markups.",
-                            "Standard analytics provided, lacking customization and foresight.",
-                            "Broad client base can dilute focus and delay communications."
-                        ]
+                        "image": {
+                            "src": "/images/amazon/audience-categories.webp",
+                            "alt": "Kitchen and home products"
+                        },
+                        "title": "Categories",
+                        "description": "Home and kitchen, health, beauty, pet, food and other categories, each with its own rules and buyers.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
+                    },
+                    {
+                        "image": {
+                            "src": "/images/amazon/audience-accounts.webp",
+                            "alt": "Folders for Helium 10, Brand Registry, Amazon and Jungle Scout"
+                        },
+                        "title": "Accounts and tools",
+                        "description": "We work inside Seller Central with Brand Registry, Helium 10 and Jungle Scout, so your data stays in one place.",
+                        "linkText": "Learn More",
+                        "linkHref": "#contact"
                     }
                 ]
             }
         },
         {
-            "id": "ser-table",
-            "type": "serTable",
+            "id": "audit",
+            "type": "amzAudit",
             "enabled": true,
             "data": {
-                "heading": "Amazon Marketing Services Deliverables",
-                "description": "An in-depth dive into the amazon marketing packages, showcasing deliverables and fixed pricing for each model.",
-                "tableData": {
-                    "columns": [
-                        "Standard Package",
-                        "Business Package",
-                        "Enterprise Package"
-                    ],
-                    "features": [
-                        {
-                            "title": "Products",
-                            "values": [
-                                "text:1-5",
-                                "text:6-10",
-                                "text:11-15"
-                            ]
-                        },
-                        {
-                            "title": "Amazon Store Audit",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Amazon Account Setup",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Account Management",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Seller Support",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Campaign Strategy",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Listing Optimization",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Listing Management",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Product Launches",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "A/B Testing",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Amazon Ads Setup",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Amazon PPC Management",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Enhanced Brand Content",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        },
-                        {
-                            "title": "Technical Support",
-                            "values": [
-                                "tick",
-                                "tick",
-                                "tick"
-                            ]
-                        }
-                    ],
-                    "title": "Features"
-                },
-                "staticRowData": {
-                    "title": "Connect With An Amazon Expert",
-                    "phone": {
-                        "text": "{{contact.phone.display}}",
-                        "link": "{{contact.phone.href}}"
-                    },
-                    "values": [
-                        {
-                            "link": "/get-a-free-quote?amazon=1&price=1500&package-type=standard&service=Marketing",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote?amazon=1&price=2500&package-type=bussiness&service=Marketing",
-                            "text": "GET STARTED"
-                        },
-                        {
-                            "link": "/get-a-free-quote?amazon=1&price=4500&package-type=enterprise&service=Marketing",
-                            "text": "GET STARTED"
-                        }
-                    ]
-                },
-                "scrollHint": "👉 Swipe to view more"
-            }
-        },
-        {
-            "id": "sert-cta-three",
-            "type": "sertCtaThree",
-            "enabled": true,
-            "data": {
-                "title": "Can’t Decide Where to Start?",
-                "textBefore": "Get Your ",
-                "textHighlight": "Free Amazon Store Audit",
-                "textAfter": " and see immediate business potential",
-                "button": {
-                    "text": "GET YOUR FREE AUDIT",
-                    "href": "/get-a-free-quote?amazon=1&service=Marketing"
-                }
-            }
-        },
-        {
-            "id": "development-cost",
-            "type": "developmentCost",
-            "enabled": true,
-            "data": {
-                "MainTitle": "Why Use Amazon Marketing Services To Sell Your Products?",
-                "desc": "Amazon Marketing Services (AMS) offers targeted tools to increase product visibility and sales on the world's largest online marketplace. By leveraging AMS, brand owners can effectively reach a vast audience, enhance their product listings, and drive more meaningful engagement, leading to increased revenue.",
-                "tabs": [
+                "title": "Turn Your Amazon Marketing Into Profit, Not Loss",
+                "description": "A focused Amazon marketing strategy brings clarity to what drives sales. Our audit highlights gaps across listings, ads, and content that often go unchecked.",
+                "groups": [
                     {
-                        "title": "   Optimized Listing Content",
-                        "eventKey": "tab1"
+                        "title": "Profit-Driven Amazon Store Audit",
+                        "description": "We analyze your store to make every marketing dollar more effective.",
+                        "items": [
+                            "Identify high-intent, high-converting opportunities",
+                            "Ad spend and bids reviewed for ROAS improvements",
+                            "Listings and brand content checked for conversion",
+                            "Every find backed by performance data, not guesswork",
+                            "Account health checked for long-term growth potential"
+                        ],
+                        "redCrosses": false
                     },
                     {
-                        "title": "   Cost-Effective PPC Campaigns",
-                        "eventKey": "tab2"
-                    },
-                    {
-                        "title": "   Rapid Market Penetration",
-                        "eventKey": "tab3"
-                    },
-                    {
-                        "title": "   Access To Prime Shoppers",
-                        "eventKey": "tab4"
-                    },
-                    {
-                        "title": "   Integrated Marketing Solutions",
-                        "eventKey": "tab5"
-                    },
-                    {
-                        "title": "   Advanced Analytics & Reporting",
-                        "eventKey": "tab6"
+                        "title": "Growth Stalls Without an Amazon Marketing Strategy",
+                        "description": "Most sellers unknowingly lose sales every single day.",
+                        "items": [
+                            "Budgets drained by low-quality clicks",
+                            "Listings that shoppers never find",
+                            "Channels running separately with no data-driven plan",
+                            "Revenue stays weak or unpredictable",
+                            "Little insight into which activity actually makes money"
+                        ],
+                        "redCrosses": true
                     }
                 ],
-                "tabContent": [
-                    {
-                        "title": "Optimized Listing Content",
-                        "para": "Optimizing your product listings on Amazon is crucial for increasing visibility and conversion rates. By using Amazon Marketing Services (AMS), you can enhance your listings with keyword-rich content that appeals directly to your target audience. AMS allows you to incorporate critical search terms that shoppers use, improving your products' SEO and making them more discoverable.",
-                        "ImgSrc": "/images/service/web-hosting-img.webp"
-                    },
-                    {
-                        "title": "Cost-Effective PPC Campaigns",
-                        "para": "Amazon Marketing Services offers a pay-per-click (PPC) advertising model that ensures you only pay when potential customers click on your ads. This cost-effective approach allows you to control your budget while maximizing ad reach and engagement. Through AMS, you can create targeted ad campaigns that place your products in front of consumers who are most likely to buy. By utilizing detailed targeting options and strategic bidding, you can optimize your ad spend, focusing on high-performing keywords and demographics.",
-                        "ImgSrc": "/images/service/ui-ux-dev-img.webp"
-                    },
-                    {
-                        "title": "Rapid Market Penetration",
-                        "para": "Amazon Marketing Services (AMS) accelerates your ability to penetrate the market quickly, allowing new and existing products to gain visibility and traction at an accelerated pace. Through targeted advertising and optimized listings, AMS places your products directly in front of active buyers, reducing the time it takes to establish a strong presence on Amazon. This rapid market entry is crucial in capitalizing on trends and seizing market opportunities before competitors.",
-                        "ImgSrc": "/images/service/cross-browser-img.webp"
-                    },
-                    {
-                        "title": "Access To Prime Shoppers",
-                        "para": "Utilizing Amazon Marketing Services grants you unparalleled access to a highly desirable demographic: Amazon Prime members. These shoppers are known for their higher spending habits and frequent purchases. By targeting Prime customers through AMS, you can increase your product's exposure to consumers who are more likely to engage in quick decision-making and regular buying. This access is facilitated by AMS’s ability to feature your products in Prime-exclusive slots and promotions, enhancing visibility where it matters most.",
-                        "ImgSrc": "/images/service/cms-integration-img.webp"
-                    },
-                    {
-                        "title": "Access To Prime Shoppers",
-                        "para": "Utilizing Amazon Marketing Services grants you unparalleled access to a highly desirable demographic: Amazon Prime members. These shoppers are known for their higher spending habits and frequent purchases. By targeting Prime customers through AMS, you can increase your product's exposure to consumers who are more likely to engage in quick decision-making and regular buying. This access is facilitated by AMS’s ability to feature your products in Prime-exclusive slots and promotions, enhancing visibility where it matters most.",
-                        "ImgSrc": "/images/service/responsive-design-img.webp"
-                    },
-                    {
-                        "title": "Integrated Marketing Solutions",
-                        "para": "Amazon Marketing Services provides a suite of integrated marketing solutions that work seamlessly together to enhance your overall sales strategy on Amazon. By combining PPC campaigns, brand content enhancements, and promotional events within the Amazon ecosystem, AMS creates a cohesive marketing experience that drives brand recognition and sales. This integration extends to syncing with Amazon’s logistics and data systems, ensuring that marketing efforts are informed by real-time data and aligned with inventory levels.",
-                        "ImgSrc": "/images/service/multimedia-content-img.webp"
-                    }
-                ],
+                "image": {
+                    "src": "/images/amazon/seller-app.webp",
+                    "alt": "Amazon Seller Central app on two phones"
+                },
                 "button": {
-                    "href": "/get-a-free-quote",
-                    "text": "GET YOUR FREE AUDIT →"
+                    "text": "",
+                    "href": ""
                 }
             }
         },
         {
             "id": "faq",
-            "type": "serFaq",
+            "type": "amzFaq",
             "enabled": true,
             "data": {
-                "MainTitle": "Frequently Asked Questions",
-                "faqData": [
+                "title": "Frequently Asked Questions",
+                "description": "Find clear answers to common questions about our Amazon Marketing services, pricing and process to help you make informed decisions.",
+                "items": [
                     {
                         "question": "What is An Amazon Marketing Agency?",
                         "answer": "An Amazon Marketing Agency enhances sellers' online presence on Amazon. They specialize in boosting product visibility, managing effective advertising campaigns, and driving sales growth through comprehensive, data-driven marketing strategies tailored specifically for Amazon’s unique marketplace."
@@ -1020,79 +724,59 @@
             }
         },
         {
-            "id": "table-of-content",
-            "type": "tableOfContent",
+            "id": "contact",
+            "type": "amzContact",
             "enabled": true,
             "data": {
-                "content": [
-                    {
-                        "className": "box-text-1",
-                        "text": "Increase Your Amazon Store Revenue With Targeted Amazon Marketing Services"
+                "title": "Contact Us",
+                "description": "Tell us about your Amazon store and your goals, and we’ll get back to you within 24 hours.",
+                "service": "Amazon Marketing Services",
+                "submitText": "Submit your Application",
+                "fields": {
+                    "name": {
+                        "label": "Name",
+                        "placeholder": "Your full name"
                     },
-                    {
-                        "className": "box-text-2",
-                        "text": "Harness the power of Amazon's sophisticated A10 algorithm by optimizing your product listings with high-conversion keywords and engaging content. We strategically position your ads using Amazon PPC campaigns to maximize visibility and click-through rates, consistently achieving an average ACoS reduction of 30% MoM and over 200% increase in revenues YoY."
+                    "email": {
+                        "label": "Email",
+                        "placeholder": "you@example.com"
                     },
-                    {
-                        "className": "box-text-2",
-                        "text": "Our data-driven approach includes in-depth market analysis, enabling us to tailor campaigns that connect directly with your target audience, boosting your sales volume and store profitability on the world’s largest"
+                    "phone": {
+                        "label": "Phone Number",
+                        "placeholder": "+1 123 456 7890"
                     },
-                    {
-                        "className": "box-text-3",
-                        "text": "Why Choose BridgeWayDigital As Your Amazon Marketing Company?"
+                    "budget": {
+                        "label": "What’s your budget?",
+                        "placeholder": "Select a budget",
+                        "options": [
+                            "Less than $2k",
+                            "$2k - $5k",
+                            "$5k - $10k",
+                            "$10k+"
+                        ]
                     },
-                    {
-                        "className": "box-text-2",
-                        "text": "By consistently outperforming industry benchmarks by 3x, we ensure our clients get the unfair advantage that translates into increasing revenues, sky rocketing conversion rates, and flourishing ROI. Trust us to bring these results to your business, transforming challenges into growth opportunities on Amazon."
+                    "deadline": {
+                        "label": "What’s your project deadline?",
+                        "placeholder": "Select a deadline",
+                        "options": [
+                            "Less than 4 weeks",
+                            "1 - 3 months",
+                            "3 - 6 months",
+                            "Flexible"
+                        ]
                     },
-                    {
-                        "className": "box-text-5",
-                        "beforePhone": "Call us at ",
-                        "phone": "{{contact.phone.display}}",
-                        "phoneHref": "{{contact.phone.href}}",
-                        "betweenText": " or email us at ",
-                        "email": "{{contact.email}}",
-                        "emailHref": "mailto:{{contact.email}}",
-                        "afterText": " to unlock the BridgeWayDigital advantage today!"
+                    "country": {
+                        "label": "Country",
+                        "placeholder": "Select your country"
+                    },
+                    "message": {
+                        "label": "Message",
+                        "placeholder": "Anything else we should know?"
                     }
-                ],
-                "toc": {
-                    "title": "Table of Contents",
-                    "arrowIcon": "/images/service/black-arrow.svg",
-                    "links": [
-                        {
-                            "text": "Get A Free Audit",
-                            "href": "#hero"
-                        },
-                        {
-                            "text": "Types of Amazon Marketing Services",
-                            "href": "#ppc-accordion"
-                        },
-                        {
-                            "text": "Amazon Marketing Challenges Abridged!",
-                            "href": "#sert-card"
-                        },
-                        {
-                            "text": "Can Your Amazon Store Perform Better?",
-                            "href": "#perform-card"
-                        },
-                        {
-                            "text": "Amazon Marketing Pricing",
-                            "href": "#packages"
-                        },
-                        {
-                            "text": "Amazon Marketing Services Comparison",
-                            "href": "#benifits"
-                        },
-                        {
-                            "text": "Amazon Marketing Services Packages & Deliverables",
-                            "href": "#ser-table"
-                        },
-                        {
-                            "text": "Amazon Marketing FAQs",
-                            "href": "#faq"
-                        }
-                    ]
+                },
+                "image": {
+                    "src": "/images/amazon/contact-phone.webp",
+                    "alt": "Phone showing new Amazon order notifications"
                 }
             }
         }

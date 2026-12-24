@@ -9,7 +9,7 @@ use Tests\TestCase;
 
 /**
  * GET /api/frontend/service-pages — the section-driven service pages the
- * Next.js frontend renders at /service/{slug}.
+ * Next.js frontend renders at /{slug}.
  *
  * Run:
  *   php artisan test --filter ServicePageContentApiTest
@@ -233,7 +233,7 @@ class ServicePageContentApiTest extends TestCase
 
         $this->getJson('/api/frontend/service-pages/described-page')
             ->assertJsonPath('data.seo.description', 'Build fast Laravel applications.')
-            ->assertJsonPath('data.seo.canonical', '/service/described-page');
+            ->assertJsonPath('data.seo.canonical', '/described-page');
     }
 
     public function test_robots_are_returned_as_booleans_for_nextjs(): void

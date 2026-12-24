@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Services\AdminFileManagerService;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Storage;
 
 class FileManagerController extends Controller
 {
@@ -39,14 +40,24 @@ class FileManagerController extends Controller
             'files.*' => 'required|file',
         ]);
 
-        $results = collect($request->file('files', []))
-            ->map(fn ($file) => $this->fileManager->storeUploadedFile(
-                $file,
-                (string) ($validated['path'] ?? ''),
-                (bool) ($validated['images_only'] ?? false)
-            ))
-            ->values()
-            ->all();
+        $results = [];
+        $storedPaths = [];
+        try {
+            foreach ($request->file('files', []) as $file) {
+                $metadata = $this->fileManager->storeUploadedFile(
+                    $file,
+                    (string) ($validated['path'] ?? ''),
+                    (bool) ($validated['images_only'] ?? false)
+                );
+                $results[] = $metadata;
+                $storedPaths[] = $metadata['path'];
+            }
+        } catch (\Throwable $exception) {
+            if ($storedPaths !== []) {
+                Storage::disk($this->fileManager->diskName())->delete($storedPaths);
+            }
+            throw $exception;
+        }
 
         return response()->json([
             'message' => 'Files uploaded successfully.',
