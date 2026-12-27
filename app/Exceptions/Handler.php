@@ -2,6 +2,7 @@
 
 namespace App\Exceptions;
 
+use Illuminate\Auth\AuthenticationException;
 use Illuminate\Foundation\Exceptions\Handler as ExceptionHandler;
 use Illuminate\Http\Exceptions\PostTooLargeException;
 use Illuminate\Http\Request;
@@ -133,7 +134,8 @@ class Handler extends ExceptionHandler
 
     protected function shouldPassThrough(Throwable $exception): bool
     {
-        return $exception instanceof ValidationException
+        return $exception instanceof AuthenticationException
+            || $exception instanceof ValidationException
             || $exception instanceof TokenMismatchException
             || $exception instanceof PostTooLargeException
             || ($exception instanceof HttpExceptionInterface && $exception->getStatusCode() < 500);
