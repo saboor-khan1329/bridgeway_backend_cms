@@ -10,8 +10,11 @@
 	root * /app/public
 	encode zstd gzip
 
-	@hidden path */.*
-	respond @hidden 404
+	# Its own handle block: a plain "respond" runs after every "handle" and would never be reached.
+	@hidden path */.* *.ini
+	handle @hidden {
+		respond 404
+	}
 
 	# Uploaded files are only ever sent as files: never run as PHP, and never able to run scripts.
 	handle /storage/* {
