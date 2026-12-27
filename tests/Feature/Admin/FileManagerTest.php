@@ -119,4 +119,16 @@ class FileManagerTest extends TestCase
         $response->assertStatus(422);
         Storage::disk('public')->assertExists('managed/pages/banner_desktop/used.png');
     }
+
+    public function test_rename_cannot_change_the_file_extension(): void
+    {
+        Storage::fake('public');
+        $manager = new AdminFileManagerService();
+        Storage::disk('public')->put('managed/notes.txt', 'abc');
+
+        $this->assertSame('managed/renamed.txt', $manager->rename('managed/notes.txt', 'renamed.txt'));
+
+        $this->expectException(\Illuminate\Validation\ValidationException::class);
+        $manager->rename('managed/renamed.txt', 'shell.php');
+    }
 }

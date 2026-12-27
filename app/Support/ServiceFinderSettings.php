@@ -694,9 +694,14 @@ class ServiceFinderSettings
             'transform', 'role', 'aria-label', 'fill-rule', 'clip-rule',
         ];
 
+        // A document type can define entities that read files from the server.
+        if (stripos($svg, '<!DOCTYPE') !== false || stripos($svg, '<!ENTITY') !== false) {
+            return '';
+        }
+
         $document = new \DOMDocument;
         $previous = libxml_use_internal_errors(true);
-        $loaded = $document->loadXML($svg, LIBXML_NONET | LIBXML_NOENT);
+        $loaded = $document->loadXML($svg, LIBXML_NONET);
         libxml_clear_errors();
         libxml_use_internal_errors($previous);
 

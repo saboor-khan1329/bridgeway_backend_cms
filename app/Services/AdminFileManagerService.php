@@ -227,6 +227,14 @@ class AdminFileManagerService
             ]);
         }
 
+        // Uploads are checked by extension, so a rename must not be able to change it.
+        if (! $disk->directoryExists($path)
+            && strtolower(pathinfo($newName, PATHINFO_EXTENSION)) !== strtolower(pathinfo($path, PATHINFO_EXTENSION))) {
+            throw ValidationException::withMessages([
+                'name' => 'The file extension cannot be changed.',
+            ]);
+        }
+
         $parent = trim(str_replace('\\', '/', dirname($path)), '.');
         $target = $this->normalizePath(trim(($parent !== '' ? $parent.'/' : '').$newName, '/'));
 
