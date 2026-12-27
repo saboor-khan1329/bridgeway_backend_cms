@@ -7,6 +7,7 @@ use Illuminate\Foundation\Support\Providers\RouteServiceProvider as ServiceProvi
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Facades\Route;
+use Symfony\Component\HttpFoundation\IpUtils;
 use Illuminate\Support\Str;
 
 class RouteServiceProvider extends ServiceProvider
@@ -115,6 +116,6 @@ class RouteServiceProvider extends ServiceProvider
     {
         $ips = (array) config('frontend.rate_limit.internal_ips', ['127.0.0.1', '::1']);
 
-        return in_array($request->ip(), $ips, true);
+        return IpUtils::checkIp((string) $request->ip(), $ips);
     }
 }

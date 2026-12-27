@@ -16,6 +16,8 @@ class HtmlCleaner
         $html = preg_replace('/<\/?span[^>]*>/i', '', $html);
 
         $allowedTags = '<p><br><ul><ol><li><strong><b><em><i><a><h1><h2><h3><h4><h5><h6><table><thead><tbody><tr><td><th>';
+        // "<\np onclick" would pass strip_tags and become a real tag once line breaks go.
+        $html = preg_replace('/<\s+/', '&lt; ', $html);
         $html = strip_tags($html, $allowImages ? $allowedTags.'<img>' : $allowedTags);
 
         $html = preg_replace_callback(
