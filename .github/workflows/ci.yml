@@ -1,0 +1,49 @@
+name: CMS
+# Every push and pull request is tested. Only the staging branch is deployed.
+# The production branch is tested but deploys nowhere until go-live.
+on:
+  push:
+    branches: [asjad, staging, production]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: docker build --quiet --target test -t cms-test .
+      - run: docker run --rm cms-test
+      # SQLite accepts things PostgreSQL rejects, so the migrations also run on PostgreSQL.
+      - name: Run the migrations on PostgreSQL
+        run: |
+          docker network create ci
+          docker run -d --name db --network ci -e POSTGRES_PASSWORD=ci postgres:17
+          until docker exec db pg_isready -q -h 127.0.0.1; do sleep 1; done
+          docker run --rm --network ci -e APP_ENV=testing -e APP_KEY=base64:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA= \
+            -e DB_CONNECTION=pgsql -e DB_HOST=db -e DB_DATABASE=postgres -e DB_USERNAME=postgres -e DB_PASSWORD=ci \
+            -e CACHE_DRIVER=array -e FRONTEND_API_CACHE_STORE=array cms-test php artisan migrate --force
+
+  deploy-staging:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/staging'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency: { group: deploy-staging, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - name: Send this commit to the staging server
+        env:
+          DEPLOY_KEY: ${{ secrets.STAGING_DEPLOY_KEY }}
+          HOST_KEY: ${{ secrets.STAGING_HOST_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$HOST_KEY" > ~/.ssh/known_hosts
+          git archive --format=tar.gz HEAD | ssh -i ~/.ssh/deploy -o BatchMode=yes -o ServerAliveInterval=30 \
+            "bridgeway-deploy@$(cut -d' ' -f1 ~/.ssh/known_hosts)" "deploy cms $GITHUB_SHA"

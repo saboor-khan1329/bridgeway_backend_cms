@@ -16,10 +16,14 @@ use App\Http\Controllers\Api\Frontend\ServicePageController;
 use App\Http\Controllers\Api\Frontend\SiteDataController;
 use App\Http\Controllers\Api\FinderLeadApiController;
 use App\Http\Controllers\Api\FormSubmissionController;
+use App\Http\Controllers\Api\HealthController;
 use App\Http\Controllers\Api\InquiryApiController;
 use App\Http\Controllers\Api\OnboardingApiController;
 use App\Http\Controllers\Api\SitemapApiController;
 use Illuminate\Support\Facades\Route;
+
+// Used by the container health check and the deploy script.
+Route::get('/health', HealthController::class);
 
 Route::get('/frontend/globals/{slug}', [ContentPageController::class, 'globalSections'])->middleware('throttle:frontend');
 

@@ -334,3 +334,9 @@ php artisan test
      ```bash
      php artisan sitemap:generate --force
      ```
+
+## Docker and releases
+
+`docker build --target test -t cms-test . && docker run --rm cms-test` runs the tests in the same image that is deployed.
+Pushing to `staging` runs the tests and then deploys to the staging server; `production` is tested but not deployed yet.
+Server setup, backups and rollback are described in `deploy/README.md` of the website repository.
