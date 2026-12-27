@@ -54,6 +54,13 @@ class Blog extends Model
         return $this->author ?: null;
     }
 
+    /** True while an article imported from the live site has not been edited here. */
+    public function isUntouchedImport(): bool
+    {
+        return $this->imported_content_hash !== null
+            && hash_equals($this->imported_content_hash, hash('sha256', (string) $this->content));
+    }
+
     public function getAuthorNameAttribute(): ?string
     {
         return $this->authorName();

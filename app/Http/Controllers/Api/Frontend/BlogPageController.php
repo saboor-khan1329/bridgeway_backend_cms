@@ -285,7 +285,7 @@ class BlogPageController extends BaseFrontendController
     {
         $slug     = $blog->slug?->slug;
         $category = $blog->categories->first();
-        $content  = HtmlCleaner::clean($blog->content) ?? '';
+        $content  = HtmlCleaner::clean($blog->content, allowImages: true) ?? '';
         $relatedBlogs = $this->relatedBlogsFor($blog, 5);
         $recentBlogs = $this->recentBlogsFor($blog, 6);
 
@@ -293,7 +293,8 @@ class BlogPageController extends BaseFrontendController
             'id'                => $blog->id,
             'title'             => $blog->title,
             'slug'              => $slug,
-            'content'           => $this->injectHeadingIds($content),
+            // Imported articles are served exactly as they were published.
+            'content'           => $blog->isUntouchedImport() ? $blog->content : $this->injectHeadingIds($content),
             'short_description' => HtmlCleaner::plainText($blog->short_description),
             'excerpt'           => HtmlCleaner::plainText($blog->excerpt),
             'author'            => $blog->authorName(),

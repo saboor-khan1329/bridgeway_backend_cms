@@ -4,7 +4,7 @@ namespace App\Support;
 
 class HtmlCleaner
 {
-    public static function clean(?string $html): ?string
+    public static function clean(?string $html, bool $allowImages = false): ?string
     {
         if (!$html) return null;
 
@@ -16,13 +16,17 @@ class HtmlCleaner
         $html = preg_replace('/<\/?span[^>]*>/i', '', $html);
 
         $allowedTags = '<p><br><ul><ol><li><strong><b><em><i><a><h1><h2><h3><h4><h5><h6><table><thead><tbody><tr><td><th>';
-        $html = strip_tags($html, $allowedTags);
+        $html = strip_tags($html, $allowImages ? $allowedTags.'<img>' : $allowedTags);
 
         $html = preg_replace_callback(
             '/<([a-z][a-z0-9]*)([^>]*)>/i',
             function ($matches) {
                 $tag = $matches[1];
                 $attrs = $matches[2];
+
+                if (strtolower($tag) === 'img') {
+                    return self::cleanImage($attrs);
+                }
 
                 preg_match_all('/\s+href=("|\')(.*?)\1/i', $attrs, $allowed, PREG_SET_ORDER);
 
@@ -47,6 +51,23 @@ class HtmlCleaner
         $html = trim($html);
 
         return $html ?: null;
+    }
+
+    /** An image keeps only its address, description and size. */
+    private static function cleanImage(string $attrs): string
+    {
+        $clean = '';
+        foreach (['src', 'alt', 'width', 'height'] as $name) {
+            if (! preg_match('/\s'.$name.'=("|\')(.*?)\1/is', $attrs, $match)) {
+                continue;
+            }
+            $value = $name === 'src' ? self::safeUrl($match[2]) : $match[2];
+            if ($value !== null && ! (in_array($name, ['width', 'height'], true) && ! ctype_digit($value))) {
+                $clean .= " {$name}=\"".htmlspecialchars($value, ENT_QUOTES | ENT_HTML5, 'UTF-8', false).'"';
+            }
+        }
+
+        return str_contains($clean, ' src=') ? "<img{$clean} loading=\"lazy\">" : '';
     }
 
     public static function safeUrl(?string $href): ?string
